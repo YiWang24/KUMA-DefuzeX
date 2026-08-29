@@ -18,9 +18,20 @@ What to look for in the output:
 
 import os
 import shutil
+import sys
 import tempfile
 import textwrap
 from pathlib import Path
+
+# Runs under any interpreter: if the SDK is not installed, import it from the
+# src/ directory of the repository this script lives in.
+try:
+    import kuma  # noqa: F401
+except ModuleNotFoundError:
+    sdk_src = Path(__file__).resolve().parent.parent / "src"
+    if not (sdk_src / "kuma").is_dir():
+        raise SystemExit(f"KUMA SDK not importable and not found at {sdk_src}")
+    sys.path.insert(0, str(sdk_src))
 
 from kuma.providers.base import CaseGenerationContext
 from kuma.providers.official_case import OfficialCaseProvider

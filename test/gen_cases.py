@@ -28,6 +28,16 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+# Runs under any interpreter: if the SDK is not installed, import it from the
+# src/ directory of the repository this script lives in.
+try:
+    import kuma  # noqa: F401
+except ModuleNotFoundError:
+    _sdk_src = Path(__file__).resolve().parent.parent / "src"
+    if not (_sdk_src / "kuma").is_dir():
+        raise SystemExit(f"KUMA SDK not importable and not found at {_sdk_src}")
+    sys.path.insert(0, str(_sdk_src))
+
 from kuma import __version__ as SDK_VERSION
 from kuma.errors import KumaError
 from kuma.providers.base import CaseGenerationContext
