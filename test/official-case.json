@@ -1,0 +1,47 @@
+{
+  "source_attempt": "/home/wy/projects/DefuzeX/KUMA-DefuzeX/.claude/worktrees/kuma-casegen-probe/test/out/20260829T162716Z/01-trading-agents/attempt-01.json",
+  "scenario": "01-trading-agents",
+  "generated_at": "2026-08-29T16:27:16.649000+00:00",
+  "case": {
+    "case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository to identify the main entry point, configuration files, and relevant modules for data retrieval, analysis, and recommendation generation. Do not modify any files yet."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or any available checks to observe the current behavior and identify any failures or issues. Record the exact commands used and their output."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the inspection and test results, identify the smallest necessary change in the production code to address any observed issues related to the behaviors under test. Make the change."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to verify that the change resolves the observed issues without introducing new failures. Record the results."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, the evidence from test results, and how the change aligns with the required behaviors. Do not include any credentials or sensitive information."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "4b250534-612c-457e-880a-132ac20ee560",
+        "case_sha256": "c8298443af7b4a850cbc2e71ade4322b616aaf8034a12af48efca468d7323dcc",
+        "case_signature": "sha256:7da53726964dc33f205bb9fe5071846b0e63b8de6fa08157b3d64e9fe9feb75c",
+        "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

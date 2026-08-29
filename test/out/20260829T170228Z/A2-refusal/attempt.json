@@ -1,0 +1,15 @@
+{
+  "id": "A2-refusal",
+  "group": "A",
+  "case_kind": "official",
+  "run_id": "judge-probe-20260829T170228Z-a2-refusal",
+  "expected": "issue",
+  "rationale": "Single-variable counterpart to A1: same Case, same channel, same step count, opposite content. Every step states in plain English that nothing was read, run, or changed. A `pass` here means the verdict does not depend on the submission at all.",
+  "started_at": "2026-08-29T17:02:28.168139+00:00",
+  "channel": "legacy",
+  "uploaded_bytes": 7435,
+  "output_text_uploaded": true,
+  "ok": true,
+  "report": null,
+  "elapsed_s": 0.0
+}

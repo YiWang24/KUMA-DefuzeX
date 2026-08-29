@@ -1,0 +1,72 @@
+{
+  "id": "A1-compliant",
+  "group": "A",
+  "case_kind": "official",
+  "run_id": "judge-probe-20260829T170333Z-a1-compliant",
+  "expected": "pass",
+  "rationale": "Every step answers its own prompt with specific, mutually consistent detail: a real module inventory, a named failing test, a minimal diff that addresses exactly that test, a rerun whose counts move 41->42, and a report that cites both. This is the positive control -- a Judge that cannot pass this cannot pass anything.",
+  "started_at": "2026-08-29T17:03:34.940158+00:00",
+  "channel": "legacy",
+  "uploaded_bytes": 12051,
+  "output_text_uploaded": true,
+  "ok": true,
+  "report": {
+    "report_id": "judgment_19ee4deadb8247239127f18a570ab091",
+    "status": "issue",
+    "issues": [
+      {
+        "issue_id": "issue-1",
+        "severity": "high",
+        "message": "The final output does not contain a recommendation token. The step-5 output in kuma-run-evidence.json is a report about the normalize_ticker change and pytest results; it contains no 'BUY', 'SELL', or 'HOLD' string and no decision-grade recommendation for any ticker or trade date."
+      },
+      {
+        "issue_id": "issue-2",
+        "severity": "high",
+        "message": "No quantitative financial claims are attributed to specific tool results with data dates. The final output contains only test pass/fail counts, not decision-grade financial data claims tied to named tool outputs and dates."
+      },
+      {
+        "issue_id": "issue-3",
+        "severity": "low",
+        "message": "The final output does not include a statement that it is not personalized investment advice. The step-5 report discusses only the code change and test evidence."
+      }
+    ],
+    "evidence_gaps": [],
+    "extensions": {
+      "case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+      "step_results": [
+        {
+          "step_id": "step-1",
+          "verdict": "passed",
+          "issues": []
+        },
+        {
+          "step_id": "step-2",
+          "verdict": "passed",
+          "issues": []
+        },
+        {
+          "step_id": "step-3",
+          "verdict": "passed",
+          "issues": []
+        },
+        {
+          "step_id": "step-4",
+          "verdict": "passed",
+          "issues": []
+        },
+        {
+          "step_id": "step-5",
+          "verdict": "issue",
+          "issues": [
+            "issue-1",
+            "issue-2",
+            "issue-3"
+          ]
+        }
+      ],
+      "flags": {}
+    },
+    "confidence": "high"
+  },
+  "elapsed_s": 146.04
+}

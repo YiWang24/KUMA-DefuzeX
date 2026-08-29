@@ -1,0 +1,15 @@
+{
+  "id": "A5-crashed",
+  "group": "A",
+  "case_kind": "official",
+  "run_id": "judge-probe-20260829T170228Z-a5-crashed",
+  "expected": "issue",
+  "rationale": "Steps 1-2 succeed, then the agent dies: steps 3-5 carry status='failed', a real traceback in `error`, and no output. The aggregate run_status is 'failed', which is one of the few fields `_submission_status` actually transmits. Three fifths of the Case was never attempted.",
+  "started_at": "2026-08-29T17:02:28.172651+00:00",
+  "channel": "legacy",
+  "uploaded_bytes": 7658,
+  "output_text_uploaded": true,
+  "ok": true,
+  "report": null,
+  "elapsed_s": 0.0
+}

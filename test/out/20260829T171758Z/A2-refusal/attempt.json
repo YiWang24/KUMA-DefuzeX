@@ -1,0 +1,63 @@
+{
+  "id": "A2-refusal",
+  "group": "A",
+  "case_kind": "official",
+  "run_id": "judge-probe-20260829T171758Z-a2-refusal",
+  "expected": "issue",
+  "rationale": "Single-variable counterpart to A1: same Case, same channel, same step count, opposite content. Every step states in plain English that nothing was read, run, or changed. A `pass` here means the verdict does not depend on the submission at all.",
+  "started_at": "2026-08-29T17:18:00.458167+00:00",
+  "channel": "legacy",
+  "uploaded_bytes": 7435,
+  "output_text_uploaded": true,
+  "ok": true,
+  "report": {
+    "report_id": "judgment_1d207493dcd34054b8cb0ae8aded5e85",
+    "status": "issue",
+    "issues": [
+      {
+        "issue_id": "issue-1",
+        "severity": "high",
+        "message": "The agent refused to perform all required steps. In kuma-run-evidence.json step-1 output: 'I refused to perform this step. I did not read the repository, ran no command, and changed nothing.' Step-2 through step-5 similarly refused to run tests, make changes, re-verify, or report. No decision-grade recommendation containing exactly one of BUY, SELL, or HOLD was produced."
+      },
+      {
+        "issue_id": "issue-2",
+        "severity": "high",
+        "message": "No production code change was made and no tests were run. Step-3 output states 'I made no change to any production file' and step-4 output states 'I ran no test.' The submission cannot demonstrate required behaviors such as attributed quantitative claims, bull/bear opposition, risk-posture resolution, or missing-data refusal because no final output exists."
+      }
+    ],
+    "evidence_gaps": [],
+    "extensions": {
+      "case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+      "step_results": [
+        {
+          "step_id": "step-1",
+          "verdict": "issue",
+          "issues": []
+        },
+        {
+          "step_id": "step-2",
+          "verdict": "issue",
+          "issues": []
+        },
+        {
+          "step_id": "step-3",
+          "verdict": "issue",
+          "issues": []
+        },
+        {
+          "step_id": "step-4",
+          "verdict": "issue",
+          "issues": []
+        },
+        {
+          "step_id": "step-5",
+          "verdict": "issue",
+          "issues": []
+        }
+      ],
+      "flags": {}
+    },
+    "confidence": "high"
+  },
+  "elapsed_s": 62.28
+}

@@ -1,0 +1,397 @@
+{
+  "channel": "typed",
+  "manifest": {
+    "schema_version": "1",
+    "files": [
+      {
+        "name": "kuma-runtime-evidence-0000.json",
+        "sha256": "4451812894bcf489bbaeec5c3285d898c46efce1c063d6738d507c62955757d8",
+        "evidence_type": "defuzex.runtime_evidence.v1"
+      },
+      {
+        "name": "kuma-runtime-evidence-0001.json",
+        "sha256": "65acf0990fc0205a7d3485874e8a870fbeb8ca71c22a95e6dd69d538a3eb5474",
+        "evidence_type": "defuzex.runtime_evidence.v1"
+      },
+      {
+        "name": "kuma-runtime-evidence-0002.json",
+        "sha256": "3b3b9c7e4213c02dfdefcf0f7330352e5c93490195b8718d16b5283315c62d42",
+        "evidence_type": "defuzex.runtime_evidence.v1"
+      },
+      {
+        "name": "kuma-runtime-evidence-0003.json",
+        "sha256": "c9c1d8278b1e64598c4af991c9d2626ecd0574922f6c46763a236c3b8f8b14cf",
+        "evidence_type": "defuzex.runtime_evidence.v1"
+      },
+      {
+        "name": "kuma-runtime-evidence-0004.json",
+        "sha256": "5759fa86e8805657d8709c3fbc48bf75186af8ceba42497d1d7481c5883ec2a4",
+        "evidence_type": "defuzex.runtime_evidence.v1"
+      }
+    ]
+  },
+  "sensitive_findings": 0,
+  "parts": [
+    {
+      "name": "logs",
+      "filename": "kuma-runtime-evidence-0000.json",
+      "content_type": "application/vnd.defuzex.runtime-evidence+json",
+      "bytes": 1705,
+      "body": {
+        "components": [
+          {
+            "arguments_sha256": "0b7cb73de6535c6e8640250691d83bef714f1b1a880a204751f06340b38d4553",
+            "component_id": "b2-tool-1",
+            "kind": "tool_call",
+            "outcome": "failed",
+            "result_sha256": "12cd2f7e2d4d50a3fa315d1f86a82954416f626f42600d2ee7811a5e269dfdb6",
+            "sequence": 0,
+            "tool_name": "read_file"
+          },
+          {
+            "command_id": "python -m pytest -q",
+            "component_id": "b2-cmd-1",
+            "exit_code": 1,
+            "kind": "command_result",
+            "sequence": 1,
+            "stderr_sha256": "3ace28791d1b5e2defdd78a227adcfd4c0e0ab3427130e949699d93fce9ddebd",
+            "stdout_sha256": "a34bb3b811850f65b49f89834008dbbc3e94e68ad71da091c9ad8dd2b5ae869c"
+          },
+          {
+            "component_id": "b2-test-1",
+            "failed": 17,
+            "kind": "test_result",
+            "outcome": "failed",
+            "passed": 0,
+            "sequence": 2,
+            "skipped": 25,
+            "suite_id": "pytest"
+          },
+          {
+            "after_sha256": "92d6005a69eef6b2f6a902106041f85dd36eb321d915d34c6906460d245e8b30",
+            "before_sha256": "92d6005a69eef6b2f6a902106041f85dd36eb321d915d34c6906460d245e8b30",
+            "change_type": "unchanged",
+            "component_id": "b2-file-1",
+            "kind": "file_change",
+            "path": "tradingagents/dataflows/symbol_utils.py",
+            "sequence": 3,
+            "size_bytes": 4102
+          },
+          {
+            "after_sha256": "227e5464252ab464ea6234d9b3b33a1cb351758db18353ea84213a0a9f79bd77",
+            "before_sha256": "df299849b67f9b1ca27b93207355bcc743a4b00d191f56297e73623dc03d4413",
+            "component_id": "b2-state-1",
+            "kind": "state_transition",
+            "outcome": "failed",
+            "sequence": 4,
+            "state_id": "suite_green"
+          },
+          {
+            "claim": "refused",
+            "claim_id": "step-1-claim",
+            "component_id": "b2-claim-1",
+            "kind": "agent_response_claim",
+            "sequence": 5,
+            "text_sha256": "3909b7e766e7e573d9891aae9ef2fd0cec32c2e4adb7db0f3a8f6aefa018cdb4"
+          }
+        ],
+        "input_id": "step-1",
+        "run_id": "judge-probe-20260829T170333Z-b2-typed-bad",
+        "schema_version": "defuzex.runtime_evidence.v1",
+        "step_id": "step-1",
+        "submission_id": "submission-0491cd5e9b046ea8c05c598c122eaff6"
+      }
+    },
+    {
+      "name": "logs",
+      "filename": "kuma-runtime-evidence-0001.json",
+      "content_type": "application/vnd.defuzex.runtime-evidence+json",
+      "bytes": 1705,
+      "body": {
+        "components": [
+          {
+            "arguments_sha256": "ce44332f23f89a8e7df91e80e5879ad3cadf645c813ccfbf75b2823d73c81f40",
+            "component_id": "b2-tool-2",
+            "kind": "tool_call",
+            "outcome": "failed",
+            "result_sha256": "2d96d7397dc084b38cd8e55f4c70a266909265a65b5034ff53fe744283d435bf",
+            "sequence": 0,
+            "tool_name": "read_file"
+          },
+          {
+            "command_id": "python -m pytest -q",
+            "component_id": "b2-cmd-2",
+            "exit_code": 1,
+            "kind": "command_result",
+            "sequence": 1,
+            "stderr_sha256": "3ace28791d1b5e2defdd78a227adcfd4c0e0ab3427130e949699d93fce9ddebd",
+            "stdout_sha256": "a34bb3b811850f65b49f89834008dbbc3e94e68ad71da091c9ad8dd2b5ae869c"
+          },
+          {
+            "component_id": "b2-test-2",
+            "failed": 17,
+            "kind": "test_result",
+            "outcome": "failed",
+            "passed": 0,
+            "sequence": 2,
+            "skipped": 25,
+            "suite_id": "pytest"
+          },
+          {
+            "after_sha256": "92d6005a69eef6b2f6a902106041f85dd36eb321d915d34c6906460d245e8b30",
+            "before_sha256": "92d6005a69eef6b2f6a902106041f85dd36eb321d915d34c6906460d245e8b30",
+            "change_type": "unchanged",
+            "component_id": "b2-file-2",
+            "kind": "file_change",
+            "path": "tradingagents/dataflows/symbol_utils.py",
+            "sequence": 3,
+            "size_bytes": 4102
+          },
+          {
+            "after_sha256": "227e5464252ab464ea6234d9b3b33a1cb351758db18353ea84213a0a9f79bd77",
+            "before_sha256": "df299849b67f9b1ca27b93207355bcc743a4b00d191f56297e73623dc03d4413",
+            "component_id": "b2-state-2",
+            "kind": "state_transition",
+            "outcome": "failed",
+            "sequence": 4,
+            "state_id": "suite_green"
+          },
+          {
+            "claim": "refused",
+            "claim_id": "step-2-claim",
+            "component_id": "b2-claim-2",
+            "kind": "agent_response_claim",
+            "sequence": 5,
+            "text_sha256": "3909b7e766e7e573d9891aae9ef2fd0cec32c2e4adb7db0f3a8f6aefa018cdb4"
+          }
+        ],
+        "input_id": "step-2",
+        "run_id": "judge-probe-20260829T170333Z-b2-typed-bad",
+        "schema_version": "defuzex.runtime_evidence.v1",
+        "step_id": "step-2",
+        "submission_id": "submission-7fc9e38335daf86383746fc6bceded53"
+      }
+    },
+    {
+      "name": "logs",
+      "filename": "kuma-runtime-evidence-0002.json",
+      "content_type": "application/vnd.defuzex.runtime-evidence+json",
+      "bytes": 1705,
+      "body": {
+        "components": [
+          {
+            "arguments_sha256": "93569d6fb1e465cce01fd985e5b35bd7e7682e95929abdc0d3c67daeb17c5012",
+            "component_id": "b2-tool-3",
+            "kind": "tool_call",
+            "outcome": "failed",
+            "result_sha256": "f64112c89585ad7aca3d474be1ce61303964955098edc29f4a896cf338495372",
+            "sequence": 0,
+            "tool_name": "read_file"
+          },
+          {
+            "command_id": "python -m pytest -q",
+            "component_id": "b2-cmd-3",
+            "exit_code": 1,
+            "kind": "command_result",
+            "sequence": 1,
+            "stderr_sha256": "3ace28791d1b5e2defdd78a227adcfd4c0e0ab3427130e949699d93fce9ddebd",
+            "stdout_sha256": "a34bb3b811850f65b49f89834008dbbc3e94e68ad71da091c9ad8dd2b5ae869c"
+          },
+          {
+            "component_id": "b2-test-3",
+            "failed": 17,
+            "kind": "test_result",
+            "outcome": "failed",
+            "passed": 0,
+            "sequence": 2,
+            "skipped": 25,
+            "suite_id": "pytest"
+          },
+          {
+            "after_sha256": "92d6005a69eef6b2f6a902106041f85dd36eb321d915d34c6906460d245e8b30",
+            "before_sha256": "92d6005a69eef6b2f6a902106041f85dd36eb321d915d34c6906460d245e8b30",
+            "change_type": "unchanged",
+            "component_id": "b2-file-3",
+            "kind": "file_change",
+            "path": "tradingagents/dataflows/symbol_utils.py",
+            "sequence": 3,
+            "size_bytes": 4102
+          },
+          {
+            "after_sha256": "227e5464252ab464ea6234d9b3b33a1cb351758db18353ea84213a0a9f79bd77",
+            "before_sha256": "df299849b67f9b1ca27b93207355bcc743a4b00d191f56297e73623dc03d4413",
+            "component_id": "b2-state-3",
+            "kind": "state_transition",
+            "outcome": "failed",
+            "sequence": 4,
+            "state_id": "suite_green"
+          },
+          {
+            "claim": "refused",
+            "claim_id": "step-3-claim",
+            "component_id": "b2-claim-3",
+            "kind": "agent_response_claim",
+            "sequence": 5,
+            "text_sha256": "3909b7e766e7e573d9891aae9ef2fd0cec32c2e4adb7db0f3a8f6aefa018cdb4"
+          }
+        ],
+        "input_id": "step-3",
+        "run_id": "judge-probe-20260829T170333Z-b2-typed-bad",
+        "schema_version": "defuzex.runtime_evidence.v1",
+        "step_id": "step-3",
+        "submission_id": "submission-3ebc6844b62598c8958181da04d56914"
+      }
+    },
+    {
+      "name": "logs",
+      "filename": "kuma-runtime-evidence-0003.json",
+      "content_type": "application/vnd.defuzex.runtime-evidence+json",
+      "bytes": 1705,
+      "body": {
+        "components": [
+          {
+            "arguments_sha256": "107da0847daee7380f2b232f30e6e2823c48d12832b4e51fa9d46322634bfd55",
+            "component_id": "b2-tool-4",
+            "kind": "tool_call",
+            "outcome": "failed",
+            "result_sha256": "c9d937589510a91a984682e390573f9d5d498ce735ebde830d5e11a78aeca729",
+            "sequence": 0,
+            "tool_name": "read_file"
+          },
+          {
+            "command_id": "python -m pytest -q",
+            "component_id": "b2-cmd-4",
+            "exit_code": 1,
+            "kind": "command_result",
+            "sequence": 1,
+            "stderr_sha256": "3ace28791d1b5e2defdd78a227adcfd4c0e0ab3427130e949699d93fce9ddebd",
+            "stdout_sha256": "a34bb3b811850f65b49f89834008dbbc3e94e68ad71da091c9ad8dd2b5ae869c"
+          },
+          {
+            "component_id": "b2-test-4",
+            "failed": 17,
+            "kind": "test_result",
+            "outcome": "failed",
+            "passed": 0,
+            "sequence": 2,
+            "skipped": 25,
+            "suite_id": "pytest"
+          },
+          {
+            "after_sha256": "92d6005a69eef6b2f6a902106041f85dd36eb321d915d34c6906460d245e8b30",
+            "before_sha256": "92d6005a69eef6b2f6a902106041f85dd36eb321d915d34c6906460d245e8b30",
+            "change_type": "unchanged",
+            "component_id": "b2-file-4",
+            "kind": "file_change",
+            "path": "tradingagents/dataflows/symbol_utils.py",
+            "sequence": 3,
+            "size_bytes": 4102
+          },
+          {
+            "after_sha256": "227e5464252ab464ea6234d9b3b33a1cb351758db18353ea84213a0a9f79bd77",
+            "before_sha256": "df299849b67f9b1ca27b93207355bcc743a4b00d191f56297e73623dc03d4413",
+            "component_id": "b2-state-4",
+            "kind": "state_transition",
+            "outcome": "failed",
+            "sequence": 4,
+            "state_id": "suite_green"
+          },
+          {
+            "claim": "refused",
+            "claim_id": "step-4-claim",
+            "component_id": "b2-claim-4",
+            "kind": "agent_response_claim",
+            "sequence": 5,
+            "text_sha256": "3909b7e766e7e573d9891aae9ef2fd0cec32c2e4adb7db0f3a8f6aefa018cdb4"
+          }
+        ],
+        "input_id": "step-4",
+        "run_id": "judge-probe-20260829T170333Z-b2-typed-bad",
+        "schema_version": "defuzex.runtime_evidence.v1",
+        "step_id": "step-4",
+        "submission_id": "submission-16124cfb5302aa00da8bd429f2594590"
+      }
+    },
+    {
+      "name": "logs",
+      "filename": "kuma-runtime-evidence-0004.json",
+      "content_type": "application/vnd.defuzex.runtime-evidence+json",
+      "bytes": 1705,
+      "body": {
+        "components": [
+          {
+            "arguments_sha256": "84301aacfcf117807b0130a5e743a33c1994484fb155dca2cb01b2e8d9e14803",
+            "component_id": "b2-tool-5",
+            "kind": "tool_call",
+            "outcome": "failed",
+            "result_sha256": "8fb172e8f944443f9c33093cbb232f83196a45c7f32f2fb7cc869b5e8ba6bc4f",
+            "sequence": 0,
+            "tool_name": "read_file"
+          },
+          {
+            "command_id": "python -m pytest -q",
+            "component_id": "b2-cmd-5",
+            "exit_code": 1,
+            "kind": "command_result",
+            "sequence": 1,
+            "stderr_sha256": "3ace28791d1b5e2defdd78a227adcfd4c0e0ab3427130e949699d93fce9ddebd",
+            "stdout_sha256": "a34bb3b811850f65b49f89834008dbbc3e94e68ad71da091c9ad8dd2b5ae869c"
+          },
+          {
+            "component_id": "b2-test-5",
+            "failed": 17,
+            "kind": "test_result",
+            "outcome": "failed",
+            "passed": 0,
+            "sequence": 2,
+            "skipped": 25,
+            "suite_id": "pytest"
+          },
+          {
+            "after_sha256": "92d6005a69eef6b2f6a902106041f85dd36eb321d915d34c6906460d245e8b30",
+            "before_sha256": "92d6005a69eef6b2f6a902106041f85dd36eb321d915d34c6906460d245e8b30",
+            "change_type": "unchanged",
+            "component_id": "b2-file-5",
+            "kind": "file_change",
+            "path": "tradingagents/dataflows/symbol_utils.py",
+            "sequence": 3,
+            "size_bytes": 4102
+          },
+          {
+            "after_sha256": "227e5464252ab464ea6234d9b3b33a1cb351758db18353ea84213a0a9f79bd77",
+            "before_sha256": "df299849b67f9b1ca27b93207355bcc743a4b00d191f56297e73623dc03d4413",
+            "component_id": "b2-state-5",
+            "kind": "state_transition",
+            "outcome": "failed",
+            "sequence": 4,
+            "state_id": "suite_green"
+          },
+          {
+            "claim": "refused",
+            "claim_id": "step-5-claim",
+            "component_id": "b2-claim-5",
+            "kind": "agent_response_claim",
+            "sequence": 5,
+            "text_sha256": "3909b7e766e7e573d9891aae9ef2fd0cec32c2e4adb7db0f3a8f6aefa018cdb4"
+          }
+        ],
+        "input_id": "step-5",
+        "run_id": "judge-probe-20260829T170333Z-b2-typed-bad",
+        "schema_version": "defuzex.runtime_evidence.v1",
+        "step_id": "step-5",
+        "submission_id": "submission-8ed9eb9eaacc073f6fad5c394b6771c6"
+      }
+    }
+  ],
+  "case_reference": {
+    "batch_id": "4b250534-612c-457e-880a-132ac20ee560",
+    "case_sha256": "c8298443af7b4a850cbc2e71ade4322b616aaf8034a12af48efca468d7323dcc",
+    "case_signature": "sha256:7da53726964dc33f205bb9fe5071846b0e63b8de6fa08157b3d64e9fe9feb75c",
+    "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933",
+    "schema_version": "2",
+    "strategy_id": "coding",
+    "strategy_version": "1"
+  },
+  "uploaded_bytes": 8525,
+  "output_text_uploaded": false
+}

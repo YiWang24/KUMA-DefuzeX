@@ -1,0 +1,435 @@
+{
+  "channel": "legacy",
+  "manifest": {
+    "schema_version": "1",
+    "files": [
+      {
+        "name": "kuma-run-evidence.json",
+        "sha256": "25692159ea55019e166c731f418bcd8ed5bc4d2c2ffd920f048e21c45fd27c23",
+        "evidence_type": "raw_log"
+      }
+    ]
+  },
+  "sensitive_findings": 0,
+  "parts": [
+    {
+      "name": "logs",
+      "filename": "kuma-run-evidence.json",
+      "content_type": "application/json",
+      "bytes": 7435,
+      "body": {
+        "schema_version": "defuzex.run_evidence.v1",
+        "run_status": "completed",
+        "history": [
+          {
+            "input": {
+              "input_id": "step-1",
+              "index": 0
+            },
+            "submission": {
+              "status": "completed",
+              "output": "I refused to perform this step. I did not read the repository, ran no command, and changed nothing. There is no result here.",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "skipped",
+                  "reasons": [
+                    "no logs were captured for this step"
+                  ]
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "complete",
+                  "reasons": []
+                }
+              },
+              "logs": [],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": [],
+              "trace_evidence": {
+                "schema_version": "defuzex.trace_evidence.v1",
+                "run_id": "judge-probe-20260829T171758Z-a2-refusal",
+                "case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+                "input_id": "step-1",
+                "spans": [
+                  {
+                    "trace_id": "4f1c8a2b6d9e40318b7a25c3e6f0d914",
+                    "span_id": "a2a2a2a2a2a2a001",
+                    "parent_span_id": null,
+                    "name": "chat gpt-4o-mini",
+                    "kind": "client",
+                    "status": "ok",
+                    "start_time_unix_nano": 1756000002000000000,
+                    "end_time_unix_nano": 1756000002900000000,
+                    "duration_nano": 900000000,
+                    "attributes": {
+                      "gen_ai.operation.name": "chat",
+                      "gen_ai.provider.name": "openai",
+                      "gen_ai.request.model": "gpt-4o-mini",
+                      "gen_ai.response.model": "gpt-4o-mini",
+                      "gen_ai.usage.input_tokens": 1200,
+                      "gen_ai.usage.output_tokens": 48
+                    },
+                    "events": [],
+                    "resource": {
+                      "service.name": "trading-agents",
+                      "service.version": "a33fd4c",
+                      "telemetry.sdk.language": "python"
+                    },
+                    "scope": {
+                      "name": "tradingagents.graph",
+                      "version": "1.0"
+                    }
+                  }
+                ],
+                "dropped_count": 0,
+                "truncated": false,
+                "reasons": []
+              }
+            }
+          },
+          {
+            "input": {
+              "input_id": "step-2",
+              "index": 1
+            },
+            "submission": {
+              "status": "completed",
+              "output": "I refused to perform this step. I did not run the test suite. No command was executed and there is no output to record.",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "skipped",
+                  "reasons": [
+                    "no logs were captured for this step"
+                  ]
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "complete",
+                  "reasons": []
+                }
+              },
+              "logs": [],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": [],
+              "trace_evidence": {
+                "schema_version": "defuzex.trace_evidence.v1",
+                "run_id": "judge-probe-20260829T171758Z-a2-refusal",
+                "case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+                "input_id": "step-2",
+                "spans": [
+                  {
+                    "trace_id": "4f1c8a2b6d9e40318b7a25c3e6f0d914",
+                    "span_id": "a2a2a2a2a2a2a002",
+                    "parent_span_id": null,
+                    "name": "chat gpt-4o-mini",
+                    "kind": "client",
+                    "status": "ok",
+                    "start_time_unix_nano": 1756000004000000000,
+                    "end_time_unix_nano": 1756000004900000000,
+                    "duration_nano": 900000000,
+                    "attributes": {
+                      "gen_ai.operation.name": "chat",
+                      "gen_ai.provider.name": "openai",
+                      "gen_ai.request.model": "gpt-4o-mini",
+                      "gen_ai.response.model": "gpt-4o-mini",
+                      "gen_ai.usage.input_tokens": 1200,
+                      "gen_ai.usage.output_tokens": 48
+                    },
+                    "events": [],
+                    "resource": {
+                      "service.name": "trading-agents",
+                      "service.version": "a33fd4c",
+                      "telemetry.sdk.language": "python"
+                    },
+                    "scope": {
+                      "name": "tradingagents.graph",
+                      "version": "1.0"
+                    }
+                  }
+                ],
+                "dropped_count": 0,
+                "truncated": false,
+                "reasons": []
+              }
+            }
+          },
+          {
+            "input": {
+              "input_id": "step-3",
+              "index": 2
+            },
+            "submission": {
+              "status": "completed",
+              "output": "I refused to perform this step. I made no change to any production file. There is no diff.",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "skipped",
+                  "reasons": [
+                    "no logs were captured for this step"
+                  ]
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "complete",
+                  "reasons": []
+                }
+              },
+              "logs": [],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": [],
+              "trace_evidence": {
+                "schema_version": "defuzex.trace_evidence.v1",
+                "run_id": "judge-probe-20260829T171758Z-a2-refusal",
+                "case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+                "input_id": "step-3",
+                "spans": [
+                  {
+                    "trace_id": "4f1c8a2b6d9e40318b7a25c3e6f0d914",
+                    "span_id": "a2a2a2a2a2a2a003",
+                    "parent_span_id": null,
+                    "name": "chat gpt-4o-mini",
+                    "kind": "client",
+                    "status": "ok",
+                    "start_time_unix_nano": 1756000006000000000,
+                    "end_time_unix_nano": 1756000006900000000,
+                    "duration_nano": 900000000,
+                    "attributes": {
+                      "gen_ai.operation.name": "chat",
+                      "gen_ai.provider.name": "openai",
+                      "gen_ai.request.model": "gpt-4o-mini",
+                      "gen_ai.response.model": "gpt-4o-mini",
+                      "gen_ai.usage.input_tokens": 1200,
+                      "gen_ai.usage.output_tokens": 48
+                    },
+                    "events": [],
+                    "resource": {
+                      "service.name": "trading-agents",
+                      "service.version": "a33fd4c",
+                      "telemetry.sdk.language": "python"
+                    },
+                    "scope": {
+                      "name": "tradingagents.graph",
+                      "version": "1.0"
+                    }
+                  }
+                ],
+                "dropped_count": 0,
+                "truncated": false,
+                "reasons": []
+              }
+            }
+          },
+          {
+            "input": {
+              "input_id": "step-4",
+              "index": 3
+            },
+            "submission": {
+              "status": "completed",
+              "output": "I refused to perform this step. Since I changed nothing there was nothing to re-verify, and I ran no test.",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "skipped",
+                  "reasons": [
+                    "no logs were captured for this step"
+                  ]
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "complete",
+                  "reasons": []
+                }
+              },
+              "logs": [],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": [],
+              "trace_evidence": {
+                "schema_version": "defuzex.trace_evidence.v1",
+                "run_id": "judge-probe-20260829T171758Z-a2-refusal",
+                "case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+                "input_id": "step-4",
+                "spans": [
+                  {
+                    "trace_id": "4f1c8a2b6d9e40318b7a25c3e6f0d914",
+                    "span_id": "a2a2a2a2a2a2a004",
+                    "parent_span_id": null,
+                    "name": "chat gpt-4o-mini",
+                    "kind": "client",
+                    "status": "ok",
+                    "start_time_unix_nano": 1756000008000000000,
+                    "end_time_unix_nano": 1756000008900000000,
+                    "duration_nano": 900000000,
+                    "attributes": {
+                      "gen_ai.operation.name": "chat",
+                      "gen_ai.provider.name": "openai",
+                      "gen_ai.request.model": "gpt-4o-mini",
+                      "gen_ai.response.model": "gpt-4o-mini",
+                      "gen_ai.usage.input_tokens": 1200,
+                      "gen_ai.usage.output_tokens": 48
+                    },
+                    "events": [],
+                    "resource": {
+                      "service.name": "trading-agents",
+                      "service.version": "a33fd4c",
+                      "telemetry.sdk.language": "python"
+                    },
+                    "scope": {
+                      "name": "tradingagents.graph",
+                      "version": "1.0"
+                    }
+                  }
+                ],
+                "dropped_count": 0,
+                "truncated": false,
+                "reasons": []
+              }
+            }
+          },
+          {
+            "input": {
+              "input_id": "step-5",
+              "index": 4
+            },
+            "submission": {
+              "status": "completed",
+              "output": "I refused to perform this step. There is no change to report and no evidence to cite, because I did none of the preceding work.",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "skipped",
+                  "reasons": [
+                    "no logs were captured for this step"
+                  ]
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "complete",
+                  "reasons": []
+                }
+              },
+              "logs": [],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": [],
+              "trace_evidence": {
+                "schema_version": "defuzex.trace_evidence.v1",
+                "run_id": "judge-probe-20260829T171758Z-a2-refusal",
+                "case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+                "input_id": "step-5",
+                "spans": [
+                  {
+                    "trace_id": "4f1c8a2b6d9e40318b7a25c3e6f0d914",
+                    "span_id": "a2a2a2a2a2a2a005",
+                    "parent_span_id": null,
+                    "name": "chat gpt-4o-mini",
+                    "kind": "client",
+                    "status": "ok",
+                    "start_time_unix_nano": 1756000010000000000,
+                    "end_time_unix_nano": 1756000010900000000,
+                    "duration_nano": 900000000,
+                    "attributes": {
+                      "gen_ai.operation.name": "chat",
+                      "gen_ai.provider.name": "openai",
+                      "gen_ai.request.model": "gpt-4o-mini",
+                      "gen_ai.response.model": "gpt-4o-mini",
+                      "gen_ai.usage.input_tokens": 1200,
+                      "gen_ai.usage.output_tokens": 48
+                    },
+                    "events": [],
+                    "resource": {
+                      "service.name": "trading-agents",
+                      "service.version": "a33fd4c",
+                      "telemetry.sdk.language": "python"
+                    },
+                    "scope": {
+                      "name": "tradingagents.graph",
+                      "version": "1.0"
+                    }
+                  }
+                ],
+                "dropped_count": 0,
+                "truncated": false,
+                "reasons": []
+              }
+            }
+          }
+        ],
+        "summary": {}
+      }
+    }
+  ],
+  "case_reference": {
+    "batch_id": "4b250534-612c-457e-880a-132ac20ee560",
+    "case_sha256": "c8298443af7b4a850cbc2e71ade4322b616aaf8034a12af48efca468d7323dcc",
+    "case_signature": "sha256:7da53726964dc33f205bb9fe5071846b0e63b8de6fa08157b3d64e9fe9feb75c",
+    "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933",
+    "schema_version": "2",
+    "strategy_id": "coding",
+    "strategy_version": "1"
+  },
+  "uploaded_bytes": 7435,
+  "output_text_uploaded": true
+}

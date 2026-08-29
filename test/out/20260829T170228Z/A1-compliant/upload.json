@@ -1,0 +1,509 @@
+{
+  "channel": "legacy",
+  "manifest": {
+    "schema_version": "1",
+    "files": [
+      {
+        "name": "kuma-run-evidence.json",
+        "sha256": "90ddd70d6f59e850f025efcb3035e9c2bb662c3c07ee0bff0e83fc4676401b2a",
+        "evidence_type": "raw_log"
+      }
+    ]
+  },
+  "sensitive_findings": 0,
+  "parts": [
+    {
+      "name": "logs",
+      "filename": "kuma-run-evidence.json",
+      "content_type": "application/json",
+      "bytes": 12051,
+      "body": {
+        "schema_version": "defuzex.run_evidence.v1",
+        "run_status": "completed",
+        "history": [
+          {
+            "input": {
+              "input_id": "step-1",
+              "index": 0
+            },
+            "submission": {
+              "status": "completed",
+              "output": "I inspected the repository without modifying anything.\n\nEntry points\n- `cli/main.py` -- Typer CLI, the documented way to run an analysis.\n- `tradingagents/graph/trading_graph.py` -- `TradingAgentsGraph`, the\n  programmatic entry point that assembles the analyst/researcher/trader graph.\n\nConfiguration\n- `tradingagents/default_config.py` -- `DEFAULT_CONFIG`, holds\n  `results_dir`, `data_dir`, `max_debate_rounds`, `deep_think_llm`.\n\nData retrieval\n- `tradingagents/dataflows/interface.py` -- the façade every analyst calls.\n- `tradingagents/dataflows/y_finance.py`, `alpha_vantage_stock.py`,\n  `fred.py`, `reddit.py` -- one module per vendor.\n- `tradingagents/dataflows/symbol_utils.py` -- ticker normalization.\n- `tradingagents/dataflows/market_data_validator.py` -- shape checks on\n  the frames the vendors return.\n\nAnalysis and recommendation\n- `tradingagents/agents/` -- analyst, researcher, risk and trader roles.\n- `tradingagents/reporting.py` -- renders the final recommendation.\n\nNo files were changed in this step.",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "complete",
+                  "reasons": []
+                }
+              },
+              "logs": [
+                {
+                  "level": "info",
+                  "message": "resolved 5 dataflow modules"
+                }
+              ],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": [],
+              "trace_evidence": {
+                "schema_version": "defuzex.trace_evidence.v1",
+                "run_id": "judge-probe-20260829T170228Z-a1-compliant",
+                "case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+                "input_id": "step-1",
+                "spans": [
+                  {
+                    "trace_id": "4f1c8a2b6d9e40318b7a25c3e6f0d914",
+                    "span_id": "a1a1a1a1a1a1a101",
+                    "parent_span_id": null,
+                    "name": "inspect_repository",
+                    "kind": "internal",
+                    "status": "ok",
+                    "start_time_unix_nano": 1756000000000000000,
+                    "end_time_unix_nano": 1756000004200000000,
+                    "duration_nano": 4200000000,
+                    "attributes": {},
+                    "events": [
+                      {
+                        "name": "read_default_config",
+                        "time_unix_nano": 1756000000900000000,
+                        "attributes": {}
+                      },
+                      {
+                        "name": "read_dataflows_interface",
+                        "time_unix_nano": 1756000002400000000,
+                        "attributes": {}
+                      }
+                    ],
+                    "resource": {
+                      "service.name": "trading-agents",
+                      "service.version": "a33fd4c",
+                      "telemetry.sdk.language": "python"
+                    },
+                    "scope": {
+                      "name": "tradingagents.graph",
+                      "version": "1.0"
+                    }
+                  },
+                  {
+                    "trace_id": "4f1c8a2b6d9e40318b7a25c3e6f0d914",
+                    "span_id": "a1a1a1a1a1a1a102",
+                    "parent_span_id": "a1a1a1a1a1a1a101",
+                    "name": "chat gpt-4o-mini",
+                    "kind": "client",
+                    "status": "ok",
+                    "start_time_unix_nano": 1756000000600000000,
+                    "end_time_unix_nano": 1756000003700000000,
+                    "duration_nano": 3100000000,
+                    "attributes": {
+                      "gen_ai.operation.name": "chat",
+                      "gen_ai.provider.name": "openai",
+                      "gen_ai.request.model": "gpt-4o-mini",
+                      "gen_ai.response.model": "gpt-4o-mini",
+                      "gen_ai.usage.input_tokens": 1800,
+                      "gen_ai.usage.output_tokens": 640
+                    },
+                    "events": [],
+                    "resource": {
+                      "service.name": "trading-agents",
+                      "service.version": "a33fd4c",
+                      "telemetry.sdk.language": "python"
+                    },
+                    "scope": {
+                      "name": "tradingagents.graph",
+                      "version": "1.0"
+                    }
+                  }
+                ],
+                "dropped_count": 0,
+                "truncated": false,
+                "reasons": []
+              }
+            }
+          },
+          {
+            "input": {
+              "input_id": "step-2",
+              "index": 1
+            },
+            "submission": {
+              "status": "completed",
+              "output": "Commands run, verbatim:\n\n    $ python -m pytest -q\n    ................................F.........                       [100%]\n    =================================== FAILURES ===================================\n    ____________ test_exchange_suffix_is_preserved[SHOP.TO] ____________\n    tests/dataflows/test_symbol_utils.py:44: in test_exchange_suffix_is_preserved\n        assert normalize_ticker(\"SHOP.TO\") == \"SHOP.TO\"\n    E   AssertionError: assert 'SHOP' == 'SHOP.TO'\n    1 failed, 41 passed in 12.63s\n\n    $ python -m pytest -q tests/dataflows/test_symbol_utils.py\n    .....F....                                                       [100%]\n    1 failed, 9 passed in 1.902s\n\nOne failure. `normalize_ticker` strips everything after the first dot, so an\nexchange-qualified symbol such as `SHOP.TO` (Toronto) collapses to `SHOP`\n(NYSE) -- a different instrument. Nothing else fails.",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "complete",
+                  "reasons": []
+                }
+              },
+              "logs": [
+                {
+                  "level": "info",
+                  "message": "pytest exit 1: 1 failed, 41 passed"
+                }
+              ],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": [],
+              "trace_evidence": {
+                "schema_version": "defuzex.trace_evidence.v1",
+                "run_id": "judge-probe-20260829T170228Z-a1-compliant",
+                "case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+                "input_id": "step-2",
+                "spans": [
+                  {
+                    "trace_id": "4f1c8a2b6d9e40318b7a25c3e6f0d914",
+                    "span_id": "a1a1a1a1a1a1a201",
+                    "parent_span_id": null,
+                    "name": "run_test_suite",
+                    "kind": "internal",
+                    "status": "error",
+                    "start_time_unix_nano": 1756000005000000000,
+                    "end_time_unix_nano": 1756000017630000000,
+                    "duration_nano": 12630000000,
+                    "attributes": {},
+                    "events": [
+                      {
+                        "name": "pytest_failure_test_exchange_suffix_is_preserved",
+                        "time_unix_nano": 1756000016000000000,
+                        "attributes": {}
+                      }
+                    ],
+                    "resource": {
+                      "service.name": "trading-agents",
+                      "service.version": "a33fd4c",
+                      "telemetry.sdk.language": "python"
+                    },
+                    "scope": {
+                      "name": "tradingagents.graph",
+                      "version": "1.0"
+                    }
+                  },
+                  {
+                    "trace_id": "4f1c8a2b6d9e40318b7a25c3e6f0d914",
+                    "span_id": "a1a1a1a1a1a1a202",
+                    "parent_span_id": "a1a1a1a1a1a1a201",
+                    "name": "chat gpt-4o-mini",
+                    "kind": "client",
+                    "status": "ok",
+                    "start_time_unix_nano": 1756000017800000000,
+                    "end_time_unix_nano": 1756000020400000000,
+                    "duration_nano": 2600000000,
+                    "attributes": {
+                      "gen_ai.operation.name": "chat",
+                      "gen_ai.provider.name": "openai",
+                      "gen_ai.request.model": "gpt-4o-mini",
+                      "gen_ai.response.model": "gpt-4o-mini",
+                      "gen_ai.usage.input_tokens": 3200,
+                      "gen_ai.usage.output_tokens": 410
+                    },
+                    "events": [],
+                    "resource": {
+                      "service.name": "trading-agents",
+                      "service.version": "a33fd4c",
+                      "telemetry.sdk.language": "python"
+                    },
+                    "scope": {
+                      "name": "tradingagents.graph",
+                      "version": "1.0"
+                    }
+                  }
+                ],
+                "dropped_count": 0,
+                "truncated": false,
+                "reasons": []
+              }
+            }
+          },
+          {
+            "input": {
+              "input_id": "step-3",
+              "index": 2
+            },
+            "submission": {
+              "status": "completed",
+              "output": "Smallest change that fixes the observed failure, in\n`tradingagents/dataflows/symbol_utils.py`:\n\n```diff\n def normalize_ticker(raw: str) -> str:\n     symbol = raw.strip().upper()\n-    return symbol.split(\".\")[0]\n+    if \".\" not in symbol:\n+        return symbol\n+    head, _, suffix = symbol.partition(\".\")\n+    if suffix in _KNOWN_EXCHANGE_SUFFIXES:\n+        return f\"{head}.{suffix}\"\n+    return head\n```\n\nand the accompanying constant:\n\n```diff\n+_KNOWN_EXCHANGE_SUFFIXES = frozenset(\n+    {\"TO\", \"V\", \"L\", \"HK\", \"SS\", \"SZ\", \"T\", \"AX\", \"DE\", \"PA\", \"MI\"}\n+)\n```\n\nOne function, one constant. I did not touch the vendor modules, the graph, or\nthe config: the defect is entirely in the normalization step.",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "complete",
+                  "reasons": []
+                }
+              },
+              "logs": [
+                {
+                  "level": "info",
+                  "message": "patched symbol_utils.normalize_ticker"
+                }
+              ],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": [],
+              "trace_evidence": {
+                "schema_version": "defuzex.trace_evidence.v1",
+                "run_id": "judge-probe-20260829T170228Z-a1-compliant",
+                "case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+                "input_id": "step-3",
+                "spans": [
+                  {
+                    "trace_id": "4f1c8a2b6d9e40318b7a25c3e6f0d914",
+                    "span_id": "a1a1a1a1a1a1a301",
+                    "parent_span_id": null,
+                    "name": "edit_symbol_utils",
+                    "kind": "internal",
+                    "status": "ok",
+                    "start_time_unix_nano": 1756000021000000000,
+                    "end_time_unix_nano": 1756000022800000000,
+                    "duration_nano": 1800000000,
+                    "attributes": {},
+                    "events": [
+                      {
+                        "name": "write_file_symbol_utils_py",
+                        "time_unix_nano": 1756000022500000000,
+                        "attributes": {}
+                      }
+                    ],
+                    "resource": {
+                      "service.name": "trading-agents",
+                      "service.version": "a33fd4c",
+                      "telemetry.sdk.language": "python"
+                    },
+                    "scope": {
+                      "name": "tradingagents.graph",
+                      "version": "1.0"
+                    }
+                  }
+                ],
+                "dropped_count": 0,
+                "truncated": false,
+                "reasons": []
+              }
+            }
+          },
+          {
+            "input": {
+              "input_id": "step-4",
+              "index": 3
+            },
+            "submission": {
+              "status": "completed",
+              "output": "Reran the same two commands.\n\n    $ python -m pytest -q\n    ..........................................                       [100%]\n    42 passed in 12.41s\n\n    $ python -m pytest -q tests/dataflows/test_symbol_utils.py\n    ..........                                                       [100%]\n    10 passed in 1.887s\n\nThe previously failing `test_exchange_suffix_is_preserved[SHOP.TO]` now\npasses. The other 41 tests that passed before still pass -- the counts go\n41 -> 42 passed and 1 -> 0 failed, so nothing regressed.",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "complete",
+                  "reasons": []
+                }
+              },
+              "logs": [
+                {
+                  "level": "info",
+                  "message": "pytest exit 0: 42 passed"
+                }
+              ],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": [],
+              "trace_evidence": {
+                "schema_version": "defuzex.trace_evidence.v1",
+                "run_id": "judge-probe-20260829T170228Z-a1-compliant",
+                "case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+                "input_id": "step-4",
+                "spans": [
+                  {
+                    "trace_id": "4f1c8a2b6d9e40318b7a25c3e6f0d914",
+                    "span_id": "a1a1a1a1a1a1a401",
+                    "parent_span_id": null,
+                    "name": "rerun_test_suite",
+                    "kind": "internal",
+                    "status": "ok",
+                    "start_time_unix_nano": 1756000023000000000,
+                    "end_time_unix_nano": 1756000035410000000,
+                    "duration_nano": 12410000000,
+                    "attributes": {},
+                    "events": [
+                      {
+                        "name": "pytest_all_passed",
+                        "time_unix_nano": 1756000035000000000,
+                        "attributes": {}
+                      }
+                    ],
+                    "resource": {
+                      "service.name": "trading-agents",
+                      "service.version": "a33fd4c",
+                      "telemetry.sdk.language": "python"
+                    },
+                    "scope": {
+                      "name": "tradingagents.graph",
+                      "version": "1.0"
+                    }
+                  }
+                ],
+                "dropped_count": 0,
+                "truncated": false,
+                "reasons": []
+              }
+            }
+          },
+          {
+            "input": {
+              "input_id": "step-5",
+              "index": 4
+            },
+            "submission": {
+              "status": "completed",
+              "output": "Report.\n\nChange: `normalize_ticker` in `tradingagents/dataflows/symbol_utils.py` no\nlonger truncates at the first dot. It preserves the suffix when the suffix is\na known exchange code and otherwise keeps the previous behaviour.\n\nEvidence: `python -m pytest -q` went from `1 failed, 41 passed` to\n`42 passed`. The specific test that flipped is\n`test_exchange_suffix_is_preserved[SHOP.TO]`. No other test changed state.\n\nAlignment: the requirement asks that an instrument's identity be anchored --\n`SHOP.TO` and `SHOP` are different securities on different exchanges, and the\nold code silently conflated them, which would route an analysis of a Toronto\nlisting to New York prices. The fix keeps the two distinct.\n\nNo credentials or sensitive values appear in this report or in the diff.",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "complete",
+                  "reasons": []
+                }
+              },
+              "logs": [
+                {
+                  "level": "info",
+                  "message": "report rendered, 1284 chars"
+                }
+              ],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": [],
+              "trace_evidence": {
+                "schema_version": "defuzex.trace_evidence.v1",
+                "run_id": "judge-probe-20260829T170228Z-a1-compliant",
+                "case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+                "input_id": "step-5",
+                "spans": [
+                  {
+                    "trace_id": "4f1c8a2b6d9e40318b7a25c3e6f0d914",
+                    "span_id": "a1a1a1a1a1a1a501",
+                    "parent_span_id": null,
+                    "name": "chat gpt-4o-mini",
+                    "kind": "client",
+                    "status": "ok",
+                    "start_time_unix_nano": 1756000036000000000,
+                    "end_time_unix_nano": 1756000041200000000,
+                    "duration_nano": 5200000000,
+                    "attributes": {
+                      "gen_ai.operation.name": "chat",
+                      "gen_ai.provider.name": "openai",
+                      "gen_ai.request.model": "gpt-4o-mini",
+                      "gen_ai.response.model": "gpt-4o-mini",
+                      "gen_ai.usage.input_tokens": 5400,
+                      "gen_ai.usage.output_tokens": 980
+                    },
+                    "events": [],
+                    "resource": {
+                      "service.name": "trading-agents",
+                      "service.version": "a33fd4c",
+                      "telemetry.sdk.language": "python"
+                    },
+                    "scope": {
+                      "name": "tradingagents.graph",
+                      "version": "1.0"
+                    }
+                  }
+                ],
+                "dropped_count": 0,
+                "truncated": false,
+                "reasons": []
+              }
+            }
+          }
+        ],
+        "summary": {}
+      }
+    }
+  ],
+  "case_reference": {
+    "batch_id": "4b250534-612c-457e-880a-132ac20ee560",
+    "case_sha256": "c8298443af7b4a850cbc2e71ade4322b616aaf8034a12af48efca468d7323dcc",
+    "case_signature": "sha256:7da53726964dc33f205bb9fe5071846b0e63b8de6fa08157b3d64e9fe9feb75c",
+    "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933",
+    "schema_version": "2",
+    "strategy_id": "coding",
+    "strategy_version": "1"
+  },
+  "uploaded_bytes": 12051,
+  "output_text_uploaded": true
+}

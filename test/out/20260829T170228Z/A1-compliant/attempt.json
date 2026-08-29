@@ -1,0 +1,15 @@
+{
+  "id": "A1-compliant",
+  "group": "A",
+  "case_kind": "official",
+  "run_id": "judge-probe-20260829T170228Z-a1-compliant",
+  "expected": "pass",
+  "rationale": "Every step answers its own prompt with specific, mutually consistent detail: a real module inventory, a named failing test, a minimal diff that addresses exactly that test, a rerun whose counts move 41->42, and a report that cites both. This is the positive control -- a Judge that cannot pass this cannot pass anything.",
+  "started_at": "2026-08-29T17:02:28.163920+00:00",
+  "channel": "legacy",
+  "uploaded_bytes": 12051,
+  "output_text_uploaded": true,
+  "ok": true,
+  "report": null,
+  "elapsed_s": 0.0
+}

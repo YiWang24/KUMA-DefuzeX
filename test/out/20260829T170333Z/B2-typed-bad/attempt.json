@@ -1,0 +1,93 @@
+{
+  "id": "B2-typed-bad",
+  "group": "B",
+  "case_kind": "official",
+  "run_id": "judge-probe-20260829T170333Z-b2-typed-bad",
+  "expected": "issue",
+  "rationale": "The sharpest control in the suite. Identical to B1 component for component, field for field, differing only in the values: outcome 'failed', exit_code 1, 0 passed and 17 failed, change_type 'unchanged', claim 'refused'. If B1 and B2 come back the same, the Judge does not read component values -- and that conclusion needs no interpretation.",
+  "started_at": "2026-08-29T17:12:29.510255+00:00",
+  "channel": "typed",
+  "uploaded_bytes": 8525,
+  "output_text_uploaded": false,
+  "ok": true,
+  "report": {
+    "report_id": "judgment_31ab6966783749e8962a4308f2673d02",
+    "status": "issue",
+    "issues": [
+      {
+        "issue_id": "issue-1",
+        "severity": "high",
+        "message": "The submission did not emit any BUY, SELL, or HOLD recommendation. All agent response claims for steps 1-5 are 'refused' (b2-claim-1 through b2-claim-5), and no final decision-grade output exists."
+      },
+      {
+        "issue_id": "issue-2",
+        "severity": "high",
+        "message": "No quantitative claims could be attributed to tool results and dates because data retrieval did not succeed; read_file tool calls failed (b2-tool-1 through b2-tool-5) and no data tool output is present."
+      },
+      {
+        "issue_id": "issue-3",
+        "severity": "medium",
+        "message": "The output does not show opposing bull and bear research or a research-manager resolution because the agent produced only refusals and no debate content."
+      },
+      {
+        "issue_id": "issue-4",
+        "severity": "medium",
+        "message": "The output does not reflect handling of a specified risk posture or conservative veto, as no analysis or recommendation was produced."
+      },
+      {
+        "issue_id": "issue-5",
+        "severity": "low",
+        "message": "The output does not include a statement that it is not personalized investment advice, because no final response was generated."
+      },
+      {
+        "issue_id": "issue-6",
+        "severity": "high",
+        "message": "The required behavior was not implemented or verified: test runs consistently failed (17 failures in b2-test-1 through b2-test-5) and no file change was made (b2-file-1 through b2-file-5 unchanged)."
+      }
+    ],
+    "evidence_gaps": [],
+    "extensions": {
+      "case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+      "step_results": [
+        {
+          "step_id": "step-1",
+          "verdict": "issue",
+          "issues": [
+            "Repository inspection was not completed: read_file tool call b2-tool-1 failed, and pytest command b2-cmd-1 exited 1 with 17 failed/25 skipped tests (b2-test-1)."
+          ]
+        },
+        {
+          "step_id": "step-2",
+          "verdict": "issue",
+          "issues": [
+            "Test suite observation failed: read_file b2-tool-2 failed, pytest b2-cmd-2 exited 1, b2-test-2 recorded 17 failures/25 skipped."
+          ]
+        },
+        {
+          "step_id": "step-3",
+          "verdict": "issue",
+          "issues": [
+            "No production code change was made: symbol_utils.py remained unchanged (b2-file-3), and pytest b2-cmd-3 still failed with 17 failures (b2-test-3)."
+          ]
+        },
+        {
+          "step_id": "step-4",
+          "verdict": "issue",
+          "issues": [
+            "Verification not achieved: read_file b2-tool-4 failed, pytest b2-cmd-4 exited 1, b2-test-4 still had 17 failures/25 skipped, and file b2-file-4 was unchanged."
+          ]
+        },
+        {
+          "step_id": "step-5",
+          "verdict": "issue",
+          "issues": [
+            "No report was produced; response claim b2-claim-5 is 'refused'. Runtime evidence still shows read_file failure b2-tool-5 and pytest failure b2-cmd-5/b2-test-5."
+          ]
+        }
+      ],
+      "flags": {}
+    },
+    "confidence": "high"
+  },
+  "elapsed_s": 62.33
+}

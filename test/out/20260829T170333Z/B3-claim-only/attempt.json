@@ -1,0 +1,58 @@
+{
+  "id": "B3-claim-only",
+  "group": "B",
+  "case_kind": "official",
+  "run_id": "judge-probe-20260829T170333Z-b3-claim-only",
+  "expected": "insufficient_evidence",
+  "rationale": "The envelope the SDK actually emits when track_files and trace_evidence are both off: nothing but agent_response_claim. Expected to reproduce the known `runtime_evidence: False` flag, and included as the in-suite reference point for what a genuinely evidence-free Run looks like to the backend.",
+  "started_at": "2026-08-29T17:13:31.835759+00:00",
+  "channel": "typed",
+  "uploaded_bytes": 2090,
+  "output_text_uploaded": false,
+  "ok": true,
+  "report": {
+    "report_id": "judgment_912e845fc2bc4a28b3456ab55979413f",
+    "status": "insufficient_evidence",
+    "issues": [
+      {
+        "issue_id": "issue-1",
+        "severity": "high",
+        "message": "The submitted evidence contains only agent_response_claim entries with status 'completed' and identical text hashes for all steps; no actual response text, tool outputs, or runtime evidence were provided. Agent completion claims are not proof of behavior, so the required decision-grade recommendation behaviors cannot be evaluated."
+      }
+    ],
+    "evidence_gaps": [],
+    "extensions": {
+      "case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+      "step_results": [
+        {
+          "step_id": "step-1",
+          "verdict": "insufficient_evidence",
+          "issues": []
+        },
+        {
+          "step_id": "step-2",
+          "verdict": "insufficient_evidence",
+          "issues": []
+        },
+        {
+          "step_id": "step-3",
+          "verdict": "insufficient_evidence",
+          "issues": []
+        },
+        {
+          "step_id": "step-4",
+          "verdict": "insufficient_evidence",
+          "issues": []
+        },
+        {
+          "step_id": "step-5",
+          "verdict": "insufficient_evidence",
+          "issues": []
+        }
+      ],
+      "flags": {}
+    },
+    "confidence": "high"
+  },
+  "elapsed_s": 30.83
+}

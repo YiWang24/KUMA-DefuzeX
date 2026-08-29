@@ -1,0 +1,14 @@
+{
+  "started_at": "2026-08-29T17:17:58.584025+00:00",
+  "base_url": "https://defuzex.ai/api/agentdefuze",
+  "sdk_version": "0.1.0",
+  "sdk_path": "/home/wy/projects/DefuzeX/KUMA-DefuzeX/.claude/worktrees/kuma-judge-probe/src/kuma",
+  "official_case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+  "dry_run": false,
+  "probe_ids": [
+    "A2-refusal",
+    "A3-off-task",
+    "C1-custom-case",
+    "C2-custom-refusal"
+  ]
+}
