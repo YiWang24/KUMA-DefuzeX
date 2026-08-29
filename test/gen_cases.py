@@ -194,9 +194,38 @@ def prepare(
     return "payload", None, context, payload, fingerprint
 
 
+WIRE_LOG: list[dict[str, Any]] = []
+
+
+def recording_transport() -> Any:
+    """Wrap the real transport to record raw responses. Headers are never recorded."""
+
+    from kuma.transport.backend import _wire_transport
+
+    def transport(method: str, url: str, headers: Any, body: bytes | None, timeout: float) -> Any:
+        entry: dict[str, Any] = {"method": method, "url": url}
+        try:
+            response = _wire_transport(method, url, headers, body, timeout)
+        except BaseException as exc:  # noqa: BLE001 - the failure is the record
+            entry["raised"] = f"{type(exc).__name__}: {exc}"
+            entry["status"] = getattr(exc, "status", None)
+            payload = getattr(exc, "payload", None)
+            if payload is not None:
+                entry["payload"] = plain(payload)
+            WIRE_LOG.append(entry)
+            raise
+        entry["status"] = getattr(response, "status", None)
+        entry["payload"] = plain(getattr(response, "payload", response))
+        WIRE_LOG.append(entry)
+        return response
+
+    return transport
+
+
 def generate_once(provider: OfficialCaseProvider, context: CaseGenerationContext) -> dict[str, Any]:
     started = time.monotonic()
     started_at = datetime.now(timezone.utc).isoformat()
+    WIRE_LOG.clear()
     try:
         case = provider.generate_case(context)
     except BaseException as exc:  # noqa: BLE001 - every failure is a result
@@ -206,6 +235,7 @@ def generate_once(provider: OfficialCaseProvider, context: CaseGenerationContext
             "stage": "generate",
             "ok": False,
             "error": describe_error(exc),
+            "wire": list(WIRE_LOG),
         }
     case = plain(case)
     inputs = case.get("inputs", [])
@@ -219,6 +249,7 @@ def generate_once(provider: OfficialCaseProvider, context: CaseGenerationContext
         "input_count": len(inputs),
         "prompts": [item.get("payload") for item in inputs],
         "case": case,
+        "wire": list(WIRE_LOG),
     }
 
 
@@ -340,10 +371,12 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--repeat", type=int, default=10, help="generations per scenario (default 10)")
     parser.add_argument("--only", help="comma-separated scenario ids")
+    parser.add_argument("--max-inputs", type=int, help="override max_inputs for every selected scenario")
     parser.add_argument("--list", action="store_true", help="list scenarios and exit")
     parser.add_argument("--summarize", metavar="RUN_DIR", help="rebuild summary.md/json from a finished run and exit")
     parser.add_argument("--dry-run", action="store_true", help="run local stages only, never call the Backend")
     parser.add_argument("--yes", action="store_true", help="skip the confirmation prompt")
+    parser.add_argument("--capture-wire", action="store_true", help="record raw Backend responses into each attempt (never records headers)")
     parser.add_argument("--base-url", default=os.environ.get("KUMA_BASE_URL") or DEFAULT_BASE_URL)
     parser.add_argument("--timeout", type=float, default=300.0)
     parser.add_argument("--operation-wait-timeout", type=float, default=600.0)
@@ -353,6 +386,9 @@ def main() -> int:
         return resummarize(Path(args.summarize).expanduser().resolve())
 
     defaults, scenarios = load_scenarios(args.only)
+    if args.max_inputs is not None:
+        defaults = {**defaults, "max_inputs": args.max_inputs}
+        scenarios = [{**item, "max_inputs": args.max_inputs} for item in scenarios]
 
     if args.list:
         for scenario in scenarios:
@@ -375,6 +411,7 @@ def main() -> int:
             base_url=args.base_url,
             timeout=args.timeout,
             max_retries=2,
+            transport=recording_transport() if args.capture_wire else None,
         )
         provider = OfficialCaseProvider(
             client,

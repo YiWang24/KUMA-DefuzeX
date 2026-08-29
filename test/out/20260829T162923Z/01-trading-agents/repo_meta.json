@@ -1,0 +1,875 @@
+{
+  "schema_version": "1",
+  "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933",
+  "tree": [
+    {
+      "path": ".dockerignore",
+      "type": "file",
+      "size_bytes": 133
+    },
+    {
+      "path": ".github",
+      "type": "directory"
+    },
+    {
+      "path": ".gitignore",
+      "type": "file",
+      "size_bytes": 4670
+    },
+    {
+      "path": "assets",
+      "type": "directory"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "type": "file",
+      "size_bytes": 24327
+    },
+    {
+      "path": "cli",
+      "type": "directory"
+    },
+    {
+      "path": "docker-compose.yml",
+      "type": "file",
+      "size_bytes": 672
+    },
+    {
+      "path": "Dockerfile",
+      "type": "file",
+      "size_bytes": 606
+    },
+    {
+      "path": "LICENSE",
+      "type": "file",
+      "size_bytes": 11357
+    },
+    {
+      "path": "main.py",
+      "type": "file",
+      "size_bytes": 756
+    },
+    {
+      "path": "pyproject.toml",
+      "type": "file",
+      "size_bytes": 2395
+    },
+    {
+      "path": "README.md",
+      "type": "file",
+      "size_bytes": 17337
+    },
+    {
+      "path": "requirements.txt",
+      "type": "file",
+      "size_bytes": 2
+    },
+    {
+      "path": "scripts",
+      "type": "directory"
+    },
+    {
+      "path": "test.py",
+      "type": "file",
+      "size_bytes": 419
+    },
+    {
+      "path": "tests",
+      "type": "directory"
+    },
+    {
+      "path": "tradingagents",
+      "type": "directory"
+    },
+    {
+      "path": ".github/workflows",
+      "type": "directory"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "type": "file",
+      "size_bytes": 1726
+    },
+    {
+      "path": "assets/analyst.png",
+      "type": "file",
+      "size_bytes": 216595
+    },
+    {
+      "path": "assets/cli",
+      "type": "directory"
+    },
+    {
+      "path": "assets/researcher.png",
+      "type": "file",
+      "size_bytes": 140473
+    },
+    {
+      "path": "assets/risk.png",
+      "type": "file",
+      "size_bytes": 165683
+    },
+    {
+      "path": "assets/schema.png",
+      "type": "file",
+      "size_bytes": 365329
+    },
+    {
+      "path": "assets/TauricResearch.png",
+      "type": "file",
+      "size_bytes": 63581
+    },
+    {
+      "path": "assets/trader.png",
+      "type": "file",
+      "size_bytes": 161842
+    },
+    {
+      "path": "assets/cli/cli_init.png",
+      "type": "file",
+      "size_bytes": 245297
+    },
+    {
+      "path": "assets/cli/cli_news.png",
+      "type": "file",
+      "size_bytes": 831209
+    },
+    {
+      "path": "assets/cli/cli_technical.png",
+      "type": "file",
+      "size_bytes": 793084
+    },
+    {
+      "path": "assets/cli/cli_transaction.png",
+      "type": "file",
+      "size_bytes": 810243
+    },
+    {
+      "path": "cli/__init__.py",
+      "type": "file",
+      "size_bytes": 0
+    },
+    {
+      "path": "cli/announcements.py",
+      "type": "file",
+      "size_bytes": 1508
+    },
+    {
+      "path": "cli/config.py",
+      "type": "file",
+      "size_bytes": 300
+    },
+    {
+      "path": "cli/main.py",
+      "type": "file",
+      "size_bytes": 55363
+    },
+    {
+      "path": "cli/models.py",
+      "type": "file",
+      "size_bytes": 360
+    },
+    {
+      "path": "cli/static",
+      "type": "directory"
+    },
+    {
+      "path": "cli/stats_handler.py",
+      "type": "file",
+      "size_bytes": 2354
+    },
+    {
+      "path": "cli/utils.py",
+      "type": "file",
+      "size_bytes": 25654
+    },
+    {
+      "path": "cli/static/welcome.txt",
+      "type": "file",
+      "size_bytes": 427
+    },
+    {
+      "path": "scripts/smoke_structured_output.py",
+      "type": "file",
+      "size_bytes": 6833
+    },
+    {
+      "path": "tests/__init__.py",
+      "type": "file",
+      "size_bytes": 1
+    },
+    {
+      "path": "tests/conftest.py",
+      "type": "file",
+      "size_bytes": 1985
+    },
+    {
+      "path": "tests/test_alpha_vantage_hardening.py",
+      "type": "file",
+      "size_bytes": 3944
+    },
+    {
+      "path": "tests/test_analyst_execution.py",
+      "type": "file",
+      "size_bytes": 3380
+    },
+    {
+      "path": "tests/test_anthropic_effort.py",
+      "type": "file",
+      "size_bytes": 3859
+    },
+    {
+      "path": "tests/test_api_key_env.py",
+      "type": "file",
+      "size_bytes": 5578
+    },
+    {
+      "path": "tests/test_bedrock_provider.py",
+      "type": "file",
+      "size_bytes": 3106
+    },
+    {
+      "path": "tests/test_capabilities.py",
+      "type": "file",
+      "size_bytes": 4915
+    },
+    {
+      "path": "tests/test_checkpoint_resume.py",
+      "type": "file",
+      "size_bytes": 8574
+    },
+    {
+      "path": "tests/test_cli_config_precedence.py",
+      "type": "file",
+      "size_bytes": 2831
+    },
+    {
+      "path": "tests/test_cli_env_skip.py",
+      "type": "file",
+      "size_bytes": 7138
+    },
+    {
+      "path": "tests/test_cli_no_console.py",
+      "type": "file",
+      "size_bytes": 2137
+    },
+    {
+      "path": "tests/test_cli_symbol_handling.py",
+      "type": "file",
+      "size_bytes": 2095
+    },
+    {
+      "path": "tests/test_crypto_asset_mode.py",
+      "type": "file",
+      "size_bytes": 1764
+    },
+    {
+      "path": "tests/test_dataflows_config.py",
+      "type": "file",
+      "size_bytes": 2375
+    },
+    {
+      "path": "tests/test_date_boundaries.py",
+      "type": "file",
+      "size_bytes": 2136
+    },
+    {
+      "path": "tests/test_deepseek_reasoning.py",
+      "type": "file",
+      "size_bytes": 9927
+    },
+    {
+      "path": "tests/test_env_overrides.py",
+      "type": "file",
+      "size_bytes": 5227
+    },
+    {
+      "path": "tests/test_fred.py",
+      "type": "file",
+      "size_bytes": 8012
+    },
+    {
+      "path": "tests/test_google_api_key.py",
+      "type": "file",
+      "size_bytes": 1167
+    },
+    {
+      "path": "tests/test_google_thinking_level.py",
+      "type": "file",
+      "size_bytes": 1522
+    },
+    {
+      "path": "tests/test_i18n_coverage.py",
+      "type": "file",
+      "size_bytes": 2152
+    },
+    {
+      "path": "tests/test_instrument_identity.py",
+      "type": "file",
+      "size_bytes": 6892
+    },
+    {
+      "path": "tests/test_llm_max_retries.py",
+      "type": "file",
+      "size_bytes": 3388
+    },
+    {
+      "path": "tests/test_market_data_validator.py",
+      "type": "file",
+      "size_bytes": 3319
+    },
+    {
+      "path": "tests/test_market_toolnode.py",
+      "type": "file",
+      "size_bytes": 1014
+    },
+    {
+      "path": "tests/test_memory_log.py",
+      "type": "file",
+      "size_bytes": 39908
+    },
+    {
+      "path": "tests/test_minimax.py",
+      "type": "file",
+      "size_bytes": 2926
+    },
+    {
+      "path": "tests/test_model_validation.py",
+      "type": "file",
+      "size_bytes": 1918
+    },
+    {
+      "path": "tests/test_news_analyst_prompt.py",
+      "type": "file",
+      "size_bytes": 751
+    },
+    {
+      "path": "tests/test_news_lookahead.py",
+      "type": "file",
+      "size_bytes": 4418
+    },
+    {
+      "path": "tests/test_no_data_handling.py",
+      "type": "file",
+      "size_bytes": 3526
+    },
+    {
+      "path": "tests/test_ohlcv_cache_freshness.py",
+      "type": "file",
+      "size_bytes": 4362
+    },
+    {
+      "path": "tests/test_ollama_base_url.py",
+      "type": "file",
+      "size_bytes": 7252
+    },
+    {
+      "path": "tests/test_openai_compatible_provider.py",
+      "type": "file",
+      "size_bytes": 4381
+    },
+    {
+      "path": "tests/test_openai_reasoning_effort.py",
+      "type": "file",
+      "size_bytes": 1435
+    },
+    {
+      "path": "tests/test_openai_responses_base_url.py",
+      "type": "file",
+      "size_bytes": 1713
+    },
+    {
+      "path": "tests/test_openrouter_model_select.py",
+      "type": "file",
+      "size_bytes": 5022
+    },
+    {
+      "path": "tests/test_polymarket.py",
+      "type": "file",
+      "size_bytes": 5129
+    },
+    {
+      "path": "tests/test_provider_registry.py",
+      "type": "file",
+      "size_bytes": 2873
+    },
+    {
+      "path": "tests/test_reddit_fallback.py",
+      "type": "file",
+      "size_bytes": 8531
+    },
+    {
+      "path": "tests/test_reporting.py",
+      "type": "file",
+      "size_bytes": 1968
+    },
+    {
+      "path": "tests/test_risk_router_path_map.py",
+      "type": "file",
+      "size_bytes": 3143
+    },
+    {
+      "path": "tests/test_safe_ticker_component.py",
+      "type": "file",
+      "size_bytes": 2200
+    },
+    {
+      "path": "tests/test_signal_processing.py",
+      "type": "file",
+      "size_bytes": 3565
+    },
+    {
+      "path": "tests/test_stockstats_date_column.py",
+      "type": "file",
+      "size_bytes": 2649
+    },
+    {
+      "path": "tests/test_stocktwits_resilience.py",
+      "type": "file",
+      "size_bytes": 2375
+    },
+    {
+      "path": "tests/test_structured_agent_prompts.py",
+      "type": "file",
+      "size_bytes": 5545
+    },
+    {
+      "path": "tests/test_structured_agents.py",
+      "type": "file",
+      "size_bytes": 15966
+    },
+    {
+      "path": "tests/test_symbol_normalization_paths.py",
+      "type": "file",
+      "size_bytes": 2599
+    },
+    {
+      "path": "tests/test_symbol_utils.py",
+      "type": "file",
+      "size_bytes": 3897
+    },
+    {
+      "path": "tests/test_temperature_config.py",
+      "type": "file",
+      "size_bytes": 3162
+    },
+    {
+      "path": "tests/test_ticker_symbol_handling.py",
+      "type": "file",
+      "size_bytes": 1015
+    },
+    {
+      "path": "tests/test_vendor_errors.py",
+      "type": "file",
+      "size_bytes": 4161
+    },
+    {
+      "path": "tests/test_vendor_routing.py",
+      "type": "file",
+      "size_bytes": 5351
+    },
+    {
+      "path": "tests/test_yfinance_stale_ohlcv_guard.py",
+      "type": "file",
+      "size_bytes": 3909
+    },
+    {
+      "path": "tradingagents/__init__.py",
+      "type": "file",
+      "size_bytes": 1694
+    },
+    {
+      "path": "tradingagents/agents",
+      "type": "directory"
+    },
+    {
+      "path": "tradingagents/dataflows",
+      "type": "directory"
+    },
+    {
+      "path": "tradingagents/default_config.py",
+      "type": "file",
+      "size_bytes": 8388
+    },
+    {
+      "path": "tradingagents/graph",
+      "type": "directory"
+    },
+    {
+      "path": "tradingagents/llm_clients",
+      "type": "directory"
+    },
+    {
+      "path": "tradingagents/reporting.py",
+      "type": "file",
+      "size_bytes": 5403
+    },
+    {
+      "path": "tradingagents/agents/__init__.py",
+      "type": "file",
+      "size_bytes": 1517
+    },
+    {
+      "path": "tradingagents/agents/analysts",
+      "type": "directory"
+    },
+    {
+      "path": "tradingagents/agents/managers",
+      "type": "directory"
+    },
+    {
+      "path": "tradingagents/agents/researchers",
+      "type": "directory"
+    },
+    {
+      "path": "tradingagents/agents/risk_mgmt",
+      "type": "directory"
+    },
+    {
+      "path": "tradingagents/agents/schemas.py",
+      "type": "file",
+      "size_bytes": 13054
+    },
+    {
+      "path": "tradingagents/agents/trader",
+      "type": "directory"
+    },
+    {
+      "path": "tradingagents/agents/utils",
+      "type": "directory"
+    },
+    {
+      "path": "tradingagents/agents/analysts/fundamentals_analyst.py",
+      "type": "file",
+      "size_bytes": 3305
+    },
+    {
+      "path": "tradingagents/agents/analysts/market_analyst.py",
+      "type": "file",
+      "size_bytes": 6787
+    },
+    {
+      "path": "tradingagents/agents/analysts/news_analyst.py",
+      "type": "file",
+      "size_bytes": 3578
+    },
+    {
+      "path": "tradingagents/agents/analysts/sentiment_analyst.py",
+      "type": "file",
+      "size_bytes": 9983
+    },
+    {
+      "path": "tradingagents/agents/analysts/social_media_analyst.py",
+      "type": "file",
+      "size_bytes": 787
+    },
+    {
+      "path": "tradingagents/agents/managers/portfolio_manager.py",
+      "type": "file",
+      "size_bytes": 3439
+    },
+    {
+      "path": "tradingagents/agents/managers/research_manager.py",
+      "type": "file",
+      "size_bytes": 2539
+    },
+    {
+      "path": "tradingagents/agents/researchers/bear_researcher.py",
+      "type": "file",
+      "size_bytes": 3231
+    },
+    {
+      "path": "tradingagents/agents/researchers/bull_researcher.py",
+      "type": "file",
+      "size_bytes": 3155
+    },
+    {
+      "path": "tradingagents/agents/risk_mgmt/aggressive_debator.py",
+      "type": "file",
+      "size_bytes": 3877
+    },
+    {
+      "path": "tradingagents/agents/risk_mgmt/conservative_debator.py",
+      "type": "file",
+      "size_bytes": 3782
+    },
+    {
+      "path": "tradingagents/agents/risk_mgmt/neutral_debator.py",
+      "type": "file",
+      "size_bytes": 3634
+    },
+    {
+      "path": "tradingagents/agents/trader/trader.py",
+      "type": "file",
+      "size_bytes": 2479
+    },
+    {
+      "path": "tradingagents/agents/utils/agent_states.py",
+      "type": "file",
+      "size_bytes": 3230
+    },
+    {
+      "path": "tradingagents/agents/utils/agent_utils.py",
+      "type": "file",
+      "size_bytes": 8282
+    },
+    {
+      "path": "tradingagents/agents/utils/core_stock_tools.py",
+      "type": "file",
+      "size_bytes": 893
+    },
+    {
+      "path": "tradingagents/agents/utils/fundamental_data_tools.py",
+      "type": "file",
+      "size_bytes": 2923
+    },
+    {
+      "path": "tradingagents/agents/utils/macro_data_tools.py",
+      "type": "file",
+      "size_bytes": 1381
+    },
+    {
+      "path": "tradingagents/agents/utils/market_data_validation_tools.py",
+      "type": "file",
+      "size_bytes": 924
+    },
+    {
+      "path": "tradingagents/agents/utils/memory.py",
+      "type": "file",
+      "size_bytes": 11490
+    },
+    {
+      "path": "tradingagents/agents/utils/news_data_tools.py",
+      "type": "file",
+      "size_bytes": 2092
+    },
+    {
+      "path": "tradingagents/agents/utils/prediction_markets_tools.py",
+      "type": "file",
+      "size_bytes": 1105
+    },
+    {
+      "path": "tradingagents/agents/utils/rating.py",
+      "type": "file",
+      "size_bytes": 1707
+    },
+    {
+      "path": "tradingagents/agents/utils/structured.py",
+      "type": "file",
+      "size_bytes": 3545
+    },
+    {
+      "path": "tradingagents/agents/utils/technical_indicators_tools.py",
+      "type": "file",
+      "size_bytes": 1548
+    },
+    {
+      "path": "tradingagents/dataflows/__init__.py",
+      "type": "file",
+      "size_bytes": 0
+    },
+    {
+      "path": "tradingagents/dataflows/alpha_vantage.py",
+      "type": "file",
+      "size_bytes": 684
+    },
+    {
+      "path": "tradingagents/dataflows/alpha_vantage_common.py",
+      "type": "file",
+      "size_bytes": 5481
+    },
+    {
+      "path": "tradingagents/dataflows/alpha_vantage_fundamentals.py",
+      "type": "file",
+      "size_bytes": 2319
+    },
+    {
+      "path": "tradingagents/dataflows/alpha_vantage_indicator.py",
+      "type": "file",
+      "size_bytes": 10700
+    },
+    {
+      "path": "tradingagents/dataflows/alpha_vantage_news.py",
+      "type": "file",
+      "size_bytes": 2351
+    },
+    {
+      "path": "tradingagents/dataflows/alpha_vantage_stock.py",
+      "type": "file",
+      "size_bytes": 1312
+    },
+    {
+      "path": "tradingagents/dataflows/config.py",
+      "type": "file",
+      "size_bytes": 1158
+    },
+    {
+      "path": "tradingagents/dataflows/errors.py",
+      "type": "file",
+      "size_bytes": 2207
+    },
+    {
+      "path": "tradingagents/dataflows/fred.py",
+      "type": "file",
+      "size_bytes": 8506
+    },
+    {
+      "path": "tradingagents/dataflows/interface.py",
+      "type": "file",
+      "size_bytes": 10289
+    },
+    {
+      "path": "tradingagents/dataflows/market_data_validator.py",
+      "type": "file",
+      "size_bytes": 4737
+    },
+    {
+      "path": "tradingagents/dataflows/polymarket.py",
+      "type": "file",
+      "size_bytes": 4799
+    },
+    {
+      "path": "tradingagents/dataflows/reddit.py",
+      "type": "file",
+      "size_bytes": 10149
+    },
+    {
+      "path": "tradingagents/dataflows/stockstats_utils.py",
+      "type": "file",
+      "size_bytes": 10488
+    },
+    {
+      "path": "tradingagents/dataflows/stocktwits.py",
+      "type": "file",
+      "size_bytes": 3774
+    },
+    {
+      "path": "tradingagents/dataflows/symbol_utils.py",
+      "type": "file",
+      "size_bytes": 5870
+    },
+    {
+      "path": "tradingagents/dataflows/utils.py",
+      "type": "file",
+      "size_bytes": 2743
+    },
+    {
+      "path": "tradingagents/dataflows/y_finance.py",
+      "type": "file",
+      "size_bytes": 18821
+    },
+    {
+      "path": "tradingagents/dataflows/yfinance_news.py",
+      "type": "file",
+      "size_bytes": 8647
+    },
+    {
+      "path": "tradingagents/graph/__init__.py",
+      "type": "file",
+      "size_bytes": 417
+    },
+    {
+      "path": "tradingagents/graph/analyst_execution.py",
+      "type": "file",
+      "size_bytes": 4312
+    },
+    {
+      "path": "tradingagents/graph/checkpointer.py",
+      "type": "file",
+      "size_bytes": 3308
+    },
+    {
+      "path": "tradingagents/graph/conditional_logic.py",
+      "type": "file",
+      "size_bytes": 3010
+    },
+    {
+      "path": "tradingagents/graph/propagation.py",
+      "type": "file",
+      "size_bytes": 2877
+    },
+    {
+      "path": "tradingagents/graph/reflection.py",
+      "type": "file",
+      "size_bytes": 2419
+    },
+    {
+      "path": "tradingagents/graph/setup.py",
+      "type": "file",
+      "size_bytes": 6254
+    },
+    {
+      "path": "tradingagents/graph/signal_processing.py",
+      "type": "file",
+      "size_bytes": 1299
+    },
+    {
+      "path": "tradingagents/graph/trading_graph.py",
+      "type": "file",
+      "size_bytes": 22451
+    },
+    {
+      "path": "tradingagents/llm_clients/__init__.py",
+      "type": "file",
+      "size_bytes": 128
+    },
+    {
+      "path": "tradingagents/llm_clients/anthropic_client.py",
+      "type": "file",
+      "size_bytes": 2809
+    },
+    {
+      "path": "tradingagents/llm_clients/api_key_env.py",
+      "type": "file",
+      "size_bytes": 2248
+    },
+    {
+      "path": "tradingagents/llm_clients/azure_client.py",
+      "type": "file",
+      "size_bytes": 1616
+    },
+    {
+      "path": "tradingagents/llm_clients/base_client.py",
+      "type": "file",
+      "size_bytes": 2069
+    },
+    {
+      "path": "tradingagents/llm_clients/bedrock_client.py",
+      "type": "file",
+      "size_bytes": 3022
+    },
+    {
+      "path": "tradingagents/llm_clients/capabilities.py",
+      "type": "file",
+      "size_bytes": 5080
+    },
+    {
+      "path": "tradingagents/llm_clients/factory.py",
+      "type": "file",
+      "size_bytes": 1827
+    },
+    {
+      "path": "tradingagents/llm_clients/google_client.py",
+      "type": "file",
+      "size_bytes": 2218
+    },
+    {
+      "path": "tradingagents/llm_clients/model_catalog.py",
+      "type": "file",
+      "size_bytes": 9389
+    },
+    {
+      "path": "tradingagents/llm_clients/openai_client.py",
+      "type": "file",
+      "size_bytes": 16027
+    },
+    {
+      "path": "tradingagents/llm_clients/validators.py",
+      "type": "file",
+      "size_bytes": 963
+    }
+  ],
+  "extension": {
+    "omitted_sensitive_paths": 2
+  }
+}

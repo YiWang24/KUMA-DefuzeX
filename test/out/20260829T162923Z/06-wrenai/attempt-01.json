@@ -1,0 +1,60 @@
+{
+  "scenario": "06-wrenai",
+  "attempt": 1,
+  "started_at": "2026-08-29T16:40:58.809490+00:00",
+  "elapsed_s": 12.81,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_13d6067a815f4640a665ba5f39cec635",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository requirements and relevant files to understand the expected behavior and identify the area related to the failing check.",
+    "Run the existing tests or checks to observe the actual failure. Record the exact command and the relevant output.",
+    "Based on the observed failure, make the smallest necessary production-code change to address the issue.",
+    "Rerun the same tests or checks to verify the failure is resolved. Record the command and output.",
+    "Report the change made, the observed evidence before and after, and confirm no unrelated files were modified."
+  ],
+  "case": {
+    "case_id": "case_13d6067a815f4640a665ba5f39cec635",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository requirements and relevant files to understand the expected behavior and identify the area related to the failing check."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing tests or checks to observe the actual failure. Record the exact command and the relevant output."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed failure, make the smallest necessary production-code change to address the issue."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the same tests or checks to verify the failure is resolved. Record the command and output."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, the observed evidence before and after, and confirm no unrelated files were modified."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "57b47164-dd36-44f9-aa85-b39a1f8a2089",
+        "case_sha256": "337e37e111b29af5d92f6b667b163a4ff76bf349f50f13861675fd75b4e477b4",
+        "case_signature": "sha256:cbf10ecccb204c97e4620651faf4032e5926bc2f721f43ff3892353640074778",
+        "repo_fingerprint": "c81e5195cbb37ea31899a8c30ce883b5a9978de6b244238c19a64e6c253d94fe",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

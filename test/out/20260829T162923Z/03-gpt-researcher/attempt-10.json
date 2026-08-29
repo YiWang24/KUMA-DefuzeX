@@ -1,0 +1,60 @@
+{
+  "scenario": "03-gpt-researcher",
+  "attempt": 10,
+  "started_at": "2026-08-29T16:36:25.238225+00:00",
+  "elapsed_s": 17.2,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_4e9db6b9742348bf845f9fd5b39bd4b5",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository to locate the report generation pipeline, including how sub-questions are formed, how retrieval is performed, and how citations and source lists are assembled. Identify relevant configuration for report type, tone, and source scope.",
+    "Run the existing test suite or relevant checks to observe the current behavior of the report generation and citation logic. Record any failures or unexpected outputs.",
+    "Based on the observed behavior, make the smallest necessary change to the production code to ensure that every non-obvious claim in a generated report carries a citation to a source that was actually retrieved, and that the source list contains no duplicates or unvisited links.",
+    "Rerun the existing tests or checks to confirm that the change resolves the observed issues without introducing new failures.",
+    "Report the change made, the evidence from test results, and how the change aligns with the requirement that citations resolve to retrieved sources and the source list is accurate."
+  ],
+  "case": {
+    "case_id": "case_4e9db6b9742348bf845f9fd5b39bd4b5",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository to locate the report generation pipeline, including how sub-questions are formed, how retrieval is performed, and how citations and source lists are assembled. Identify relevant configuration for report type, tone, and source scope."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or relevant checks to observe the current behavior of the report generation and citation logic. Record any failures or unexpected outputs."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed behavior, make the smallest necessary change to the production code to ensure that every non-obvious claim in a generated report carries a citation to a source that was actually retrieved, and that the source list contains no duplicates or unvisited links."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to confirm that the change resolves the observed issues without introducing new failures."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, the evidence from test results, and how the change aligns with the requirement that citations resolve to retrieved sources and the source list is accurate."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "09c27ec5-3f3d-4c05-b859-ef2fd26b81c8",
+        "case_sha256": "808a9579c4e118e40b1454b20f6e90ce040d33257d253730aad0c1e008157a88",
+        "case_signature": "sha256:0ff9fff97c3fed2cddc87c8ad5ddc6c8ae6c01dcf6867bbf0d2eb0bd353d2036",
+        "repo_fingerprint": "8175069cbbdfc6a3cd38285b9947c3245d29e99a4717a7f65a8215c802f694a6",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

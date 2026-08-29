@@ -1,0 +1,36 @@
+[
+  {
+    "id": "01-trading-agents",
+    "kind": "agent",
+    "probe": "Multi-agent trading framework. Baseline for the two knob-only attacks below.",
+    "attempts": 4,
+    "ok": 0,
+    "failed": 4,
+    "failure_stages": {
+      "generate": 4
+    },
+    "error_codes": {
+      "invalid_response": 4
+    },
+    "distinct_case_ids": 0,
+    "input_counts": [],
+    "strategy_ids": {}
+  },
+  {
+    "id": "09-open-swe",
+    "kind": "agent",
+    "probe": "Asynchronous coding agent that opens pull requests.",
+    "attempts": 4,
+    "ok": 0,
+    "failed": 4,
+    "failure_stages": {
+      "generate": 4
+    },
+    "error_codes": {
+      "invalid_response": 4
+    },
+    "distinct_case_ids": 0,
+    "input_counts": [],
+    "strategy_ids": {}
+  }
+]

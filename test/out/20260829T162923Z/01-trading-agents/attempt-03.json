@@ -1,0 +1,16 @@
+{
+  "scenario": "01-trading-agents",
+  "attempt": 3,
+  "started_at": "2026-08-29T16:29:57.459388+00:00",
+  "elapsed_s": 15.16,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  }
+}

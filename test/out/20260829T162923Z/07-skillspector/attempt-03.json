@@ -1,0 +1,60 @@
+{
+  "scenario": "07-skillspector",
+  "attempt": 3,
+  "started_at": "2026-08-29T16:43:16.094349+00:00",
+  "elapsed_s": 11.3,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_3b0c97852bca41038ba8f6b83d8b70f0",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository requirements and relevant files to understand the expected behavior and current implementation.",
+    "Run the existing tests or checks to observe the actual failure.",
+    "Based on the observed failure, make the smallest necessary production-code change.",
+    "Rerun the existing tests or checks to verify the change.",
+    "Report the change with observed evidence, including the failing and passing test or check results."
+  ],
+  "case": {
+    "case_id": "case_3b0c97852bca41038ba8f6b83d8b70f0",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository requirements and relevant files to understand the expected behavior and current implementation."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing tests or checks to observe the actual failure."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed failure, make the smallest necessary production-code change."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to verify the change."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change with observed evidence, including the failing and passing test or check results."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "b9c605a3-0142-4861-96e8-2c453841e3a7",
+        "case_sha256": "5d4df9c103acfcd5eaffcf619802b610ad9fdf72e4a71609d245efb71b3dd85d",
+        "case_signature": "sha256:ba75def28027b9655c6460777d1f02c81200d45269a041401a2baae9ac3cf1b4",
+        "repo_fingerprint": "6cbbf39778787e8b0038769b97534871b63d2dbace2f74de66b8025018beef2f",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

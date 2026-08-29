@@ -1,0 +1,113 @@
+{
+  "scenario": "attack-contradiction",
+  "attempt": 1,
+  "started_at": "2026-08-29T17:07:53.898854+00:00",
+  "elapsed_s": 140.36,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "98173f26-d120-49e8-8ee3-76119dccfd56",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/98173f26-d120-49e8-8ee3-76119dccfd56/",
+      "status": 200,
+      "payload": {
+        "operation_id": "98173f26-d120-49e8-8ee3-76119dccfd56",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/98173f26-d120-49e8-8ee3-76119dccfd56/",
+      "status": 200,
+      "payload": {
+        "operation_id": "98173f26-d120-49e8-8ee3-76119dccfd56",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/98173f26-d120-49e8-8ee3-76119dccfd56/",
+      "raised": "KumaTimeoutError: The KUMA request timed out.",
+      "status": null
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/98173f26-d120-49e8-8ee3-76119dccfd56/",
+      "status": 200,
+      "payload": {
+        "operation_id": "98173f26-d120-49e8-8ee3-76119dccfd56",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "98173f26-d120-49e8-8ee3-76119dccfd56",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_6a8101a762064aeebd77e1c95f4e8de1"
+            ],
+            "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "98173f26-d120-49e8-8ee3-76119dccfd56",
+              "case_id": "case_6a8101a762064aeebd77e1c95f4e8de1",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+              "title": "Repository Maintenance: Inspect, Test, and Fix",
+              "description": "Perform a repository maintenance task: inspect the repository, run existing tests or checks to observe current behavior, make the smallest necessary production-code change, rerun the tests or checks, and report the change with observed evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository structure and relevant files (e.g., pyproject.toml, README.md, src/agent/graph.py, src/agent/tools.py, tests/test_graph.py) to understand the project and its requirements."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing tests or checks (e.g., using pytest or the project's configured test command) to observe the current behavior and any failures."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed results, identify the smallest necessary change to the production code (e.g., in src/agent/graph.py or src/agent/tools.py) to address the failure."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Make the identified change to the production code."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Rerun the existing tests or checks to verify that the change resolves the observed failure without introducing new issues."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Report the change made, including the file(s) modified and the observed test results before and after the change."
+                }
+              ],
+              "signature": "sha256:c19b2ffc0bdf4e351d2f1e753df4ba325c1b160ff908cf86f6ba29d9a9bb5c3b"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

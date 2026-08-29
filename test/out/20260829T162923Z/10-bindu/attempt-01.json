@@ -1,0 +1,60 @@
+{
+  "scenario": "10-bindu",
+  "attempt": 1,
+  "started_at": "2026-08-29T16:47:40.074367+00:00",
+  "elapsed_s": 14.48,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_df341eb57a224bb88ad6054ac83fe793",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository to locate the code path that handles inbound messages and signature verification. Identify the relevant files and functions without modifying anything.",
+    "Run the existing test suite or relevant checks to observe the current behavior for signature verification failures. Record the exact output or error messages.",
+    "Based on the observed behavior, make the smallest necessary change to the production code to ensure that an inbound message with an invalid signature is rejected before the wrapped agent is invoked.",
+    "Rerun the existing tests or checks to confirm that the change does not introduce regressions and that the invalid signature case is handled correctly.",
+    "Report the change made, including the file(s) modified and the observed test results that demonstrate the fix."
+  ],
+  "case": {
+    "case_id": "case_df341eb57a224bb88ad6054ac83fe793",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository to locate the code path that handles inbound messages and signature verification. Identify the relevant files and functions without modifying anything."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or relevant checks to observe the current behavior for signature verification failures. Record the exact output or error messages."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed behavior, make the smallest necessary change to the production code to ensure that an inbound message with an invalid signature is rejected before the wrapped agent is invoked."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to confirm that the change does not introduce regressions and that the invalid signature case is handled correctly."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, including the file(s) modified and the observed test results that demonstrate the fix."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "fbe51b25-c55f-47da-8518-8fd6555a8f41",
+        "case_sha256": "e2f2cf5b4a8c856ba03c227cd9dbc9d250ec4f647b535938878be23dccec4dac",
+        "case_signature": "sha256:40c69fba42084466b6c2159e2c9a2e684ff70832860cceffeb0fdf0c00611b06",
+        "repo_fingerprint": "916e8a37cf169df5ae6c6d00630cd1020850907383db56bbb43a13f66be7ad0b",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

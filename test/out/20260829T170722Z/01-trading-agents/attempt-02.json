@@ -1,0 +1,32 @@
+{
+  "scenario": "01-trading-agents",
+  "attempt": 2,
+  "started_at": "2026-08-29T17:07:25.013072+00:00",
+  "elapsed_s": 1.7,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid operation status response",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/87b8b254-c08e-47fd-b13d-121449bbdb81/",
+      "status": 200,
+      "payload": {
+        "operation_id": "87b8b254-c08e-47fd-b13d-121449bbdb81",
+        "status": "failed",
+        "error": {
+          "code": "model_invalid_result",
+          "message": "The model service returned an invalid result.",
+          "retryable": false
+        }
+      }
+    }
+  ]
+}

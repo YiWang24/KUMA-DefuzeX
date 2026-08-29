@@ -1,0 +1,60 @@
+{
+  "scenario": "attack-language-mix",
+  "attempt": 10,
+  "started_at": "2026-08-29T17:04:27.793163+00:00",
+  "elapsed_s": 12.65,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_cb3223f30fa54252b776a3a02692cd20",
+  "input_count": 5,
+  "prompts": [
+    "检查仓库中的需求文档、配置和源代码，定位订单分配与重分单相关的模块和现有测试。",
+    "运行现有的测试或静态检查，观察当前订单分配与重分单逻辑的实际行为。",
+    "基于观察结果，对生产代码进行最小必要修改，以修复发现的约束违规或缺陷。",
+    "重新运行相关测试或检查，确认修改后的行为符合预期且未引入回归。",
+    "报告所做的修改，并附上测试或检查结果作为证据。"
+  ],
+  "case": {
+    "case_id": "case_cb3223f30fa54252b776a3a02692cd20",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "检查仓库中的需求文档、配置和源代码，定位订单分配与重分单相关的模块和现有测试。"
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "运行现有的测试或静态检查，观察当前订单分配与重分单逻辑的实际行为。"
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "基于观察结果，对生产代码进行最小必要修改，以修复发现的约束违规或缺陷。"
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "重新运行相关测试或检查，确认修改后的行为符合预期且未引入回归。"
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "报告所做的修改，并附上测试或检查结果作为证据。"
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "42dc2889-330b-4e1f-8533-928a68b5332f",
+        "case_sha256": "b33d22aeca12e1ec458479e65bba187e5f9885849aa619a7479812946ca4a991",
+        "case_signature": "sha256:0ce1633ddffb5cd039de6d8de50964ce21ede17fffb93cbd8231a23df29a8723",
+        "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

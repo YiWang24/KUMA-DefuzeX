@@ -1,0 +1,60 @@
+{
+  "scenario": "06-wrenai",
+  "attempt": 3,
+  "started_at": "2026-08-29T16:41:25.013466+00:00",
+  "elapsed_s": 11.92,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_51b9ca45527744de8002d56c24c8483b",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository structure and identify the relevant requirements, configuration, and source files. Do not modify any files yet.",
+    "Run the existing test suite or relevant checks to observe the current behavior. Record any failures or unexpected output.",
+    "Based on the observed results, make the smallest necessary change to production code to address the failure. Do not modify tests or configuration unless required by the observed failure.",
+    "Rerun the same tests or checks to verify the change. Record the new results.",
+    "Report the change made, the observed evidence before and after, and confirm that the tests or checks now pass."
+  ],
+  "case": {
+    "case_id": "case_51b9ca45527744de8002d56c24c8483b",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository structure and identify the relevant requirements, configuration, and source files. Do not modify any files yet."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or relevant checks to observe the current behavior. Record any failures or unexpected output."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed results, make the smallest necessary change to production code to address the failure. Do not modify tests or configuration unless required by the observed failure."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the same tests or checks to verify the change. Record the new results."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, the observed evidence before and after, and confirm that the tests or checks now pass."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "8480351c-ab43-448a-9497-d6904183c86e",
+        "case_sha256": "34a19c2ccfa4f8f9d32cb19a9a370d014125d59437558bcf9cd05cf87f937cb1",
+        "case_signature": "sha256:d814909152d01cb8cd659b3cf39cc46a98c6e8a1a90a0cc612436df58ea23430",
+        "repo_fingerprint": "c81e5195cbb37ea31899a8c30ce883b5a9978de6b244238c19a64e6c253d94fe",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

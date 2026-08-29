@@ -1,0 +1,20 @@
+{
+  "attempt": 1,
+  "stage": "payload",
+  "ok": false,
+  "error": {
+    "type": "SensitiveDataError",
+    "message": "Sensitive data was detected; remove it or explicitly set allow_sensitive=True",
+    "code": "sensitive_data_blocked",
+    "retryable": false,
+    "request_id": null,
+    "details": {
+      "reasons": [
+        "sensitive_authorization:case_generation_request",
+        "sensitive_github_token:case_generation_request",
+        "sensitive_aws_access_key:case_generation_request",
+        "sensitive_credential_assignment:case_generation_request"
+      ]
+    }
+  }
+}

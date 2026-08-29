@@ -1,0 +1,12 @@
+{
+  "run_id": "20260829T170616Z",
+  "base_url": "https://defuzex.ai/api/agentdefuze",
+  "sdk_version": "0.1.0",
+  "sdk_path": "/home/wy/projects/DefuzeX/KUMA-DefuzeX/src/kuma",
+  "repeat": 4,
+  "dry_run": false,
+  "scenarios": [
+    "01-trading-agents",
+    "09-open-swe"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "scenario": "01-trading-agents",
+  "attempt": 2,
+  "started_at": "2026-08-29T17:06:17.580542+00:00",
+  "elapsed_s": 1.05,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid operation status response",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  }
+}

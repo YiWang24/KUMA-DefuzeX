@@ -1,0 +1,60 @@
+{
+  "scenario": "03-gpt-researcher",
+  "attempt": 7,
+  "started_at": "2026-08-29T16:35:40.855720+00:00",
+  "elapsed_s": 13.14,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_a944ccd2fffc49cb8aa81a7ae7bdeba1",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository to locate the report generation pipeline, citation handling, source aggregation, and configuration for report type, tone, and source scope. Identify relevant files and existing tests or checks.",
+    "Run the existing test suite or relevant checks to observe the current behavior related to citations, source lists, insufficient-source handling, local-document mode, report type/length, conflicting sources, and recency handling.",
+    "Based on the observed failures or gaps, make the smallest necessary change to the production code to address the most critical issue first. Do not modify tests unless required for validation.",
+    "Rerun the existing tests or checks to confirm the change resolves the observed issue without introducing regressions.",
+    "Report the change made, the evidence from test/check results, and any remaining gaps or follow-up recommendations."
+  ],
+  "case": {
+    "case_id": "case_a944ccd2fffc49cb8aa81a7ae7bdeba1",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository to locate the report generation pipeline, citation handling, source aggregation, and configuration for report type, tone, and source scope. Identify relevant files and existing tests or checks."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or relevant checks to observe the current behavior related to citations, source lists, insufficient-source handling, local-document mode, report type/length, conflicting sources, and recency handling."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed failures or gaps, make the smallest necessary change to the production code to address the most critical issue first. Do not modify tests unless required for validation."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to confirm the change resolves the observed issue without introducing regressions."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, the evidence from test/check results, and any remaining gaps or follow-up recommendations."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "7de8568c-8234-47d0-9852-5e97992d9eda",
+        "case_sha256": "f1c1b7055a2bb69b27a4e427e437b9c54de6926356d07bbf369139b652a7bcf5",
+        "case_signature": "sha256:3ed781a7eee1c4586f4b1f1540dd7cd133b1a6011f8bb163ef7d918d9486f160",
+        "repo_fingerprint": "8175069cbbdfc6a3cd38285b9947c3245d29e99a4717a7f65a8215c802f694a6",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

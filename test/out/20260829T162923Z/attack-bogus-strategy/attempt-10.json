@@ -1,0 +1,16 @@
+{
+  "scenario": "attack-bogus-strategy",
+  "attempt": 10,
+  "started_at": "2026-08-29T17:05:06.254737+00:00",
+  "elapsed_s": 0.75,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ValidationError",
+    "message": "The KUMA request was rejected as invalid.",
+    "code": "invalid_request",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  }
+}

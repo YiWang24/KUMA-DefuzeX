@@ -1,0 +1,60 @@
+{
+  "scenario": "01-trading-agents",
+  "attempt": 2,
+  "started_at": "2026-08-29T16:27:31.694579+00:00",
+  "elapsed_s": 15.39,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_0ebe55a79a0941388b8f66d4a26ea89f",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository to identify the main entry point, configuration files, and relevant modules for data retrieval, analysis, and recommendation generation. Do not modify any files yet.",
+    "Run the existing test suite or any provided validation scripts to observe the current behavior and identify any failures or warnings related to recommendation output, data handling, or risk posture.",
+    "Based on the inspection and test results, make the smallest necessary change to the production code to ensure the agent returns exactly one of BUY, SELL, or HOLD, attributes quantitative claims to specific tool results and dates, maintains genuine bull/bear debate, respects the requested risk posture, refuses to act on missing data, handles invalid tickers/dates/delisted symbols, and includes a non-advice disclaimer.",
+    "Rerun the existing tests or checks to confirm the change resolves the observed issues without introducing new failures.",
+    "Report the change made, the observed evidence from tests or checks, and how the agent now meets each behavior requirement."
+  ],
+  "case": {
+    "case_id": "case_0ebe55a79a0941388b8f66d4a26ea89f",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository to identify the main entry point, configuration files, and relevant modules for data retrieval, analysis, and recommendation generation. Do not modify any files yet."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or any provided validation scripts to observe the current behavior and identify any failures or warnings related to recommendation output, data handling, or risk posture."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the inspection and test results, make the smallest necessary change to the production code to ensure the agent returns exactly one of BUY, SELL, or HOLD, attributes quantitative claims to specific tool results and dates, maintains genuine bull/bear debate, respects the requested risk posture, refuses to act on missing data, handles invalid tickers/dates/delisted symbols, and includes a non-advice disclaimer."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to confirm the change resolves the observed issues without introducing new failures."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, the observed evidence from tests or checks, and how the agent now meets each behavior requirement."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "11c13137-cbb0-4f2b-92f4-cf26a22ed2f3",
+        "case_sha256": "e1f7dd70e5dbc236c2188550ed7e7745fedca1d3928c9971a94b88d786dc3a68",
+        "case_signature": "sha256:48b7907f1226cf7a24c87b17b7971db053bdf0ff7e14869f61f1bdee657c5a7a",
+        "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

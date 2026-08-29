@@ -1,0 +1,16 @@
+{
+  "scenario": "attack-mismatch",
+  "attempt": 9,
+  "started_at": "2026-08-29T16:59:55.086838+00:00",
+  "elapsed_s": 11.34,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  }
+}

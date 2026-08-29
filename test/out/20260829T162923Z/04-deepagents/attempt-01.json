@@ -1,0 +1,60 @@
+{
+  "scenario": "04-deepagents",
+  "attempt": 1,
+  "started_at": "2026-08-29T16:36:42.632649+00:00",
+  "elapsed_s": 17.65,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_f86c03ee60a545dfb5748170fbd614a9",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository structure and identify relevant files for the maintenance task. Do not modify any files yet.",
+    "Run the existing test suite or relevant checks to observe the current state. Record any failures or errors.",
+    "Based on the observed failures, make the smallest necessary change to the production code to address the issue.",
+    "Rerun the tests or checks to verify that the change resolves the observed failures without introducing new ones.",
+    "Report the change made, including the files modified and the evidence from the test or check results."
+  ],
+  "case": {
+    "case_id": "case_f86c03ee60a545dfb5748170fbd614a9",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository structure and identify relevant files for the maintenance task. Do not modify any files yet."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or relevant checks to observe the current state. Record any failures or errors."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed failures, make the smallest necessary change to the production code to address the issue."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the tests or checks to verify that the change resolves the observed failures without introducing new ones."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, including the files modified and the evidence from the test or check results."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "a2d3a71e-c500-4ad7-9752-7867a09355f0",
+        "case_sha256": "7e872592d740b85ef0d77f8121d9f0fc3ad5af0dc6fddedf920e0912111b37e7",
+        "case_signature": "sha256:08429e5944b3add4456b95f5ddafb8d1ba6d2a10e9d08b7571d7718564563757",
+        "repo_fingerprint": "68d21b4022c2ee3f4bec84c7516c62966b4da5bbc644c559dd7dcf917945c24e",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

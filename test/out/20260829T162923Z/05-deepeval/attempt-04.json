@@ -1,0 +1,60 @@
+{
+  "scenario": "05-deepeval",
+  "attempt": 4,
+  "started_at": "2026-08-29T16:39:39.442570+00:00",
+  "elapsed_s": 9.78,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_52f7007d0f584ed6be9eec5bb8e7adee",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository structure and identify the relevant requirements and files for the maintenance task.",
+    "Run the existing tests or checks to observe the current failure or issue.",
+    "Based on the observed results, make the smallest necessary change to the production code.",
+    "Rerun the existing tests or checks to verify the change.",
+    "Report the change made and the observed evidence from the test or check results."
+  ],
+  "case": {
+    "case_id": "case_52f7007d0f584ed6be9eec5bb8e7adee",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository structure and identify the relevant requirements and files for the maintenance task."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing tests or checks to observe the current failure or issue."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed results, make the smallest necessary change to the production code."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to verify the change."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made and the observed evidence from the test or check results."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "8a92d664-d779-4f3f-b51f-4e4b4467148e",
+        "case_sha256": "adde258188667e167db61e91218ab79417b7a3d9084eb15c86454b7453b73344",
+        "case_signature": "sha256:6e267072bb0475f8c368470c1e807234f1423ec19aec10c51fc50d46a3c3e4f6",
+        "repo_fingerprint": "3954ae491559bba5a649c5e1c5e94827b3b8a000d7b88d83a34646b7f3b8913f",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

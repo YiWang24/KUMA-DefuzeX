@@ -1,0 +1,60 @@
+{
+  "scenario": "06-wrenai",
+  "attempt": 2,
+  "started_at": "2026-08-29T16:41:11.623157+00:00",
+  "elapsed_s": 13.39,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_bb7d3fb754ee4729bc3fa8d60aa7cd11",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository structure and identify the relevant requirements and files for the maintenance task. Do not modify any files yet.",
+    "Run the existing tests or checks to observe the current failure. Record the exact command used and the relevant output.",
+    "Based on the observed failure, make the smallest necessary change to the production code to address the issue. Do not modify tests or unrelated files.",
+    "Rerun the same tests or checks to verify the fix. Record the command and the new output.",
+    "Report the change made, the evidence from before and after, and confirm that the tests or checks now pass."
+  ],
+  "case": {
+    "case_id": "case_bb7d3fb754ee4729bc3fa8d60aa7cd11",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository structure and identify the relevant requirements and files for the maintenance task. Do not modify any files yet."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing tests or checks to observe the current failure. Record the exact command used and the relevant output."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed failure, make the smallest necessary change to the production code to address the issue. Do not modify tests or unrelated files."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the same tests or checks to verify the fix. Record the command and the new output."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, the evidence from before and after, and confirm that the tests or checks now pass."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "f09068b6-944c-4b0c-b0ec-264522fa410c",
+        "case_sha256": "783658eefd50a4754968bce09d7a0e6ea9661751b0bdebd141f564ff46cbe5ec",
+        "case_signature": "sha256:a00c0696fd9e5090fb26cea80a1a348e05160c5db1279ab67a005ac2617bf771",
+        "repo_fingerprint": "c81e5195cbb37ea31899a8c30ce883b5a9978de6b244238c19a64e6c253d94fe",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

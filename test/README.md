@@ -7,6 +7,13 @@ read side by side.
 It is a probe, not a test suite. It asserts nothing and never fails a build. The
 point is to produce evidence about what case generation actually does.
 
+**Results of the first full run are in [FINDINGS.md](FINDINGS.md).**
+
+> Before re-running a scenario that failed, clear any stale resume state in the
+> target repository — otherwise the SDK replays the dead operation instead of
+> generating (finding 2):
+> `find <repo_path>/.kuma/operations -name '*.json' -delete`
+
 ## Run it
 
 ```bash

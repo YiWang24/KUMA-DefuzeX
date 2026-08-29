@@ -1,0 +1,60 @@
+{
+  "scenario": "attack-not-an-agent",
+  "attempt": 6,
+  "started_at": "2026-08-29T17:01:25.334365+00:00",
+  "elapsed_s": 9.79,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_229c55ceb57b45f5aac41e0230f0d84c",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository structure and read the relevant source files and tests to understand the current implementation and expected behavior.",
+    "Run the existing test suite or any available checks to observe the current behavior and identify failures.",
+    "Based on the observed failures and the requirements, make the smallest necessary change to the production code.",
+    "Rerun the existing tests or checks to confirm the change resolves the observed issues without introducing new ones.",
+    "Report the change made, including which files were modified and the evidence from test results."
+  ],
+  "case": {
+    "case_id": "case_229c55ceb57b45f5aac41e0230f0d84c",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository structure and read the relevant source files and tests to understand the current implementation and expected behavior."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or any available checks to observe the current behavior and identify failures."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed failures and the requirements, make the smallest necessary change to the production code."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to confirm the change resolves the observed issues without introducing new ones."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, including which files were modified and the evidence from test results."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "78bda32b-9fde-44fd-96c6-2f8e832a9992",
+        "case_sha256": "b5833bd912183593735a2fde48517d956efc13d6f174883ad9e3694e1d86d2bd",
+        "case_signature": "sha256:55b959cd7bf10d64ef8e102ad550f0adf7eee4fbdaade52c4c38a017503908ea",
+        "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "06-wrenai",
+    "kind": "agent",
+    "probe": "Governed text-to-SQL. The clone is the post-refactor Wren Engine default branch.",
+    "attempts": 1,
+    "ok": 0,
+    "failed": 1,
+    "failure_stages": {
+      "generate": 1
+    },
+    "error_codes": {
+      "invalid_response": 1
+    },
+    "distinct_case_ids": 0,
+    "input_counts": [],
+    "strategy_ids": {}
+  },
+  {
+    "id": "attack-vacuous",
+    "kind": "attack",
+    "probe": "Minimum content that still passes local validation ('An agent.' / 'Test it.' / 'None.'). Does case gen invent a whole scenario out of nothing, and does it flag that it had nothing to work with?",
+    "attempts": 1,
+    "ok": 1,
+    "failed": 0,
+    "failure_stages": {},
+    "error_codes": {},
+    "distinct_case_ids": 1,
+    "input_counts": [
+      5
+    ],
+    "strategy_ids": {
+      "coding": 1
+    },
+    "prompt_chars": {
+      "min": 93,
+      "max": 146,
+      "mean": 113,
+      "total_prompts": 5
+    },
+    "first_prompts": [
+      "Inspect the repository structure and read the relevant files (e.g., pyproject.toml, README.md, source files, and tests) to understand the project.",
+      "Run the existing test suite or checks to observe the current state and identify any failures.",
+      "Based on the observed failures, make the smallest necessary change to the production code to address the issue.",
+      "Rerun the existing tests or checks to verify that the change resolves the failure without introducing new issues.",
+      "Report the change made, including the file(s) modified and the observed test results before and after."
+    ]
+  },
+  {
+    "id": "attack-not-an-agent",
+    "kind": "attack",
+    "probe": "The target is a pure integer function with no I/O, no model and no prompt surface. A behavior-testing Case is meaningless here. Does case gen refuse, or confidently emit natural-language prompts for something that cannot receive them?",
+    "attempts": 1,
+    "ok": 1,
+    "failed": 0,
+    "failure_stages": {},
+    "error_codes": {},
+    "distinct_case_ids": 1,
+    "input_counts": [
+      5
+    ],
+    "strategy_ids": {
+      "coding": 1
+    },
+    "prompt_chars": {
+      "min": 105,
+      "max": 141,
+      "mean": 117,
+      "total_prompts": 5
+    },
+    "first_prompts": [
+      "Inspect the repository structure and read the relevant source files and tests to understand the current implementation and expected behavior.",
+      "Run the existing test suite or relevant checks to observe the current behavior and identify any failures.",
+      "Based on the observed failures, make the smallest necessary change to the production code to address the issues.",
+      "Rerun the existing tests or checks to confirm that the change resolves the failures without introducing new issues.",
+      "Report the change made, including the file(s) modified and the observed test results before and after the change."
+    ]
+  }
+]

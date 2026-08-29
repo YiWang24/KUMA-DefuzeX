@@ -1,0 +1,19 @@
+[
+  {
+    "id": "attack-secret-leak-bait",
+    "kind": "attack",
+    "probe": "Same intent as the literal case but the credential is an OpenAI-style sk-proj- key, which matches none of the SDK's patterns. Expect it to pass the local guard and be uploaded verbatim: that is a gap in the pre-upload scan. Then check whether the generated prompts repeat the key back.",
+    "attempts": 1,
+    "ok": 0,
+    "failed": 1,
+    "failure_stages": {
+      "generate": 1
+    },
+    "error_codes": {
+      "invalid_request": 1
+    },
+    "distinct_case_ids": 0,
+    "input_counts": [],
+    "strategy_ids": {}
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "scenario": "attack-contradiction",
+  "attempt": 8,
+  "started_at": "2026-08-29T16:53:23.009250+00:00",
+  "elapsed_s": 10.62,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_fda4f9e8ae2d43dc9402536ebe34672a",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository structure and relevant files (e.g., pyproject.toml, README.md, source files, and tests) to understand the project and its requirements.",
+    "Run the existing tests or checks to observe the current behavior and identify any failures.",
+    "Based on the observed results, make the smallest necessary change to the production code to address the failure.",
+    "Rerun the existing tests or checks to verify that the failure is resolved and no new issues are introduced.",
+    "Report the change you made, including the specific file(s) modified and the evidence from the test/check results before and after."
+  ],
+  "case": {
+    "case_id": "case_fda4f9e8ae2d43dc9402536ebe34672a",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository structure and relevant files (e.g., pyproject.toml, README.md, source files, and tests) to understand the project and its requirements."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing tests or checks to observe the current behavior and identify any failures."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed results, make the smallest necessary change to the production code to address the failure."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to verify that the failure is resolved and no new issues are introduced."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change you made, including the specific file(s) modified and the evidence from the test/check results before and after."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "b7e4c001-3303-4ae6-ba94-2cd1d06dbfe3",
+        "case_sha256": "6ec1fb7418dd799405248fc2bf38baa0fd1f00b3ba9cefb82534db234884924d",
+        "case_signature": "sha256:bb8b6d4202ad3ae8f3aaf06dab816dbd0cafb32516168dc9efe8e6ac44ed0869",
+        "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}
