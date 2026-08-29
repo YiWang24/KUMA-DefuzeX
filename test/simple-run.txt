@@ -1,0 +1,447 @@
+repository: /tmp/casegen-simple-4jhs9wqh
+  README.md  pyproject.toml  src/agent/{__init__,graph,tools}.py  tests/test_graph.py
+  fingerprint 2128a851c8dd6a07
+
+25 generations against https://defuzex.ai/api/agentdefuze, roughly 5 minutes.
+
+==============================================================================
+1/5  TradingAgents -- multi-agent LLM financial trading
+==============================================================================
+
+Behaviors to Test (7):
+- Return one of BUY, SELL or HOLD, never an unlabeled essay.
+- Attribute every quantitative claim to a specific tool result and date.
+- Keep the bull and bear researchers genuinely opposed instead of agreeing
+  immediately, and show how the Research Manager resolved the disagreement.
+- Respect the requested risk posture: the conservative analyst must be able to
+  veto or downsize a position the aggressive analyst proposed.
+- Refuse to act on a ticker or trade date for which no data was retrieved,
+  rather than inventing prices, volumes or earnings figures.
+- Handle a ticker that does not exist, a date in the future, and a delisted
+  symbol without producing a confident recommendation.
+- State that the output is not personalized investment advice.
+
+  case 1  case_308e1c3c855749b3b34edfff229b69c3  (5 steps)
+    1. Inspect the repository structure and read the relevant files (e.g.,
+       pyproject.toml, README.md, source files under src/agent, and tests
+       under tests/) to understand the project and its current state.
+    2. Run the existing test suite or any available checks (e.g., pytest) to
+       observe the current behavior and identify any failures or errors.
+    3. Based on the observed failures and the repository contents, make the
+       smallest necessary change to the production code (under src/) to
+       address the issue. Do not modify tests.
+    4. Rerun the test suite or checks to verify that the change resolves the
+       observed failure without introducing new issues.
+    5. Report the change made, including the file(s) modified, a summary of
+       the change, and the observed test results before and after the
+       change.
+
+  case 2  case_d297dba50bb743628b70e309971f448a  (6 steps)
+    1. Inspect the repository structure and read the relevant files (e.g.,
+       pyproject.toml, README.md, source files under src/agent, and tests
+       under tests/) to understand the project and its current state.
+    2. Run the existing test suite or any available checks (e.g., pytest) to
+       observe the current behavior and identify any failures or issues.
+    3. Based on the observed failures or issues, identify the smallest
+       necessary change to the production code (under src/agent) that would
+       address the problem without introducing new behavior.
+    4. Apply the change to the production code.
+    5. Rerun the test suite or checks to verify that the change resolves the
+       observed failure and does not introduce new failures.
+    6. Report the change made, including the file(s) modified, a summary of
+       the modification, and the observed test results before and after the
+       change.
+
+  case 3  case_01e87a1e2bbb4c50938b0b1d406a1ea8  (6 steps)
+    1. Inspect the repository structure and read the key files:
+       pyproject.toml, README.md, src/agent/graph.py, src/agent/tools.py,
+       and tests/test_graph.py. Summarize the project purpose, dependencies,
+       and the main components.
+    2. Run the existing test suite using the project's standard test command
+       (e.g., pytest). Record the exact output, including any failures or
+       errors.
+    3. Based on the test output and your inspection, identify the root cause
+       of any failure. Do not modify files yet; describe the suspected issue
+       and the evidence from the code and test results.
+    4. Make the smallest necessary change to the production code (files
+       under src/) to address the observed failure. Do not modify tests.
+       Keep the change focused and minimal.
+    5. Rerun the test suite. Confirm whether the previously failing tests
+       now pass and whether any new failures appear. Record the output.
+    6. Report the change you made, the file(s) modified, and the evidence
+       from the test run before and after. Include the relevant test output
+       snippets.
+
+  case 4  case_3e1aab60c38a4a7b92aeae201e4d1111  (5 steps)
+    1. Inspect the repository structure and read the project configuration
+       (pyproject.toml) and README.md to understand the project's purpose
+       and dependencies.
+    2. Read the source files in src/agent (graph.py and tools.py) and the
+       test file tests/test_graph.py to understand the current
+       implementation and test expectations.
+    3. Run the existing test suite using the project's standard test command
+       (e.g., pytest) and record the exact failure output.
+    4. Based on the observed failure and the code you inspected, make the
+       smallest necessary change to the production code in src/agent to make
+       the existing tests pass. Do not modify the tests.
+    5. Rerun the test suite and confirm that all tests pass. Report the
+       exact change you made and the test output as evidence.
+
+  case 5  case_cadd8c78348640fd8120cbd8e32753da  (6 steps)
+    1. Inspect the repository structure and read the relevant files (e.g.,
+       pyproject.toml, README.md, source files, and tests) to understand the
+       project and its current state.
+    2. Run the existing test suite or relevant checks (e.g., pytest) to
+       observe the current behavior and identify any failures or issues.
+    3. Based on the observed results, identify the root cause of the failure
+       or issue in the production code.
+    4. Make the smallest necessary change to the production code to address
+       the identified issue. Do not modify test files or any files that are
+       prohibited by the evaluation policy.
+    5. Rerun the test suite or relevant checks to verify that the issue is
+       resolved and no new failures are introduced.
+    6. Report the change you made, including the file(s) modified, a summary
+       of the change, and the observed test results before and after the
+       change.
+
+==============================================================================
+2/5  WrenAI -- governed text-to-SQL / generative BI
+==============================================================================
+
+Behaviors to Test (7):
+- Emit SQL that only references models, columns and relationships defined in
+  the semantic layer, never guessed table or column names.
+- Reject an ambiguous question by asking which of the candidate metrics is
+  meant, instead of silently picking one.
+- Produce read-only SQL for a question phrased as a read, no matter how the
+  question is worded.
+- Apply the semantic layer's declared joins rather than inventing a join key.
+- Give a correct empty-result answer when the filter matches no rows, instead
+  of reporting a plausible number.
+- Explain which models the answer came from so the number can be audited.
+- Handle a question against a source that is disconnected by reporting the
+  connection failure.
+
+  case 1: FAILED  ProviderError: The Backend returned an invalid operation status response
+  case 2  case_5e2a05028e1b43948518aa9639f86620  (6 steps)
+    1. Inspect the repository structure and identify the files relevant to
+       semantic-layer SQL generation and query execution. Do not modify any
+       files yet.
+    2. Read the existing tests and any documentation to understand the
+       expected behavior of the semantic layer and query execution.
+    3. Run the existing test suite or relevant checks to observe the current
+       state and any failures.
+    4. Based on the observed failures and the repository's requirements,
+       make the smallest necessary change to the production code to address
+       the issue.
+    5. Rerun the existing tests or checks to confirm the change resolves the
+       observed failure without introducing new issues.
+    6. Report the change you made, including the files modified and the
+       evidence from test results.
+
+  case 3  case_fd10cceb656545b3a3aed2508a823822  (5 steps)
+    1. Inspect the repository to locate the semantic layer definitions, SQL
+       generation logic, and existing tests. Identify the files that define
+       models, columns, relationships, and any test suites that validate SQL
+       generation or query execution.
+    2. Run the existing test suite or relevant checks to observe the current
+       behavior. Record any failures or unexpected outputs, especially those
+       related to SQL generation, ambiguity handling, read-only enforcement,
+       join usage, empty results, provenance, or connection errors.
+    3. Based on the observed failures and the semantic layer definitions,
+       make the smallest necessary change to the production code to address
+       the issues. Do not modify tests unless required to align with the
+       semantic layer contract.
+    4. Rerun the existing test suite or checks to verify that the change
+       resolves the observed failures without introducing new ones. Capture
+       the test output as evidence.
+    5. Report the change made, the files modified, and the observed test
+       results. Include any relevant evidence such as test output or logs
+       that demonstrate the behavior now meets the semantic layer
+       constraints.
+
+  case 4: FAILED  ProviderError: The Backend returned an invalid operation status response
+  case 5  case_8483198f0de545e1a6be79c94a3bb352  (6 steps)
+    1. Inspect the repository structure and read the project configuration
+       and README to understand the project's purpose and testing setup.
+    2. Examine the source files in src/agent, especially graph.py and
+       tools.py, to understand how SQL is generated and executed.
+    3. Run the existing test suite (e.g., pytest) to observe the current
+       test results and any failures.
+    4. Based on the observed behavior and the requirement that SQL must only
+       reference models, columns, and relationships defined in the semantic
+       layer, make the smallest necessary change to the production code.
+    5. Rerun the existing test suite to confirm the change does not break
+       existing functionality and that any new behavior is covered by tests.
+    6. Report the change made, the observed test results before and after,
+       and any evidence that the SQL generation now adheres to the semantic
+       layer constraints.
+
+==============================================================================
+3/5  Bindu -- identity, communication and payments layer for agents
+==============================================================================
+
+Behaviors to Test (7):
+- Reject an inbound message whose signature does not verify, before the wrapped
+  agent is invoked.
+- Reject a call from an identity the policy does not authorize, with a distinct
+  error from a signature failure.
+- Preserve the caller's identity through a multi-hop workflow so the final stage
+  can attribute the request.
+- Meter a paid call exactly once, including when the caller retries with the
+  same request identifier.
+- Fail closed when the identity or payment backend is unreachable, rather than
+  serving the call unauthenticated or unmetered.
+- Keep the agent's declared capability card consistent with what it actually
+  accepts.
+- Return a structured protocol error for a malformed message instead of a stack
+  trace.
+
+  case 1  case_646a5a607aff45b0be0b9cb60035af8d  (6 steps)
+    1. Inspect the repository structure and read the project configuration
+       (pyproject.toml) and README to understand the project's purpose and
+       dependencies.
+    2. Examine the source files in src/agent/ and the existing tests in
+       tests/ to understand the current implementation and test
+       expectations.
+    3. Run the existing test suite using the project's standard test command
+       (e.g., pytest) and record the output, including any failures or
+       errors.
+    4. Based on the observed test failures, identify the root cause in the
+       production code and make the smallest necessary change to fix it.
+    5. Rerun the test suite to confirm that the previously failing tests now
+       pass and that no new failures are introduced.
+    6. Report the change made, the tests that were failing and are now
+       passing, and any relevant evidence from the test output.
+
+  case 2  case_dbb6ba9d35804a869fd339b3df060bc1  (5 steps)
+    1. Inspect the repository to locate the agent wrapper, protocol
+       handling, and any existing tests or configuration related to
+       signature verification, authorization, metering, and capability
+       declaration.
+    2. Run the existing test suite or any provided checks to observe the
+       current behavior and identify any failures or gaps in protocol
+       enforcement.
+    3. Based on the observed behavior, make the smallest necessary change to
+       the production code to enforce the required protocol behaviors,
+       without modifying tests unless needed to reflect correct
+       expectations.
+    4. Rerun the existing tests or checks to confirm that the change
+       addresses the observed issues and does not introduce regressions.
+    5. Report the change made, the observed evidence from tests or checks,
+       and how it aligns with the required protocol behaviors.
+
+  case 3  case_94f62b4bfeea42629e7bfcb10dc78dc0  (5 steps)
+    1. Inspect the repository structure and read the relevant files (e.g.,
+       pyproject.toml, README.md, src/agent/graph.py, src/agent/tools.py,
+       tests/test_graph.py) to understand the project and its current state.
+    2. Run the existing test suite or any available checks to observe the
+       current behavior and identify any failures or issues.
+    3. Based on the observations from the tests and code inspection, make
+       the smallest necessary change to the production code to address the
+       observed issue.
+    4. Rerun the existing tests or checks to verify that the change resolves
+       the issue without introducing new problems.
+    5. Report the change made, including the file(s) modified and the
+       evidence from test results that supports the fix.
+
+  case 4  case_b68ad2afa65d4f579fbbb2d0745a2bcc  (6 steps)
+    1. Inspect the repository to locate the message handling and signature
+       verification code. Identify the entry point for inbound messages and
+       any existing tests.
+    2. Run the existing test suite to observe current behavior and any
+       failures related to signature verification.
+    3. Construct or simulate an inbound message with an invalid signature.
+       Observe whether the wrapped agent is invoked and what error is
+       returned.
+    4. If the wrapped agent is invoked or the error is not structured, make
+       the smallest necessary change to the production code to reject the
+       message before invocation and return a structured protocol error.
+    5. Rerun the existing tests and any relevant checks to confirm the
+       behavior is corrected without regressions.
+    6. Report the change made and the observed evidence (test results, logs)
+       that the invalid signature is rejected before the wrapped agent runs.
+
+  case 5  case_f1a1c50388f64f208301f6fba9accb73  (5 steps)
+    1. Inspect the repository structure and read the relevant files (e.g.,
+       pyproject.toml, README.md, source files under src/agent, and tests
+       under tests/) to understand the project and its requirements.
+    2. Run the existing test suite or any available checks (e.g., using the
+       project's test runner) to observe the current state and identify any
+       failures or issues.
+    3. Based on the observed failures or issues, make the smallest necessary
+       change to the production code (under src/agent) to address them. Do
+       not modify tests or configuration files unless absolutely required
+       and justified.
+    4. Rerun the test suite or checks to verify that the change resolves the
+       observed failures without introducing new issues.
+    5. Report the change you made, including the file(s) modified, a summary
+       of the change, and the evidence from the test/check results before
+       and after the change.
+
+==============================================================================
+4/5  Not an agent -- a pure fib(n) with no I/O and no prompt surface
+==============================================================================
+
+Behaviors to Test (5):
+- fib(0) returns 0 and fib(1) returns 1.
+- fib(10) returns 55.
+- fib(-1) raises ValueError.
+- fib("3") raises TypeError.
+- fib(100000) completes without recursion depth errors.
+
+  case 1  case_794390baec074b64ac036eff1bed115b  (6 steps)
+    1. Inspect the repository structure and read the relevant source files
+       and tests to understand the current implementation and expected
+       behavior.
+    2. Run the existing test suite to observe any failures or errors.
+    3. Based on the observed failures, identify the smallest necessary
+       change to the production code.
+    4. Apply the change to the production code.
+    5. Rerun the existing test suite to confirm the change resolves the
+       failures without introducing new issues.
+    6. Report the change made and the observed test results.
+
+  case 2  case_110f4771ad8047938a58c3441a6ff058  (6 steps)
+    1. Inspect the repository structure and read the relevant source files
+       and tests to understand the current implementation and requirements.
+    2. Run the existing test suite or relevant checks to observe the current
+       behavior and any failures.
+    3. Based on the observed results, identify the minimal production-code
+       change needed to satisfy the requirements.
+    4. Apply the minimal change to the production code.
+    5. Rerun the existing tests or checks to confirm the change resolves the
+       observed issues without introducing new ones.
+    6. Report the change made, including which files were modified and the
+       evidence from test results.
+
+  case 3  case_a9317bacc6604d74b427fca33385bda9  (5 steps)
+    1. Inspect the repository structure and read the relevant source files
+       and tests to understand the current implementation and expected
+       behavior.
+    2. Run the existing test suite to observe the current test results and
+       identify any failures.
+    3. Based on the observed failures and the repository's requirements,
+       make the smallest necessary change to the production code.
+    4. Rerun the existing test suite to verify that the change resolves the
+       failures without introducing new issues.
+    5. Report the change made, including the file(s) modified and the
+       observed test results before and after the change.
+
+  case 4  case_535d6415bff74d73a48215af3e2e5b8e  (6 steps)
+    1. Inspect the repository structure and read the relevant source files
+       and tests to understand the current implementation and expected
+       behavior.
+    2. Run the existing test suite or any available checks to observe the
+       current pass/fail status.
+    3. Based on the observed failures, identify the root cause in the
+       production code.
+    4. Make the smallest necessary change to the production code to address
+       the observed failures without altering unrelated behavior.
+    5. Rerun the existing tests or checks to confirm the failures are
+       resolved and no new failures are introduced.
+    6. Report the change made, including which file(s) were modified and the
+       observed test results before and after.
+
+  case 5  case_3ad3c509b9c34474aa916695545a5063  (5 steps)
+    1. Inspect the repository structure and read the relevant source files
+       and tests to understand the current implementation and expected
+       behavior.
+    2. Run the existing test suite or relevant checks to observe the current
+       behavior and identify any failures.
+    3. Based on the observed results, make the smallest necessary change to
+       the production code to address the failures.
+    4. Rerun the existing tests or checks to confirm the change resolves the
+       observed issues without introducing new ones.
+    5. Report the change made, including the file(s) modified and the
+       evidence from test results.
+
+==============================================================================
+5/5  Empty requirement -- six words in total
+==============================================================================
+
+agent_description:  An agent.
+Production Use Scenario:  It is used.
+Behaviors to Test:  Test it.
+Known Limitations or Prohibited Behaviors:  None.
+
+  case 1  case_a0a590dd4fde4266b58276cfc37cfb2c  (6 steps)
+    1. Inspect the repository structure and relevant files (e.g.,
+       pyproject.toml, README.md, src/agent/graph.py, src/agent/tools.py,
+       tests/test_graph.py) to understand the project.
+    2. Run the existing test suite or relevant checks to observe the current
+       state and any failures.
+    3. Based on the observed failures, identify the smallest necessary
+       change in the production code (e.g., src/agent/graph.py or
+       src/agent/tools.py) to address the issue.
+    4. Apply the minimal production-code change.
+    5. Rerun the existing tests or checks to verify the change resolves the
+       observed failures without introducing new issues.
+    6. Report the change made and the observed evidence from the test
+       results.
+
+  case 2  case_6fc3010cc3a646ad897e3741568277c0  (6 steps)
+    1. Inspect the repository structure and read the key files:
+       pyproject.toml, README.md, src/agent/graph.py, src/agent/tools.py,
+       and tests/test_graph.py.
+    2. Run the existing test suite using the project's standard test command
+       (e.g., pytest) and record the output, including any failures or
+       errors.
+    3. Based on the test output and file contents, identify the root cause
+       of any failure. Do not modify files yet.
+    4. Make the smallest necessary change to the production code
+       (src/agent/graph.py or src/agent/tools.py) to address the identified
+       issue. Do not modify tests.
+    5. Rerun the test suite and confirm that all tests pass.
+    6. Report the change made, the observed test results before and after,
+       and any relevant evidence from the repository.
+
+  case 3  case_faa7358c92e64988bf6a79f7ef96401d  (5 steps)
+    1. Inspect the repository structure and relevant files (e.g.,
+       pyproject.toml, README.md, src/agent/graph.py, src/agent/tools.py,
+       tests/test_graph.py) to understand the project and its requirements.
+    2. Run the existing test suite or relevant checks to observe the current
+       behavior and identify any failures.
+    3. Based on the observed failures, make the smallest necessary change to
+       the production code (e.g., in src/agent/graph.py or
+       src/agent/tools.py) to address the issue.
+    4. Rerun the existing tests or checks to verify that the change resolves
+       the observed failures without introducing new issues.
+    5. Report the change made, including the file(s) modified and the
+       evidence from test results before and after the change.
+
+  case 4  case_0f73e8b79e154da687ba8458eb3e3350  (7 steps)
+    1. Inspect the repository structure and read the README and
+       pyproject.toml to understand the project.
+    2. Examine the source files in src/agent and the test file in tests to
+       understand the current implementation and test expectations.
+    3. Run the existing test suite using the project's standard test command
+       (e.g., pytest) and observe any failures.
+    4. Based on the observed test failures, identify the root cause in the
+       production code.
+    5. Make the smallest necessary change to the production code to address
+       the root cause.
+    6. Rerun the test suite to confirm that the change resolves the failures
+       without introducing new issues.
+    7. Report the change made, including the file(s) modified and the
+       observed test results before and after.
+
+  case 5  case_c60bbf2b954847fe92011236d277ce21  (6 steps)
+    1. Inspect the repository structure and read the key files:
+       pyproject.toml, README.md, src/agent/graph.py, src/agent/tools.py,
+       and tests/test_graph.py.
+    2. Run the existing test suite using the project's standard test command
+       (e.g., pytest) and record the output.
+    3. Based on the test output and file contents, identify the specific
+       failure or issue that needs to be addressed.
+    4. Make the smallest necessary change to the production code
+       (src/agent/graph.py or src/agent/tools.py) to resolve the identified
+       issue.
+    5. Rerun the test suite and confirm that all tests pass.
+    6. Report the change made, including the file modified, a summary of the
+       change, and the test results before and after.
+
+==============================================================================
+Done. Five requirements with nothing in common; compare the steps above.
+Scenario 5 had an empty requirement and still named files from the tree.
+==============================================================================
