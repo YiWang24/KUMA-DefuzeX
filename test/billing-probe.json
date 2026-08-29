@@ -1,0 +1,147 @@
+{
+  "summary": {
+    "client_reject": {
+      "failed_attempts": 5,
+      "charged": 3,
+      "casegen_consumed": 3,
+      "credits_consumed": 3
+    }
+  },
+  "attempts": [
+    {
+      "mode": "client_reject",
+      "at": "2026-08-29T23:52:59.160163+00:00",
+      "result": "failed",
+      "error": {
+        "type": "ProviderError",
+        "message": "The Backend returned an invalid operation status response",
+        "code": "invalid_response",
+        "retryable": false
+      },
+      "before": {
+        "casegen_used": 339,
+        "judge_used": 62,
+        "balance": 99599
+      },
+      "after": {
+        "casegen_used": 339,
+        "judge_used": 62,
+        "balance": 99599
+      },
+      "delta": {
+        "casegen_used": 0,
+        "judge_used": 0,
+        "balance": 0
+      },
+      "charged": false
+    },
+    {
+      "mode": "client_reject",
+      "at": "2026-08-29T23:53:09.083269+00:00",
+      "result": "failed",
+      "error": {
+        "type": "ProviderError",
+        "message": "The Backend returned an invalid operation status response",
+        "code": "invalid_response",
+        "retryable": false
+      },
+      "before": {
+        "casegen_used": 339,
+        "judge_used": 62,
+        "balance": 99599
+      },
+      "after": {
+        "casegen_used": 339,
+        "judge_used": 62,
+        "balance": 99599
+      },
+      "delta": {
+        "casegen_used": 0,
+        "judge_used": 0,
+        "balance": 0
+      },
+      "charged": false
+    },
+    {
+      "mode": "client_reject",
+      "at": "2026-08-29T23:53:20.332139+00:00",
+      "result": "failed",
+      "error": {
+        "type": "ProviderError",
+        "message": "The Backend returned an invalid number of Case steps",
+        "code": "invalid_response",
+        "retryable": false
+      },
+      "before": {
+        "casegen_used": 339,
+        "judge_used": 62,
+        "balance": 99599
+      },
+      "after": {
+        "casegen_used": 340,
+        "judge_used": 62,
+        "balance": 99598
+      },
+      "delta": {
+        "casegen_used": 1,
+        "judge_used": 0,
+        "balance": -1
+      },
+      "charged": true
+    },
+    {
+      "mode": "client_reject",
+      "at": "2026-08-29T23:53:34.020592+00:00",
+      "result": "failed",
+      "error": {
+        "type": "ProviderError",
+        "message": "The Backend returned an invalid number of Case steps",
+        "code": "invalid_response",
+        "retryable": false
+      },
+      "before": {
+        "casegen_used": 340,
+        "judge_used": 62,
+        "balance": 99598
+      },
+      "after": {
+        "casegen_used": 341,
+        "judge_used": 62,
+        "balance": 99597
+      },
+      "delta": {
+        "casegen_used": 1,
+        "judge_used": 0,
+        "balance": -1
+      },
+      "charged": true
+    },
+    {
+      "mode": "client_reject",
+      "at": "2026-08-29T23:53:44.914176+00:00",
+      "result": "failed",
+      "error": {
+        "type": "ProviderError",
+        "message": "The Backend returned an invalid number of Case steps",
+        "code": "invalid_response",
+        "retryable": false
+      },
+      "before": {
+        "casegen_used": 341,
+        "judge_used": 62,
+        "balance": 99597
+      },
+      "after": {
+        "casegen_used": 342,
+        "judge_used": 62,
+        "balance": 99596
+      },
+      "delta": {
+        "casegen_used": 1,
+        "judge_used": 0,
+        "balance": -1
+      },
+      "charged": true
+    }
+  ]
+}
