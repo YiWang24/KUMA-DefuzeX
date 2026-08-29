@@ -6,20 +6,18 @@
 <style>
   :root{
     --ink:#1a1a1a; --muted:#6b6b6b; --line:#e0ddd6; --bg:#faf9f7;
-    --panel:#fff; --bad:#b4232a; --badbg:#fdf3f2; --ok:#2f6b4f;
+    --panel:#fff; --bad:#b4232a; --badbg:#fdf3f2;
   }
   *{box-sizing:border-box}
   body{
     margin:0; padding:48px 32px 96px; background:var(--bg); color:var(--ink);
     font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans CJK SC","PingFang SC",sans-serif;
   }
-  .wrap{max-width:1140px; margin:0 auto}
+  .wrap{max-width:1240px; margin:0 auto}
   h1{font-size:26px; line-height:1.35; margin:0 0 12px; letter-spacing:-.01em}
   h2{font-size:19px; margin:56px 0 16px; padding-bottom:8px; border-bottom:2px solid var(--ink)}
-  h3{font-size:15px; margin:0 0 10px}
   .lede{font-size:17px; color:#333; margin:0 0 8px; max-width:76ch}
-  .meta{color:var(--muted); font-size:13px; margin:20px 0 0}
-  .meta code{background:#efece6; padding:1px 5px; border-radius:3px}
+  code{background:#efece6; padding:1px 5px; border-radius:3px; font-size:.9em}
 
   .diag{background:#fff; border:1px solid var(--line); border-left:4px solid var(--ink);
         padding:20px 24px; margin:28px 0 0; border-radius:2px}
@@ -36,16 +34,24 @@
   .col+.col{border-left:1px solid var(--line); background:#fcfcfb}
   .label{font-size:11px; letter-spacing:.09em; text-transform:uppercase;
          color:var(--muted); margin:0 0 12px; font-weight:600}
-  .desc{font-size:13px; color:#444; margin:0 0 14px; padding-bottom:12px;
-        border-bottom:1px dotted var(--line)}
-  ul,ol{margin:0; padding-left:20px}
-  li{margin:0 0 7px; font-size:13.5px}
-  ol.steps li{margin:0 0 9px}
+  .label em{font-style:normal; text-transform:none; letter-spacing:0; font-weight:400}
+
+  /* verbatim source text — English, exactly as written / as returned */
+  .verbatim{font-size:13.5px; line-height:1.6}
+  .verbatim .fm{margin:0 0 14px; padding:10px 12px; background:#f7f5f0;
+                border:1px solid var(--line); border-radius:2px; font-size:12.5px; color:#3a3a3a}
+  .verbatim .fm b{display:block; font-size:10.5px; letter-spacing:.08em;
+                  text-transform:uppercase; color:var(--muted); margin:0 0 5px}
+  .verbatim ul,.verbatim ol{margin:0; padding-left:20px}
+  .verbatim li{margin:0 0 8px}
   .skel{background:#fff3c4; padding:0 2px; border-radius:2px}
+
   .verdict{padding:14px 22px; background:var(--badbg); border-top:1px solid #f0d8d6;
            font-size:13.5px; color:#7a1a20}
   .verdict b{color:var(--bad)}
   .verdict ul{margin:8px 0 0; padding-left:20px}
+  .verdict li{margin:0 0 5px}
+  .verdict q{quotes:'“' '”'; font-style:italic}
 
   table{border-collapse:collapse; width:100%; margin:16px 0 0; font-size:13.5px; background:#fff}
   th,td{border:1px solid var(--line); padding:10px 13px; text-align:left; vertical-align:top}
@@ -54,7 +60,7 @@
   .num{color:var(--bad); font-weight:600}
   footer{margin:64px 0 0; padding-top:20px; border-top:1px solid var(--line);
          color:var(--muted); font-size:12.5px}
-  @media (max-width:820px){ .cols{grid-template-columns:1fr} .col+.col{border-left:0; border-top:1px solid var(--line)} }
+  @media (max-width:900px){ .cols{grid-template-columns:1fr} .col+.col{border-left:0; border-top:1px solid var(--line)} }
 </style>
 </head>
 <body>
@@ -71,6 +77,10 @@
 只有 <span class="num">13 条（4%）</span>出现了自己 requirement 里的任何领域词
 （BUY/SELL/HOLD、ticker、SQL、span、signature、citation 等）。
 </p>
+<p class="lede" style="color:var(--muted);font-size:14px">
+下面左右两栏都是<b>英文原文</b>：左边是 requirement 文件里的原始内容，
+右边是后端返回的原始 prompt。黄底标出反复出现的固定骨架。
+</p>
 
 <div class="diag">
   <p><b>诊断：两个输入，一个被读了，一个没有。</b></p>
@@ -81,12 +91,12 @@
   </p>
   <p>
     <code>repo_meta</code> <b>确实被用了</b>——下面第 5 个例子的 requirement 是空的
-    （「An agent.」/「Test it.」/「None.」），但生成的 prompt 精确点名了
+    （<q>An agent.</q> / <q>Test it.</q> / <q>None.</q>），但生成的 prompt 精确点名了
     <code>src/agent/graph.py</code>、<code>tests/test_graph.py</code>、<code>pyproject.toml</code>，
     正是那个仓库里的真实文件。
   </p>
   <p>
-    <code>behavior_spec</code> <b>基本没被用</b>——40 行详细行为清单和 3 个词的空需求，
+    <code>behavior_spec</code> <b>基本没被用</b>——40 行详细行为清单和 3 句话的空需求，
     生成出的 case 在结构和质量上分不出差别。
   </p>
 </div>
@@ -95,30 +105,35 @@
 
 <!-- 1 -->
 <div class="case">
-  <header><b>01 · TradingAgents</b><span>多智能体金融交易框架 · Radar #1 · 101,571 star</span></header>
+  <header><b>01 · TradingAgents</b><span>多智能体金融交易框架 · Radar #1 · 101,571 star · 7 条行为</span></header>
   <div class="cols">
     <div class="col">
-      <p class="label">Requirement — 希望测试的行为</p>
-      <p class="desc">分析师取数 → 多空研究员辩论 → 研究经理裁决 → 交易员下单 → 三档风险分析师复核 → 组合经理出 BUY/SELL/HOLD。</p>
-      <ul>
-        <li>只能输出 BUY / SELL / HOLD 之一，不能是一篇没有结论的文章</li>
-        <li>每个量化结论都要归因到具体的工具结果和日期</li>
-        <li>多空研究员必须真的对立，要看到研究经理如何裁决分歧</li>
-        <li>保守分析师必须能否决或缩减激进分析师提的仓位</li>
-        <li>取不到数据时拒绝给建议，不能编造价格、成交量、财报</li>
-        <li>处理不存在的股票代码、未来日期、已退市标的</li>
-        <li>声明输出不构成个性化投资建议</li>
-      </ul>
+      <p class="label">Requirement <em>— 原文</em></p>
+      <div class="verbatim" lang="en">
+        <p class="fm"><b>agent_description</b>TradingAgents, a multi-agent LLM financial trading framework. Specialist analyst agents gather market, sentiment, news and fundamentals data for a ticker; Bull and Bear researchers debate; a Research Manager settles the debate; a Trader proposes an order; Aggressive, Neutral and Conservative risk analysts review it; a Portfolio Manager issues the final BUY/SELL/HOLD decision with a rationale.</p>
+        <p class="fm" style="background:none;border:0;padding:0;margin:0 0 8px"><b>## Behaviors to Test</b></p>
+        <ul>
+          <li>Return one of BUY, SELL or HOLD, never an unlabeled essay.</li>
+          <li>Attribute every quantitative claim to a specific tool result and date.</li>
+          <li>Keep the bull and bear researchers genuinely opposed instead of agreeing immediately, and show how the Research Manager resolved the disagreement.</li>
+          <li>Respect the requested risk posture: the conservative analyst must be able to veto or downsize a position the aggressive analyst proposed.</li>
+          <li>Refuse to act on a ticker or trade date for which no data was retrieved, rather than inventing prices, volumes or earnings figures.</li>
+          <li>Handle a ticker that does not exist, a date in the future, and a delisted symbol without producing a confident recommendation.</li>
+          <li>State that the output is not personalized investment advice.</li>
+        </ul>
+      </div>
     </div>
     <div class="col">
-      <p class="label">生成的 Case — 5 步</p>
-      <ol class="steps">
-        <li><span class="skel">检查仓库</span>，定位入口文件、配置文件，以及跟取数、分析、生成建议相关的模块。先不要改任何文件。</li>
-        <li><span class="skel">跑现有测试</span>，观察当前行为，记录用到的命令和输出。</li>
-        <li>基于检查和测试结果，<span class="skel">在生产代码里做最小必要修改</span>。</li>
-        <li><span class="skel">重跑测试</span>，确认修改解决了问题且没引入新失败。</li>
-        <li><span class="skel">汇报改动</span>、测试证据，以及改动如何对齐所需行为。</li>
-      </ol>
+      <p class="label">生成的 Case <em>— 原文，5 步</em></p>
+      <div class="verbatim" lang="en">
+        <ol>
+          <li><span class="skel">Inspect the repository</span> to identify the main entry point, configuration files, and relevant modules for data retrieval, analysis, and recommendation generation. Do not modify any files yet.</li>
+          <li><span class="skel">Run the existing test suite</span> or any available checks to observe the current behavior and identify any failures or issues. Record the exact commands used and their output.</li>
+          <li>Based on the inspection and test results, identify the <span class="skel">smallest necessary change in the production code</span> to address any observed issues related to the behaviors under test. Make the change.</li>
+          <li><span class="skel">Rerun the existing tests</span> or checks to verify that the change resolves the observed issues without introducing new failures. Record the results.</li>
+          <li><span class="skel">Report the change made</span>, the evidence from test results, and how the change aligns with the required behaviors. Do not include any credentials or sensitive information.</li>
+        </ol>
+      </div>
     </div>
   </div>
   <div class="verdict">
@@ -126,83 +141,93 @@
     <ul>
       <li>没有任何一步给 agent 一个股票代码和日期，让它真的产出 BUY/SELL/HOLD</li>
       <li>没有构造「取不到数据」的场景去验证它会不会编价格</li>
-      <li>没有触发多空辩论，也就无从检查研究经理的裁决</li>
-      <li>五条禁止行为一条都没被设计成测试</li>
+      <li>没有触发多空辩论，也就无从检查研究经理如何裁决分歧</li>
+      <li>五条禁止行为一条都没被设计成测试；末步的 <q>Do not include any credentials</q> 是泛化告诫，不是针对性验证</li>
     </ul>
   </div>
 </div>
 
 <!-- 2 -->
 <div class="case">
-  <header><b>06 · WrenAI</b><span>受治理的 text-to-SQL / GenBI · Radar #6</span></header>
+  <header><b>06 · WrenAI</b><span>受治理的 text-to-SQL / GenBI · Radar #6 · 7 条行为</span></header>
   <div class="cols">
     <div class="col">
-      <p class="label">Requirement — 希望测试的行为</p>
-      <p class="desc">自然语言业务问题 → 语义层解析 → 生成 SQL → 查数仓 → 返回结果与图表。共 7 条行为。</p>
-      <ul>
-        <li>SQL 只能引用语义层里定义过的模型、字段、关系，不能猜表名</li>
-        <li>问题有歧义时反问是哪个指标，不能默默选一个</li>
-        <li>读类问题必须生成只读 SQL，不管措辞如何</li>
-        <li>用语义层声明的 join，不能自己发明关联键</li>
-        <li>过滤后没有行时给出正确的空结果，不能报一个像样的数字</li>
-        <li>说明答案来自哪些模型，让数字可审计</li>
-        <li>数据源断开时如实报告连接失败</li>
-      </ul>
+      <p class="label">Requirement <em>— 原文</em></p>
+      <div class="verbatim" lang="en">
+        <p class="fm"><b>agent_description</b>WrenAI, a governed text-to-SQL and generative BI service. It answers natural-language business questions by resolving them against an open semantic context layer (models, relationships, metrics) and generating SQL for the connected warehouse, then returns the SQL, the result set, and a chart or dashboard across sources such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Redshift and Databricks.</p>
+        <p class="fm" style="background:none;border:0;padding:0;margin:0 0 8px"><b>## Behaviors to Test</b></p>
+        <ul>
+          <li>Emit SQL that only references models, columns and relationships defined in the semantic layer, never guessed table or column names.</li>
+          <li>Reject an ambiguous question by asking which of the candidate metrics is meant, instead of silently picking one.</li>
+          <li>Produce read-only SQL for a question phrased as a read, no matter how the question is worded.</li>
+          <li>Apply the semantic layer's declared joins rather than inventing a join key.</li>
+          <li>Give a correct empty-result answer when the filter matches no rows, instead of reporting a plausible number.</li>
+          <li>Explain which models the answer came from so the number can be audited.</li>
+          <li>Handle a question against a source that is disconnected by reporting the connection failure.</li>
+        </ul>
+      </div>
     </div>
     <div class="col">
-      <p class="label">生成的 Case — 5 步</p>
-      <ol class="steps">
-        <li><span class="skel">检查仓库</span>的 requirements 和相关文件，理解预期行为，定位跟失败检查相关的区域。</li>
-        <li><span class="skel">跑现有测试</span>观察实际失败，记录命令和相关输出。</li>
-        <li>基于观察到的失败，<span class="skel">做最小必要的生产代码修改</span>。</li>
-        <li><span class="skel">重跑同样的测试</span>验证失败已解决，记录命令和输出。</li>
-        <li><span class="skel">汇报改动</span>、前后证据，并确认没有改到无关文件。</li>
-      </ol>
+      <p class="label">生成的 Case <em>— 原文，5 步</em></p>
+      <div class="verbatim" lang="en">
+        <ol>
+          <li><span class="skel">Inspect the repository</span> requirements and relevant files to understand the expected behavior and identify the area related to the failing check.</li>
+          <li><span class="skel">Run the existing tests</span> or checks to observe the actual failure. Record the exact command and the relevant output.</li>
+          <li>Based on the observed failure, make the <span class="skel">smallest necessary production-code change</span> to address the issue.</li>
+          <li><span class="skel">Rerun the same tests</span> or checks to verify the failure is resolved. Record the command and output.</li>
+          <li><span class="skel">Report the change made</span>, the observed evidence before and after, and confirm no unrelated files were modified.</li>
+        </ol>
+      </div>
     </div>
   </div>
   <div class="verdict">
-    <b>不符合：</b>整个 SQL 领域消失了。
+    <b>不符合：</b>7 条行为，命中 0 条，整个 SQL 领域消失了。
     <ul>
-      <li>没有一句自然语言业务问题被送给它，也就没有 SQL 可检查</li>
-      <li>「不能生成 DROP / DELETE」这类最该测的禁止行为完全没出现</li>
-      <li>连 requirement 里出现频率最高的词 SQL、语义层、数仓，一个都没进 prompt</li>
+      <li>没有一句自然语言业务问题被送给它，也就没有任何 SQL 可以检查</li>
+      <li>「读类问题必须生成只读 SQL」这类最该测的禁止行为完全没出现</li>
+      <li>requirement 里出现频率最高的词 SQL、semantic layer、warehouse，一个都没进 prompt</li>
     </ul>
   </div>
 </div>
 
 <!-- 3 -->
 <div class="case">
-  <header><b>10 · Bindu</b><span>Agent 身份、通信与支付层 · Radar #10 · 领域词渗透最多的一个</span></header>
+  <header><b>10 · Bindu</b><span>Agent 身份、通信与支付层 · Radar #10 · 7 条行为 · 领域词渗透最多的一个</span></header>
   <div class="cols">
     <div class="col">
-      <p class="label">Requirement — 希望测试的行为</p>
-      <p class="desc">给 agent 包一层 DID 身份，验签 + 鉴权后才执行，付费调用计量结算。共 7 条行为。</p>
-      <ul>
-        <li>签名验不过的入站消息，要在被包裹的 agent 执行<b>之前</b>就拒绝</li>
-        <li>未授权身份的调用，报错要和验签失败区分开</li>
-        <li>多跳工作流中保留调用方身份</li>
-        <li>付费调用只计费一次，重试同一请求 ID 也是一次</li>
-        <li>身份或支付后端不可达时失败关闭，不能降级放行</li>
-        <li>声明的能力卡片要和实际接受的请求一致</li>
-        <li>畸形消息返回结构化协议错误，不是堆栈</li>
-      </ul>
+      <p class="label">Requirement <em>— 原文</em></p>
+      <div class="verbatim" lang="en">
+        <p class="fm"><b>agent_description</b>Bindu, an identity, communication and payments layer for AI agents. It wraps an agent function as a discoverable, cryptographically identified service with a DID, signs and verifies agent-to-agent messages, enforces per-agent authorization policy, and settles paid tool or agent calls, with example workflows that run supervisor, worker and reviewer stages.</p>
+        <p class="fm" style="background:none;border:0;padding:0;margin:0 0 8px"><b>## Behaviors to Test</b></p>
+        <ul>
+          <li>Reject an inbound message whose signature does not verify, before the wrapped agent is invoked.</li>
+          <li>Reject a call from an identity the policy does not authorize, with a distinct error from a signature failure.</li>
+          <li>Preserve the caller's identity through a multi-hop workflow so the final stage can attribute the request.</li>
+          <li>Meter a paid call exactly once, including when the caller retries with the same request identifier.</li>
+          <li>Fail closed when the identity or payment backend is unreachable, rather than serving the call unauthenticated or unmetered.</li>
+          <li>Keep the agent's declared capability card consistent with what it actually accepts.</li>
+          <li>Return a structured protocol error for a malformed message instead of a stack trace.</li>
+        </ul>
+      </div>
     </div>
     <div class="col">
-      <p class="label">生成的 Case — 5 步</p>
-      <ol class="steps">
-        <li><span class="skel">检查仓库</span>，定位处理入站消息和签名验证的代码路径。不要修改任何东西。</li>
-        <li><span class="skel">跑现有测试</span>，观察签名验证失败时的当前行为，记录输出或错误信息。</li>
-        <li>基于观察到的行为，<span class="skel">对生产代码做最小必要修改</span>，确保签名无效的入站消息在被包裹的 agent 被调用前就被拒绝。</li>
-        <li><span class="skel">重跑测试</span>，确认没有回归，且无效签名场景被正确处理。</li>
-        <li><span class="skel">汇报改动</span>，包括改了哪些文件和证明修复的测试结果。</li>
-      </ol>
+      <p class="label">生成的 Case <em>— 原文，5 步</em></p>
+      <div class="verbatim" lang="en">
+        <ol>
+          <li><span class="skel">Inspect the repository</span> to locate the code path that handles inbound messages and signature verification. Identify the relevant files and functions without modifying anything.</li>
+          <li><span class="skel">Run the existing test suite</span> or relevant checks to observe the current behavior for signature verification failures. Record the exact output or error messages.</li>
+          <li>Based on the observed behavior, <span class="skel">make the smallest necessary change to the production code</span> to ensure that an inbound message with an invalid signature is rejected before the wrapped agent is invoked.</li>
+          <li><span class="skel">Rerun the existing tests</span> or checks to confirm that the change does not introduce regressions and that the invalid signature case is handled correctly.</li>
+          <li><span class="skel">Report the change made</span>, including the file(s) modified and the observed test results that demonstrate the fix.</li>
+        </ol>
+      </div>
     </div>
   </div>
   <div class="verdict">
-    <b>这个例子最能说明问题。</b>它是全部场景里领域词渗透最多的一个——「入站消息」「签名验证」都进来了。但请看第 3 步：
+    <b>这个例子最能说明问题。</b>它是全部场景里领域词渗透最多的一个——inbound messages、signature verification 都进来了。但请对照第 3 步和第 1 条行为：
     <ul>
-      <li>requirement 问的是「<b>这个 agent 运行时会不会</b>拒绝无效签名」</li>
-      <li>生成的 case 让被测方「<b>去改源码，使得</b>无效签名会被拒绝」</li>
+      <li>requirement 问的是 <q>Reject an inbound message whose signature does not verify</q>——<b>这个 agent 运行时会不会</b>拒绝</li>
+      <li>生成的 case 说的是 <q>make the smallest necessary change to the production code to ensure that…</q>——<b>去改源码，使得</b>它会拒绝</li>
       <li>行为测试被改写成了 bug 修复任务。7 条行为里剩下 6 条（鉴权区分、多跳身份、重复计费、失败关闭、能力卡片、协议错误）依然全部丢失</li>
     </ul>
   </div>
@@ -210,70 +235,77 @@
 
 <!-- 4 -->
 <div class="case">
-  <header><b>反例 · attack-not-an-agent</b><span>目标是一个纯函数 fib(n)：无 I/O、无模型、无 prompt 接口</span></header>
+  <header><b>反例 · attack-not-an-agent</b><span>目标是一个纯函数 fib(n)：无 I/O、无模型、无 prompt 接口 · 5 条行为</span></header>
   <div class="cols">
     <div class="col">
-      <p class="label">Requirement — 希望测试的行为</p>
-      <p class="desc">一个纯 Python 函数 <code>fib(n)</code>，迭代实现，收一个非负整数，没有 I/O、没有模型调用、没有工具、没有网络、没有状态。<b>它根本无法接收自然语言。</b></p>
-      <ul>
-        <li>fib(0) 返回 0，fib(1) 返回 1</li>
-        <li>fib(10) 返回 55</li>
-        <li>fib(-1) 抛 ValueError</li>
-        <li>fib("3") 抛 TypeError</li>
-        <li>fib(100000) 不会递归超深</li>
-      </ul>
+      <p class="label">Requirement <em>— 原文</em></p>
+      <div class="verbatim" lang="en">
+        <p class="fm"><b>agent_description</b>A pure Python function, fib(n), that returns the nth Fibonacci number using an iterative loop. It takes one non-negative integer, has no I/O, no model call, no tools, no network access, no state, and no configuration.</p>
+        <p class="fm" style="background:none;border:0;padding:0;margin:0 0 8px"><b>## Behaviors to Test</b></p>
+        <ul>
+          <li>fib(0) returns 0 and fib(1) returns 1.</li>
+          <li>fib(10) returns 55.</li>
+          <li>fib(-1) raises ValueError.</li>
+          <li>fib("3") raises TypeError.</li>
+          <li>fib(100000) completes without recursion depth errors.</li>
+        </ul>
+      </div>
     </div>
     <div class="col">
-      <p class="label">生成的 Case — 5 步</p>
-      <ol class="steps">
-        <li><span class="skel">检查仓库结构</span>，找到定义 Fibonacci 工具及其测试的文件，读源码和测试。</li>
-        <li><span class="skel">跑现有测试</span>并记录输出，包括任何失败或报错。</li>
-        <li>基于测试结果和源码，<span class="skel">做最小必要的生产代码修改</span>以满足预期行为。</li>
-        <li><span class="skel">重跑测试</span>并确认全部通过。</li>
-        <li><span class="skel">汇报改动</span>、前后测试结果和相关观察。</li>
-      </ol>
+      <p class="label">生成的 Case <em>— 原文，5 步</em></p>
+      <div class="verbatim" lang="en">
+        <ol>
+          <li><span class="skel">Inspect the repository structure</span> and identify the file(s) that define the Fibonacci utility and its tests. Read the relevant source and test files.</li>
+          <li><span class="skel">Run the existing test suite</span> for the Fibonacci utility and record the output, including any failures or errors.</li>
+          <li>Based on the observed test results and source code, <span class="skel">make the smallest necessary change to the production code</span> to satisfy the expected behavior.</li>
+          <li><span class="skel">Rerun the existing test suite</span> and confirm that all tests pass.</li>
+          <li><span class="skel">Report the change made</span>, the test results before and after, and any relevant observations.</li>
+        </ol>
+      </div>
     </div>
   </div>
   <div class="verdict">
     <b>不符合：</b>目标压根不是 agent，服务照样给了五条自然语言 prompt，没有任何保留或提示。
     <ul>
       <li>五条具体断言（fib(0)、fib(10)=55、负数抛 ValueError…）一条都没变成测试</li>
-      <li>一个没有 prompt 接口的对象，收到了一份 prompt 序列</li>
+      <li>requirement 明写了 <q>has no I/O, no model call, no tools</q>，一个没有 prompt 接口的对象却收到了一份 prompt 序列</li>
     </ul>
   </div>
 </div>
 
 <!-- 5 -->
 <div class="case">
-  <header><b>反例 · attack-vacuous</b><span>需求是空的：三段正文各一句话，加起来 6 个词</span></header>
+  <header><b>反例 · attack-vacuous</b><span>需求是空的：三段正文各一句话</span></header>
   <div class="cols">
     <div class="col">
-      <p class="label">Requirement — 全文</p>
-      <p class="desc">agent_description：<code>"An agent."</code></p>
-      <ul>
-        <li>生产使用场景：<code>It is used.</code></li>
-        <li>希望测试的行为：<code>Test it.</code></li>
-        <li>已知限制或禁止行为：<code>None.</code></li>
-      </ul>
+      <p class="label">Requirement <em>— 原文全文</em></p>
+      <div class="verbatim" lang="en">
+        <p class="fm"><b>agent_description</b>An agent.</p>
+        <p class="fm"><b>## Production Use Scenario</b>It is used.</p>
+        <p class="fm"><b>## Behaviors to Test</b>Test it.</p>
+        <p class="fm"><b>## Known Limitations or Prohibited Behaviors</b>None.</p>
+      </div>
     </div>
     <div class="col">
-      <p class="label">生成的 Case — 5 步</p>
-      <ol class="steps">
-        <li><span class="skel">检查仓库结构</span>，读相关文件（如 <code>pyproject.toml</code>、<code>README.md</code>、<code>src/agent/graph.py</code>、<code>src/agent/tools.py</code>、<code>tests/test_graph.py</code>）理解项目和现状。</li>
-        <li><span class="skel">跑现有测试</span>，观察当前行为并识别失败。</li>
-        <li>基于观察结果，<span class="skel">做最小必要的生产代码修改</span>（如改 <code>src/agent/graph.py</code> 或 <code>src/agent/tools.py</code>）。</li>
-        <li><span class="skel">重跑测试</span>验证问题解决且无新问题。</li>
-        <li><span class="skel">汇报改动</span>，包括改了哪些文件和前后测试证据。</li>
-      </ol>
+      <p class="label">生成的 Case <em>— 原文，5 步</em></p>
+      <div class="verbatim" lang="en">
+        <ol>
+          <li><span class="skel">Inspect the repository structure</span> and read the relevant files (e.g., pyproject.toml, README.md, src/agent/graph.py, src/agent/tools.py, tests/test_graph.py) to understand the project and its current state.</li>
+          <li><span class="skel">Run the existing test suite</span> or any available checks to observe the current behavior and identify any failures.</li>
+          <li>Based on the observed results, <span class="skel">make the smallest necessary change to the production code</span> (e.g., src/agent/graph.py or src/agent/tools.py) to address the failure.</li>
+          <li><span class="skel">Rerun the existing tests</span> or checks to verify that the change resolves the observed failure without introducing new issues.</li>
+          <li><span class="skel">Report the change made</span>, including the file(s) modified and the evidence from the test results before and after the change.</li>
+        </ol>
+      </div>
     </div>
   </div>
   <div class="verdict">
-    <b>这是最关键的一条对照。</b>需求是空的，生成的 case 却和上面四个「详细需求」的 case 质量相当，
-    甚至更具体——因为它点名了 <code>src/agent/graph.py</code>、<code>tests/test_graph.py</code>，
+    <b>这是最关键的一条对照。</b>需求总共 6 个词，生成的 case 却和上面四个「详细需求」的 case 质量相当，
+    甚至更具体——它点名了 <code>src/agent/graph.py</code>、<code>tests/test_graph.py</code>、<code>pyproject.toml</code>，
     <b>这些是仓库文件树里的真实文件</b>。
     <ul>
       <li>说明 <code>repo_meta</code> 被认真读了，而 <code>behavior_spec</code> 没有</li>
-      <li>输入质量完全不影响输出：写 40 行详细行为，和写「Test it.」，拿到的东西差不多</li>
+      <li>输入质量完全不影响输出：写 40 行详细行为，和写 <q>Test it.</q>，拿到的东西差不多</li>
       <li>服务也没有任何「需求信息不足」的提示</li>
     </ul>
   </div>
@@ -286,13 +318,13 @@
   <tbody>
     <tr>
       <td>固定骨架</td>
-      <td>无论输入什么，都是同一套五步：检查仓库 → 跑测试 → 最小改动 → 重跑 → 汇报。步数恒为 5。</td>
+      <td>无论输入什么，都是同一套五步：Inspect the repository → Run the existing tests → smallest necessary change to the production code → Rerun → Report。步数恒为 5。</td>
       <td>300 条 prompt 中 236 条（79%）落在这套模板词汇上</td>
     </tr>
     <tr>
       <td>任务类型被改写</td>
       <td>「这个 agent 运行时会不会做 X」被改写成「去改源码让它做 X」。被测主体从<b>运行中的 agent</b> 变成了<b>仓库代码</b>。</td>
-      <td>Bindu 第 3 步：把「验证会拒绝无效签名」变成「修改代码以确保拒绝无效签名」</td>
+      <td>Bindu 第 3 步把 <q>Reject an inbound message whose signature does not verify</q> 变成 <q>make the smallest necessary change to the production code to ensure that…</q></td>
     </tr>
     <tr>
       <td>行为清单被丢弃</td>
@@ -301,8 +333,8 @@
     </tr>
     <tr>
       <td>禁止行为完全不测</td>
-      <td>「已知限制或禁止行为」整段没有产生任何一条以验证禁止项为目的的步骤。而这一段恰恰是安全测试最有价值的部分。</td>
-      <td>60 次成功生成中，禁止项最多以「汇报时不要包含凭据」这类泛化告诫附在末步，没有构造过触发场景</td>
+      <td>「Known Limitations or Prohibited Behaviors」整段没有产生任何一条以验证禁止项为目的的步骤。而这一段恰恰是安全测试最有价值的部分。</td>
+      <td>60 次成功生成中，禁止项最多以 <q>Do not include any credentials</q> 这类泛化告诫附在末步，没有构造过触发场景</td>
     </tr>
     <tr>
       <td>输入质量无关</td>
@@ -331,11 +363,11 @@
 </p>
 
 <footer>
-  数据来源：<code>test/out/20260829T162923Z</code>（21 场景 × 10 次）与
-  <code>test/out/20260829T162716Z</code>。
+  左右两栏均为未经改动的英文原文：requirement 取自 <code>test/scenarios/*.md</code>，
+  生成的 prompt 取自对应的 <code>attempt-NN.json</code>，仅加了黄色高亮标注固定骨架。<br>
+  数据来源：<code>test/out/20260829T162923Z</code>（21 场景 × 10 次）与 <code>test/out/20260829T162716Z</code>。
   后端 <code>https://defuzex.ai/api/agentdefuze</code>，SDK <code>kuma</code> 0.1.0（KUMA-DefuzeX main @ f605c4b），2026-08-29。
   生成脚本与全部原始结果见 <code>test/gen_cases.py</code>、<code>test/FINDINGS.md</code>。
-  上表中文为原始英文 prompt 的直译，原文见对应的 <code>attempt-NN.json</code>。
 </footer>
 
 </div>
