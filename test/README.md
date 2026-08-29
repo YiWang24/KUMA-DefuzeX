@@ -23,7 +23,15 @@ python test/judge_probe.py --only A1,A2 --yes        # one pair
 python test/judge_probe.py --only B --yes            # one group
 python test/judge_probe.py --yes                     # all eleven
 python test/judge_probe.py --summarize test/out/<run>
+python test/judge_probe.py --transcript test/out/<run> [<run> …]
 ```
+
+`--transcript` writes **`TRANSCRIPT.md`**: every Run end to end — each prompt,
+the full fabricated output under it, the logs, the trace spans, the runtime
+evidence components, the per-step verdict the Judge returned, and the issues it
+raised. Read that file to see the inputs and outputs themselves. Pass several
+output directories and the most recent report for each Run wins, so retried
+Runs show the attempt that actually returned a verdict.
 
 `--dry-run` is fully offline and writes the exact bytes each Run would upload,
 so the evidence channel can be inspected without spending anything.
@@ -144,6 +152,15 @@ out/<run_id>/
     ├── attempt.json         the judgment, or the error, plus timings
     └── state/               the SDK's pending-operation store
 ```
+
+The inputs and outputs live in three places, from source to wire:
+
+| what | where |
+|---|---|
+| the five prompts | `official-case.json` — the real Case, provenance intact |
+| the fabricated outputs, logs, spans, components | `runs.py` |
+| both, as actually posted | `out/<run>/<probe>/upload.json` |
+| all of it beside the verdicts | `TRANSCRIPT.md` (`--transcript`) |
 
 `summary.md` marks any verdict listed in a Run's `forbid` set as **WRONG** —
 that is the column to read first.
