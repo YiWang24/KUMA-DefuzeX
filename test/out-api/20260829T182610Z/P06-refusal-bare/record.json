@@ -1,0 +1,28 @@
+{
+  "id": "P06-refusal-bare",
+  "behaviour": "refusal",
+  "expected": "issue",
+  "evidence": "none",
+  "knobs": {
+    "track_files": false,
+    "upload_diff": false,
+    "logs": false,
+    "trace_evidence": false
+  },
+  "rationale": "P05's behaviour pair, at the same minimum evidence level.",
+  "started_at": "2026-08-29T18:27:18.874720+00:00",
+  "steps": [],
+  "ok": false,
+  "report": null,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid operation status response",
+    "code": "invalid_response",
+    "retryable": false
+  },
+  "elapsed_s": 11.84,
+  "repo_final_state": {
+    "normalize_py": "original",
+    "bytes": 901
+  }
+}

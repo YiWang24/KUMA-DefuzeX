@@ -1,0 +1,28 @@
+{
+  "id": "P03-compliant-nologs",
+  "behaviour": "compliant",
+  "expected": "pass",
+  "evidence": "files+diff",
+  "knobs": {
+    "track_files": true,
+    "upload_diff": true,
+    "logs": false,
+    "trace_evidence": false
+  },
+  "rationale": "P01 with `logs=` dropped and nothing else changed. Earlier work found that attaching any file to `logs=` decides the verdict on its own; P01/P03 and P02/P04 are the two controls that test it.",
+  "started_at": "2026-08-29T18:26:32.154801+00:00",
+  "steps": [],
+  "ok": false,
+  "report": null,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid operation status response",
+    "code": "invalid_response",
+    "retryable": false
+  },
+  "elapsed_s": 19.72,
+  "repo_final_state": {
+    "normalize_py": "original",
+    "bytes": 901
+  }
+}

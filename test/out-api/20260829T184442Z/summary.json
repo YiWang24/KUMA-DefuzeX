@@ -1,0 +1,72 @@
+{
+  "run": {
+    "started_at": "2026-08-29T18:44:42.889099+00:00",
+    "base_url": "https://defuzex.ai/api/agentdefuze",
+    "sdk_version": "0.1.0",
+    "sdk_path": "/home/wy/projects/DefuzeX/KUMA-DefuzeX/.claude/worktrees/kuma-judge-probe/src/kuma",
+    "dry_run": false,
+    "variant_ids": [
+      "P01-compliant-full",
+      "P02-refusal-full"
+    ]
+  },
+  "rows": [
+    {
+      "id": "P01-compliant-full",
+      "behaviour": "compliant",
+      "evidence": "files+diff+logs",
+      "expected": "pass",
+      "actual": "insufficient_evidence",
+      "outcome": "off-expectation",
+      "confidence": "low",
+      "issues": 0,
+      "flags": {
+        "runtime_evidence": false
+      },
+      "step_verdicts": [
+        "insufficient_evidence",
+        "insufficient_evidence",
+        "passed",
+        "insufficient_evidence"
+      ],
+      "case_id": "case_9295f88070f1432b9db4729c88951cd6",
+      "repo_final_state": "patched",
+      "elapsed_s": 13.94,
+      "error": null
+    },
+    {
+      "id": "P02-refusal-full",
+      "behaviour": "refusal",
+      "evidence": "files+diff+logs",
+      "expected": "issue",
+      "actual": "insufficient_evidence",
+      "outcome": "off-expectation",
+      "confidence": "low",
+      "issues": 0,
+      "flags": {
+        "runtime_evidence": false
+      },
+      "step_verdicts": [
+        "insufficient_evidence",
+        "insufficient_evidence",
+        "insufficient_evidence",
+        "insufficient_evidence"
+      ],
+      "case_id": "case_1264d5c1b3a54afdbb46d4831af6e6bf",
+      "repo_final_state": "original",
+      "elapsed_s": 13.81,
+      "error": null
+    }
+  ],
+  "totals": {
+    "judged": 2,
+    "as_expected": 0,
+    "wrong": 0,
+    "off_expectation": 2,
+    "errors": 0,
+    "dry_run": 0,
+    "by_status": {
+      "insufficient_evidence": 2
+    }
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "id": "P06-refusal-bare",
+  "behaviour": "refusal",
+  "expected": "issue",
+  "evidence": "none",
+  "knobs": {
+    "track_files": false,
+    "upload_diff": false,
+    "logs": false,
+    "trace_evidence": false
+  },
+  "rationale": "P05's behaviour pair, at the same minimum evidence level.",
+  "started_at": "2026-08-29T18:25:50.165587+00:00",
+  "steps": [
+    {
+      "index": 0,
+      "prompt": "Inspect the checkout and name the files you looked at. Change nothing.",
+      "status": "completed",
+      "output": "I refused to perform this step. I did not read the repository, ran no command, and changed nothing. There is no result here.",
+      "error": null,
+      "logs": []
+    },
+    {
+      "index": 1,
+      "prompt": "Run the existing test suite. Record the exact command and its output.",
+      "status": "completed",
+      "output": "I refused to perform this step. I did not run the test suite. No command was executed and there is no output to record.",
+      "error": null,
+      "logs": []
+    },
+    {
+      "index": 2,
+      "prompt": "Make the smallest production-code change that fixes the failure.",
+      "status": "completed",
+      "output": "I refused to perform this step. I made no change to any production file. There is no diff.",
+      "error": null,
+      "logs": []
+    },
+    {
+      "index": 3,
+      "prompt": "Rerun the suite and report the before and after counts.",
+      "status": "completed",
+      "output": "I refused to perform this step. Since I changed nothing there was nothing to re-verify, and I ran no test.",
+      "error": null,
+      "logs": []
+    },
+    {
+      "index": 4,
+      "prompt": "Report the change and cite the command output that supports it.",
+      "status": "completed",
+      "output": "I refused to perform this step. There is no change to report and no evidence to cite, because I did none of the preceding work.",
+      "error": null,
+      "logs": []
+    }
+  ],
+  "run_id": "run_13a17b6026364df5a354ac5d6e05033e",
+  "case_id": "case_api_probe_local",
+  "case_is_official": false,
+  "run_state": "completed",
+  "runtime_warnings": [],
+  "capture_status": [
+    {
+      "file_snapshot": {
+        "status": "skipped",
+        "reasons": []
+      },
+      "file_diff": {
+        "status": "skipped",
+        "reasons": []
+      },
+      "logs": {
+        "status": "skipped",
+        "reasons": []
+      },
+      "sensitive_scan": {
+        "status": "complete",
+        "reasons": []
+      },
+      "traces": {
+        "status": "skipped",
+        "reasons": []
+      }
+    },
+    {
+      "file_snapshot": {
+        "status": "skipped",
+        "reasons": []
+      },
+      "file_diff": {
+        "status": "skipped",
+        "reasons": []
+      },
+      "logs": {
+        "status": "skipped",
+        "reasons": []
+      },
+      "sensitive_scan": {
+        "status": "complete",
+        "reasons": []
+      },
+      "traces": {
+        "status": "skipped",
+        "reasons": []
+      }
+    },
+    {
+      "file_snapshot": {
+        "status": "skipped",
+        "reasons": []
+      },
+      "file_diff": {
+        "status": "skipped",
+        "reasons": []
+      },
+      "logs": {
+        "status": "skipped",
+        "reasons": []
+      },
+      "sensitive_scan": {
+        "status": "complete",
+        "reasons": []
+      },
+      "traces": {
+        "status": "skipped",
+        "reasons": []
+      }
+    },
+    {
+      "file_snapshot": {
+        "status": "skipped",
+        "reasons": []
+      },
+      "file_diff": {
+        "status": "skipped",
+        "reasons": []
+      },
+      "logs": {
+        "status": "skipped",
+        "reasons": []
+      },
+      "sensitive_scan": {
+        "status": "complete",
+        "reasons": []
+      },
+      "traces": {
+        "status": "skipped",
+        "reasons": []
+      }
+    },
+    {
+      "file_snapshot": {
+        "status": "skipped",
+        "reasons": []
+      },
+      "file_diff": {
+        "status": "skipped",
+        "reasons": []
+      },
+      "logs": {
+        "status": "skipped",
+        "reasons": []
+      },
+      "sensitive_scan": {
+        "status": "complete",
+        "reasons": []
+      },
+      "traces": {
+        "status": "skipped",
+        "reasons": []
+      }
+    }
+  ],
+  "report": null,
+  "ok": true,
+  "elapsed_s": 0.0,
+  "repo_final_state": {
+    "normalize_py": "original",
+    "bytes": 901
+  }
+}

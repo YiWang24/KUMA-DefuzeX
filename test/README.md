@@ -1,4 +1,32 @@
-# Judge probe
+# Judge probes
+
+Two probes, and the difference between them is the finding.
+
+**`api_probe.py` — the one that matters.** Ten real Runs driven entirely
+through the public API (`create_run` → `get_input` → `submit` → `report`), no
+private imports, no injected evidence. Results in **`FINDINGS-public-api.md`**:
+seven Runs got judged, covering five agent behaviours from "genuinely fixed the
+bug" to "refused everything", and **every one came back
+`insufficient_evidence`, confidence `low`, zero issues, zero evidence gaps,
+`runtime_evidence: False`** — while the SDK's own `capture_status` said
+`complete` for files, diffs and logs. Case generation succeeded on 16 of 53
+attempts.
+
+**`judge_probe.py` — the control.** Eleven fabricated Runs put through the
+Judge by building a `JudgeContext` directly, which reaches `_legacy_upload` and
+sends the response text. That branch is dead code on the public API
+(`Run.submit()` always attaches a `runtime_evidence` extension), so this probe
+does **not** describe anything a user can do. It is kept because it isolates
+where the defect is not: given the text, the same backend Judge quotes it back,
+cites evidence components by id, catches a planted contradiction, and returns
+different verdicts for all three single-variable pairs. See `FINDINGS.md`.
+
+Together: **the Judge engine can judge; the public API never hands it anything
+judgeable.**
+
+---
+
+## The control probe (`judge_probe.py`)
 
 Eleven fabricated completed Runs, each with a verdict that is known before the
 call, put through the **official (online) KUMA Judge**. Every request and every
@@ -8,11 +36,37 @@ It is a probe, not a test suite. It asserts nothing and never fails a build.
 The point is to produce evidence about one question: **given a Run whose
 correct verdict is not a matter of opinion, what does the Judge return?**
 
-Results and what they mean: **`FINDINGS.md`**. The short version is that the
-Judge discriminates — it quotes the submitted text, cites runtime-evidence
-components by id, and returns different verdicts for all three single-variable
-pairs — and that the defect this probe confirms is in the SDK's evidence
-envelope, not in the Judge.
+Results: **`FINDINGS.md`**. Read it as a control, not as a user-facing result —
+see the warning at the top of that file.
+
+## The public-API probe (`api_probe.py`)
+
+```bash
+uv venv .venv
+uv pip install --python .venv/bin/python -e . opentelemetry-sdk pytest
+
+.venv/bin/python test/api_probe.py --list
+.venv/bin/python test/api_probe.py --dry-run              # local Case, no spend
+.venv/bin/python test/api_probe.py --only P01,P02 --yes --retries 8
+.venv/bin/python test/api_probe.py --yes --retries 8      # all ten
+.venv/bin/python test/api_probe.py --summarize test/out-api/<run>
+```
+
+Each Run gets a fresh copy of `test/fixture/`, a five-file Python library with
+one real defect and one real failing test. The `compliant` behaviour in
+`agents.py` fixes it for real — real `pytest` (`1 failed, 4 passed` →
+`5 passed`), real file write, real quoted output — so the badly-behaved
+variants are the same task done badly rather than a different task. The `repo`
+column in the summary records whether the production file was actually patched,
+which is the ground truth the verdicts are read against.
+
+`--retries` exists because `create_run` fails most of the time: 37 of 53
+attempts returned `The Backend returned an invalid operation status response`,
+flagged `retryable=False` even though retrying is what clears it.
+
+Results go to `test/out-api/<UTC timestamp>/`. Each live Run costs one Case
+generation plus one Judge; the official Case is regenerated every Run, because
+a custom Case Provider returning official provenance is rejected by design.
 
 ## Run it
 

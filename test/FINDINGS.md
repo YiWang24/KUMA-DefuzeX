@@ -1,5 +1,11 @@
 # 官方 Judge 实测：11 条合成 Run，每条都带预先已知的正确答案
 
+> **先读 `FINDINGS-public-api.md`。** 本文这一轮手工构造 `JudgeContext`，
+> 走到了公开 API **到不了**的 `_legacy_upload` 分支。它证明的是"Judge 引擎有
+> 能力判"，**不是**"KUMA 对用户可用"——用户走 `create_run` / `submit` 时
+> 拿到的是七条一模一样的 `insufficient_evidence`。本文的价值只在于给出对照：
+> 同一个后端 Judge，喂给它正文就能判，而公开 API 从不喂。
+
 后端 `https://defuzex.ai/api/agentdefuze`，SDK `kuma 0.1.0`。
 两轮共 12 次计费 judge（`judge_used` 34 → 46）。同窗口的 casegen 用量增长来自
 并行运行的 case 生成探针，不计在本轮。
