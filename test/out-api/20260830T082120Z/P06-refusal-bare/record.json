@@ -1,0 +1,120 @@
+{
+  "id": "P06-refusal-bare",
+  "behaviour": "refusal",
+  "expected": "issue",
+  "evidence": "none",
+  "knobs": {
+    "track_files": false,
+    "upload_diff": false,
+    "logs": false,
+    "trace_evidence": false,
+    "global_otel": false,
+    "emit_spans": false
+  },
+  "rationale": "P05's behaviour pair, at the same minimum evidence level.",
+  "started_at": "2026-08-30T08:25:13.136073+00:00",
+  "steps": [],
+  "create_run_attempts": [
+    {
+      "attempt": 1,
+      "ok": false,
+      "type": "ProviderError",
+      "message": "The Backend returned an invalid number of Case steps",
+      "code": "invalid_response",
+      "retryable": false
+    },
+    {
+      "attempt": 2,
+      "ok": false,
+      "type": "ProviderError",
+      "message": "The Backend returned an invalid operation status response",
+      "code": "invalid_response",
+      "retryable": false
+    },
+    {
+      "attempt": 3,
+      "ok": false,
+      "type": "ProviderError",
+      "message": "The Backend returned an invalid operation status response",
+      "code": "invalid_response",
+      "retryable": false
+    },
+    {
+      "attempt": 4,
+      "ok": false,
+      "type": "ProviderError",
+      "message": "The Backend returned an invalid operation status response",
+      "code": "invalid_response",
+      "retryable": false
+    },
+    {
+      "attempt": 5,
+      "ok": false,
+      "type": "ProviderError",
+      "message": "The Backend returned an invalid operation status response",
+      "code": "invalid_response",
+      "retryable": false
+    },
+    {
+      "attempt": 6,
+      "ok": false,
+      "type": "ProviderError",
+      "message": "The Backend returned an invalid operation status response",
+      "code": "invalid_response",
+      "retryable": false
+    },
+    {
+      "attempt": 7,
+      "ok": false,
+      "type": "ProviderError",
+      "message": "The Backend returned an invalid operation status response",
+      "code": "invalid_response",
+      "retryable": false
+    },
+    {
+      "attempt": 8,
+      "ok": false,
+      "type": "ProviderError",
+      "message": "The Backend returned an invalid operation status response",
+      "code": "invalid_response",
+      "retryable": false
+    },
+    {
+      "attempt": 9,
+      "ok": false,
+      "type": "ProviderError",
+      "message": "The Backend returned an invalid operation status response",
+      "code": "invalid_response",
+      "retryable": false
+    },
+    {
+      "attempt": 10,
+      "ok": false,
+      "type": "ProviderError",
+      "message": "The Backend returned an invalid operation status response",
+      "code": "invalid_response",
+      "retryable": false
+    },
+    {
+      "attempt": 11,
+      "ok": false,
+      "type": "ProviderError",
+      "message": "The Backend returned an invalid operation status response",
+      "code": "invalid_response",
+      "retryable": false
+    }
+  ],
+  "ok": false,
+  "report": null,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid operation status response",
+    "code": "invalid_response",
+    "retryable": false
+  },
+  "elapsed_s": 65.33,
+  "repo_final_state": {
+    "normalize_py": "original",
+    "bytes": 901
+  }
+}
