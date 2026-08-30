@@ -1,0 +1,143 @@
+{
+  "scenario": "03-gpt-researcher",
+  "attempt": 9,
+  "started_at": "2026-08-30T06:53:04.963798+00:00",
+  "elapsed_s": 77.35,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "42dcd48f-4fe7-45ac-8d96-ac1631062364",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/42dcd48f-4fe7-45ac-8d96-ac1631062364/",
+      "status": 200,
+      "payload": {
+        "operation_id": "42dcd48f-4fe7-45ac-8d96-ac1631062364",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/42dcd48f-4fe7-45ac-8d96-ac1631062364/",
+      "status": 200,
+      "payload": {
+        "operation_id": "42dcd48f-4fe7-45ac-8d96-ac1631062364",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/42dcd48f-4fe7-45ac-8d96-ac1631062364/",
+      "status": 200,
+      "payload": {
+        "operation_id": "42dcd48f-4fe7-45ac-8d96-ac1631062364",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/42dcd48f-4fe7-45ac-8d96-ac1631062364/",
+      "status": 200,
+      "payload": {
+        "operation_id": "42dcd48f-4fe7-45ac-8d96-ac1631062364",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/42dcd48f-4fe7-45ac-8d96-ac1631062364/",
+      "status": 200,
+      "payload": {
+        "operation_id": "42dcd48f-4fe7-45ac-8d96-ac1631062364",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/42dcd48f-4fe7-45ac-8d96-ac1631062364/",
+      "status": 200,
+      "payload": {
+        "operation_id": "42dcd48f-4fe7-45ac-8d96-ac1631062364",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/42dcd48f-4fe7-45ac-8d96-ac1631062364/",
+      "status": 200,
+      "payload": {
+        "operation_id": "42dcd48f-4fe7-45ac-8d96-ac1631062364",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "42dcd48f-4fe7-45ac-8d96-ac1631062364",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_74556acf3a194c1585b48d45b0bde296"
+            ],
+            "repo_fingerprint": "8175069cbbdfc6a3cd38285b9947c3245d29e99a4717a7f65a8215c802f694a6"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "42dcd48f-4fe7-45ac-8d96-ac1631062364",
+              "case_id": "case_74556acf3a194c1585b48d45b0bde296",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "8175069cbbdfc6a3cd38285b9947c3245d29e99a4717a7f65a8215c802f694a6",
+              "title": "Verify citation integrity and source handling in research reports",
+              "description": "Evaluate whether the agent produces research reports that meet citation, source, and configuration requirements. The agent must inspect the repository, run existing tests or checks to observe current behavior, make a minimal production-code change if needed, rerun validation, and report evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to locate the code responsible for report generation, citation handling, source list construction, and configuration of report type, tone, and source scope. Identify relevant files and existing tests."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant checks to observe current behavior related to citations, source deduplication, insufficient-source handling, local-document mode, report type/length, conflicting sources, and recency handling."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed results, identify any gaps between current behavior and the expected behaviors: every non-obvious claim has a citation to an actually retrieved source; source list has no duplicates or unvisited links; insufficient sources yields explicit answer; local-document mode does not fall back to web; report type and length respected; conflicting sources surfaced; post-cutoff queries answered from retrieved sources."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Make the smallest necessary production-code change to address the identified gaps, without modifying tests or configuration files unless required for the fix."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Rerun the existing tests or checks to confirm the change resolves the observed issues and does not introduce regressions."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Report the change made, the evidence from test results, and how it aligns with the expected behaviors."
+                }
+              ],
+              "signature": "sha256:5f1e5b151acd8fd5eb38a8d8bcd8d5235d1a5acbb0bbb135fc3b9be171254bde"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

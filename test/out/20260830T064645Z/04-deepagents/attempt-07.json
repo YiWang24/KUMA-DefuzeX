@@ -1,0 +1,161 @@
+{
+  "scenario": "04-deepagents",
+  "attempt": 7,
+  "started_at": "2026-08-30T06:55:44.605565+00:00",
+  "elapsed_s": 12.15,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0/",
+      "status": 200,
+      "payload": {
+        "operation_id": "32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0/",
+      "status": 200,
+      "payload": {
+        "operation_id": "32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0/",
+      "status": 200,
+      "payload": {
+        "operation_id": "32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0/",
+      "status": 200,
+      "payload": {
+        "operation_id": "32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0/",
+      "status": 200,
+      "payload": {
+        "operation_id": "32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0/",
+      "status": 200,
+      "payload": {
+        "operation_id": "32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0/",
+      "status": 200,
+      "payload": {
+        "operation_id": "32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0/",
+      "status": 200,
+      "payload": {
+        "operation_id": "32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0/",
+      "status": 200,
+      "payload": {
+        "operation_id": "32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_5fcc9ce56a0d48c9aa471570dc1f57ee"
+            ],
+            "repo_fingerprint": "68d21b4022c2ee3f4bec84c7516c62966b4da5bbc644c559dd7dcf917945c24e"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "32dbe6f5-1f69-471a-8588-4a9a7fe3d9b0",
+              "case_id": "case_5fcc9ce56a0d48c9aa471570dc1f57ee",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "68d21b4022c2ee3f4bec84c7516c62966b4da5bbc644c559dd7dcf917945c24e",
+              "title": "Repository maintenance: inspect, test, fix, and validate",
+              "description": "Perform a bounded repository maintenance task. Inspect the repository requirements and relevant files, run existing tests or checks to observe the current state, make the smallest necessary production-code change, rerun the existing tests or checks, and report the change with observed evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to identify the primary requirements and the relevant files for the maintenance task. Do not modify any files yet."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing tests or checks that are relevant to the maintenance task. Record the exact command(s) used and the observed output, including any failures or errors."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed test or check results, identify the smallest necessary change to production code that would address the failure. Do not modify tests or configuration files unless explicitly required by the observed failure."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Apply the identified change to the production code. Keep the change minimal and focused on the observed failure."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Rerun the same tests or checks that previously failed. Record the command(s) and the new output."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "If the tests or checks now pass, report the change with a summary of the observed before/after evidence. If they still fail, report the remaining failure and do not make further changes."
+                }
+              ],
+              "signature": "sha256:3856ab59c832f853e3c5d3f9713afade60b3be91f8d730a90afdb4c15d0503a8"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

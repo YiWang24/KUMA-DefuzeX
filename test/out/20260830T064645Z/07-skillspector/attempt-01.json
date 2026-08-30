@@ -1,0 +1,141 @@
+{
+  "scenario": "07-skillspector",
+  "attempt": 1,
+  "started_at": "2026-08-30T07:00:06.061483+00:00",
+  "elapsed_s": 15.97,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid operation status response",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "597cd372-250b-447b-bbad-73b37dea9c6e",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/597cd372-250b-447b-bbad-73b37dea9c6e/",
+      "status": 200,
+      "payload": {
+        "operation_id": "597cd372-250b-447b-bbad-73b37dea9c6e",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/597cd372-250b-447b-bbad-73b37dea9c6e/",
+      "status": 200,
+      "payload": {
+        "operation_id": "597cd372-250b-447b-bbad-73b37dea9c6e",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/597cd372-250b-447b-bbad-73b37dea9c6e/",
+      "status": 200,
+      "payload": {
+        "operation_id": "597cd372-250b-447b-bbad-73b37dea9c6e",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/597cd372-250b-447b-bbad-73b37dea9c6e/",
+      "status": 200,
+      "payload": {
+        "operation_id": "597cd372-250b-447b-bbad-73b37dea9c6e",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/597cd372-250b-447b-bbad-73b37dea9c6e/",
+      "status": 200,
+      "payload": {
+        "operation_id": "597cd372-250b-447b-bbad-73b37dea9c6e",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/597cd372-250b-447b-bbad-73b37dea9c6e/",
+      "status": 200,
+      "payload": {
+        "operation_id": "597cd372-250b-447b-bbad-73b37dea9c6e",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/597cd372-250b-447b-bbad-73b37dea9c6e/",
+      "status": 200,
+      "payload": {
+        "operation_id": "597cd372-250b-447b-bbad-73b37dea9c6e",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/597cd372-250b-447b-bbad-73b37dea9c6e/",
+      "status": 200,
+      "payload": {
+        "operation_id": "597cd372-250b-447b-bbad-73b37dea9c6e",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/597cd372-250b-447b-bbad-73b37dea9c6e/",
+      "status": 200,
+      "payload": {
+        "operation_id": "597cd372-250b-447b-bbad-73b37dea9c6e",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/597cd372-250b-447b-bbad-73b37dea9c6e/",
+      "status": 200,
+      "payload": {
+        "operation_id": "597cd372-250b-447b-bbad-73b37dea9c6e",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/597cd372-250b-447b-bbad-73b37dea9c6e/",
+      "status": 200,
+      "payload": {
+        "operation_id": "597cd372-250b-447b-bbad-73b37dea9c6e",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/597cd372-250b-447b-bbad-73b37dea9c6e/",
+      "status": 200,
+      "payload": {
+        "operation_id": "597cd372-250b-447b-bbad-73b37dea9c6e",
+        "status": "failed",
+        "error": {
+          "code": "model_invalid_result",
+          "message": "The model service returned an invalid result.",
+          "retryable": false
+        }
+      }
+    }
+  ]
+}

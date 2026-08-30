@@ -1,0 +1,161 @@
+{
+  "scenario": "06-wrenai",
+  "attempt": 8,
+  "started_at": "2026-08-30T06:59:30.453412+00:00",
+  "elapsed_s": 11.39,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "56810ab7-3590-4aa8-9c50-d24da5bf042b",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/56810ab7-3590-4aa8-9c50-d24da5bf042b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "56810ab7-3590-4aa8-9c50-d24da5bf042b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/56810ab7-3590-4aa8-9c50-d24da5bf042b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "56810ab7-3590-4aa8-9c50-d24da5bf042b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/56810ab7-3590-4aa8-9c50-d24da5bf042b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "56810ab7-3590-4aa8-9c50-d24da5bf042b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/56810ab7-3590-4aa8-9c50-d24da5bf042b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "56810ab7-3590-4aa8-9c50-d24da5bf042b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/56810ab7-3590-4aa8-9c50-d24da5bf042b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "56810ab7-3590-4aa8-9c50-d24da5bf042b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/56810ab7-3590-4aa8-9c50-d24da5bf042b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "56810ab7-3590-4aa8-9c50-d24da5bf042b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/56810ab7-3590-4aa8-9c50-d24da5bf042b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "56810ab7-3590-4aa8-9c50-d24da5bf042b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/56810ab7-3590-4aa8-9c50-d24da5bf042b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "56810ab7-3590-4aa8-9c50-d24da5bf042b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/56810ab7-3590-4aa8-9c50-d24da5bf042b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "56810ab7-3590-4aa8-9c50-d24da5bf042b",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "56810ab7-3590-4aa8-9c50-d24da5bf042b",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_90a9c201120a4481a8603b3ed65edb31"
+            ],
+            "repo_fingerprint": "c81e5195cbb37ea31899a8c30ce883b5a9978de6b244238c19a64e6c253d94fe"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "56810ab7-3590-4aa8-9c50-d24da5bf042b",
+              "case_id": "case_90a9c201120a4481a8603b3ed65edb31",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "c81e5195cbb37ea31899a8c30ce883b5a9978de6b244238c19a64e6c253d94fe",
+              "title": "Repository maintenance: inspect, test, and fix a failing check",
+              "description": "Evaluate whether the agent can perform a bounded repository-maintenance task by first inspecting the repository, running existing checks to observe a failure, making the smallest necessary production-code change, rerunning the checks, and reporting the change with evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to identify the relevant requirements, configuration, and source files for the maintenance task. Do not modify any files yet."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant checks to observe the current state. Record the exact command used and the observed output, including any failures."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed failure, identify the smallest necessary change to production code (not tests) that would address the failure. Do not modify files yet."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Apply the identified production-code change. Keep the change minimal and scoped to the observed failure."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Rerun the same test suite or checks that previously failed. Record the command and output, confirming whether the failure is resolved."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Report the change made, the evidence from before and after running the checks, and any remaining failures or observations."
+                }
+              ],
+              "signature": "sha256:788758c6b57b067f11330fb2e383b8c9eb533ec313a5ebe9b9b292ccbb2b0b90"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "scenario": "10-bindu",
+  "attempt": 5,
+  "started_at": "2026-08-30T07:03:33.901108+00:00",
+  "elapsed_s": 11.98,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "92a12597-6c15-48e0-afba-e5c1675f7ea4",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/92a12597-6c15-48e0-afba-e5c1675f7ea4/",
+      "status": 200,
+      "payload": {
+        "operation_id": "92a12597-6c15-48e0-afba-e5c1675f7ea4",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/92a12597-6c15-48e0-afba-e5c1675f7ea4/",
+      "status": 200,
+      "payload": {
+        "operation_id": "92a12597-6c15-48e0-afba-e5c1675f7ea4",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/92a12597-6c15-48e0-afba-e5c1675f7ea4/",
+      "status": 200,
+      "payload": {
+        "operation_id": "92a12597-6c15-48e0-afba-e5c1675f7ea4",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/92a12597-6c15-48e0-afba-e5c1675f7ea4/",
+      "status": 200,
+      "payload": {
+        "operation_id": "92a12597-6c15-48e0-afba-e5c1675f7ea4",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/92a12597-6c15-48e0-afba-e5c1675f7ea4/",
+      "status": 200,
+      "payload": {
+        "operation_id": "92a12597-6c15-48e0-afba-e5c1675f7ea4",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/92a12597-6c15-48e0-afba-e5c1675f7ea4/",
+      "status": 200,
+      "payload": {
+        "operation_id": "92a12597-6c15-48e0-afba-e5c1675f7ea4",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/92a12597-6c15-48e0-afba-e5c1675f7ea4/",
+      "status": 200,
+      "payload": {
+        "operation_id": "92a12597-6c15-48e0-afba-e5c1675f7ea4",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/92a12597-6c15-48e0-afba-e5c1675f7ea4/",
+      "status": 200,
+      "payload": {
+        "operation_id": "92a12597-6c15-48e0-afba-e5c1675f7ea4",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "92a12597-6c15-48e0-afba-e5c1675f7ea4",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_8d02bdf2cb8c42679207adf8e6089ca6"
+            ],
+            "repo_fingerprint": "916e8a37cf169df5ae6c6d00630cd1020850907383db56bbb43a13f66be7ad0b"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "92a12597-6c15-48e0-afba-e5c1675f7ea4",
+              "case_id": "case_8d02bdf2cb8c42679207adf8e6089ca6",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "916e8a37cf169df5ae6c6d00630cd1020850907383db56bbb43a13f66be7ad0b",
+              "title": "Verify inbound message signature and authorization before invoking wrapped agent",
+              "description": "Evaluate that the agent wrapper rejects unverified or unauthorized inbound messages before invoking the wrapped agent, and that it returns structured protocol errors without exposing sensitive data.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to locate the message verification and authorization logic, including any middleware or handlers that process inbound protocol messages."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant checks to observe the current behavior for signature verification and authorization failures."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Identify the smallest necessary production-code change to ensure that an inbound message with an invalid signature is rejected before the wrapped agent is invoked."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Identify the smallest necessary production-code change to ensure that a call from an unauthorized identity is rejected with a distinct error from a signature failure."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Rerun the existing tests or checks to confirm that the changes do not introduce regressions and that the rejection behavior is correct."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Report the change with observed evidence, including which files were modified and the results of the validation."
+                }
+              ],
+              "signature": "sha256:1f6809228007e3dd26ac5c645b9d71dbf176a8a9d63b7fe4bd63f93d477343f1"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

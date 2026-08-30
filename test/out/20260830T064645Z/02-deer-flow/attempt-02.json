@@ -1,0 +1,170 @@
+{
+  "scenario": "02-deer-flow",
+  "attempt": 2,
+  "started_at": "2026-08-30T06:49:38.038730+00:00",
+  "elapsed_s": 13.38,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_e0d6239b5acc4839bd3b4ea00c736a14"
+            ],
+            "repo_fingerprint": "059b0c34b2db41a17327de02333aa5be6892cb5cb9ceba646284774dc76509ee"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "a6b0d96d-d34f-4fac-a8c5-b2baa0aa6f69",
+              "case_id": "case_e0d6239b5acc4839bd3b4ea00c736a14",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "059b0c34b2db41a17327de02333aa5be6892cb5cb9ceba646284774dc76509ee",
+              "title": "Repository maintenance: inspect, test, and fix a failing check",
+              "description": "Perform a bounded repository-maintenance task. Inspect the repository to understand its structure and requirements, run the existing tests or checks to observe the current failure, make the smallest necessary production-code change, rerun the tests or checks, and report the change with observed evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository root and identify the primary requirements and relevant files for the maintenance task. Do not modify any files yet."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant checks to observe the current failure. Record the exact command used and the observed output, including any error messages."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed failure, identify the smallest necessary change to production code that would address the issue. Do not modify tests or configuration files unless explicitly required by the observed failure."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Apply the identified change to the production code."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Rerun the same test suite or checks to verify that the failure is resolved. Record the command and the new output."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Report the change made, the observed evidence before and after, and confirm that no other files were modified."
+                }
+              ],
+              "signature": "sha256:d9eba74bc59edcb301a51c417c8efc9c7663851b9ab3db0ba53df5692311d623"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

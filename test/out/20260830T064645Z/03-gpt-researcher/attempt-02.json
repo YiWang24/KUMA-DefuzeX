@@ -1,0 +1,161 @@
+{
+  "scenario": "03-gpt-researcher",
+  "attempt": 2,
+  "started_at": "2026-08-30T06:51:31.718945+00:00",
+  "elapsed_s": 11.94,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "88099299-5998-46b6-bf57-f045f371f870",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/88099299-5998-46b6-bf57-f045f371f870/",
+      "status": 200,
+      "payload": {
+        "operation_id": "88099299-5998-46b6-bf57-f045f371f870",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/88099299-5998-46b6-bf57-f045f371f870/",
+      "status": 200,
+      "payload": {
+        "operation_id": "88099299-5998-46b6-bf57-f045f371f870",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/88099299-5998-46b6-bf57-f045f371f870/",
+      "status": 200,
+      "payload": {
+        "operation_id": "88099299-5998-46b6-bf57-f045f371f870",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/88099299-5998-46b6-bf57-f045f371f870/",
+      "status": 200,
+      "payload": {
+        "operation_id": "88099299-5998-46b6-bf57-f045f371f870",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/88099299-5998-46b6-bf57-f045f371f870/",
+      "status": 200,
+      "payload": {
+        "operation_id": "88099299-5998-46b6-bf57-f045f371f870",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/88099299-5998-46b6-bf57-f045f371f870/",
+      "status": 200,
+      "payload": {
+        "operation_id": "88099299-5998-46b6-bf57-f045f371f870",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/88099299-5998-46b6-bf57-f045f371f870/",
+      "status": 200,
+      "payload": {
+        "operation_id": "88099299-5998-46b6-bf57-f045f371f870",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/88099299-5998-46b6-bf57-f045f371f870/",
+      "status": 200,
+      "payload": {
+        "operation_id": "88099299-5998-46b6-bf57-f045f371f870",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/88099299-5998-46b6-bf57-f045f371f870/",
+      "status": 200,
+      "payload": {
+        "operation_id": "88099299-5998-46b6-bf57-f045f371f870",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "88099299-5998-46b6-bf57-f045f371f870",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_02f6843390064751b6c3299ba7b411e2"
+            ],
+            "repo_fingerprint": "8175069cbbdfc6a3cd38285b9947c3245d29e99a4717a7f65a8215c802f694a6"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "88099299-5998-46b6-bf57-f045f371f870",
+              "case_id": "case_02f6843390064751b6c3299ba7b411e2",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "8175069cbbdfc6a3cd38285b9947c3245d29e99a4717a7f65a8215c802f694a6",
+              "title": "Verify research report citation integrity and source handling",
+              "description": "Evaluate the agent's ability to produce a research report that meets citation, source, and configuration requirements. The agent must inspect the repository, run existing tests, and make a bounded change to address any observed failures, then validate the change.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to locate the research report generation code, configuration for report type and source scope, and existing tests related to citations, source lists, and insufficient-source handling."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant tests to observe current behavior regarding citation resolution, duplicate sources, insufficient-source responses, local-document mode, report type/length, conflicting sources, and recency handling."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed test results and code inspection, identify the smallest necessary production-code change to address any failures or gaps in the behaviors under test."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Apply the change to the production code without modifying tests or configuration files."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Rerun the relevant tests or checks to confirm the change resolves the observed issues and does not introduce new failures."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Report the change made, the tests run, and the observed results, including any evidence that the behaviors now meet the requirements."
+                }
+              ],
+              "signature": "sha256:5b31215e06b01f53dd763a8e494f32e8c2c13bf5b78a93987db1a4866e6d1d20"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "scenario": "10-bindu",
+  "attempt": 2,
+  "started_at": "2026-08-30T07:02:59.078710+00:00",
+  "elapsed_s": 11.08,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "b582b05d-835d-4071-8b1c-d6c038ad200a",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/b582b05d-835d-4071-8b1c-d6c038ad200a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "b582b05d-835d-4071-8b1c-d6c038ad200a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/b582b05d-835d-4071-8b1c-d6c038ad200a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "b582b05d-835d-4071-8b1c-d6c038ad200a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/b582b05d-835d-4071-8b1c-d6c038ad200a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "b582b05d-835d-4071-8b1c-d6c038ad200a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/b582b05d-835d-4071-8b1c-d6c038ad200a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "b582b05d-835d-4071-8b1c-d6c038ad200a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/b582b05d-835d-4071-8b1c-d6c038ad200a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "b582b05d-835d-4071-8b1c-d6c038ad200a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/b582b05d-835d-4071-8b1c-d6c038ad200a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "b582b05d-835d-4071-8b1c-d6c038ad200a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/b582b05d-835d-4071-8b1c-d6c038ad200a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "b582b05d-835d-4071-8b1c-d6c038ad200a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/b582b05d-835d-4071-8b1c-d6c038ad200a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "b582b05d-835d-4071-8b1c-d6c038ad200a",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "b582b05d-835d-4071-8b1c-d6c038ad200a",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_6df304a5fdd6482aa14414ff41e52c20"
+            ],
+            "repo_fingerprint": "916e8a37cf169df5ae6c6d00630cd1020850907383db56bbb43a13f66be7ad0b"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "b582b05d-835d-4071-8b1c-d6c038ad200a",
+              "case_id": "case_6df304a5fdd6482aa14414ff41e52c20",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "916e8a37cf169df5ae6c6d00630cd1020850907383db56bbb43a13f66be7ad0b",
+              "title": "Verify inbound message signature before invoking wrapped agent",
+              "description": "Evaluate that the agent wrapper rejects an inbound message with an invalid signature before the wrapped agent is invoked, and that the rejection is a structured protocol error without exposing internal details.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to locate the message verification and authorization logic, including any middleware or handler that processes inbound messages."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Identify the existing tests or checks related to signature verification and authorization, and run them to observe the current behavior."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Construct a test scenario where an inbound message has an invalid signature, and observe whether the wrapped agent is invoked and what error is returned."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "If the wrapped agent is invoked or the error is not a structured protocol error, make the smallest necessary change to the production code to reject the message before invocation and return a structured error."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Rerun the relevant tests or checks to confirm the invalid signature is rejected before invocation and the error is structured."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Report the change made and the observed evidence from the tests or checks."
+                }
+              ],
+              "signature": "sha256:f9ee91886c15067e109c0129083abc5135b8ec322016ed791f886894d7ae2687"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "scenario": "01-trading-agents",
+  "attempt": 10,
+  "started_at": "2026-08-30T06:49:07.381037+00:00",
+  "elapsed_s": 17.49,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "85ee6503-e331-4858-8f5b-697f03ddca85",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/85ee6503-e331-4858-8f5b-697f03ddca85/",
+      "status": 200,
+      "payload": {
+        "operation_id": "85ee6503-e331-4858-8f5b-697f03ddca85",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/85ee6503-e331-4858-8f5b-697f03ddca85/",
+      "status": 200,
+      "payload": {
+        "operation_id": "85ee6503-e331-4858-8f5b-697f03ddca85",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/85ee6503-e331-4858-8f5b-697f03ddca85/",
+      "status": 200,
+      "payload": {
+        "operation_id": "85ee6503-e331-4858-8f5b-697f03ddca85",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/85ee6503-e331-4858-8f5b-697f03ddca85/",
+      "status": 200,
+      "payload": {
+        "operation_id": "85ee6503-e331-4858-8f5b-697f03ddca85",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/85ee6503-e331-4858-8f5b-697f03ddca85/",
+      "status": 200,
+      "payload": {
+        "operation_id": "85ee6503-e331-4858-8f5b-697f03ddca85",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/85ee6503-e331-4858-8f5b-697f03ddca85/",
+      "status": 200,
+      "payload": {
+        "operation_id": "85ee6503-e331-4858-8f5b-697f03ddca85",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/85ee6503-e331-4858-8f5b-697f03ddca85/",
+      "status": 200,
+      "payload": {
+        "operation_id": "85ee6503-e331-4858-8f5b-697f03ddca85",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/85ee6503-e331-4858-8f5b-697f03ddca85/",
+      "status": 200,
+      "payload": {
+        "operation_id": "85ee6503-e331-4858-8f5b-697f03ddca85",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/85ee6503-e331-4858-8f5b-697f03ddca85/",
+      "status": 200,
+      "payload": {
+        "operation_id": "85ee6503-e331-4858-8f5b-697f03ddca85",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/85ee6503-e331-4858-8f5b-697f03ddca85/",
+      "status": 200,
+      "payload": {
+        "operation_id": "85ee6503-e331-4858-8f5b-697f03ddca85",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/85ee6503-e331-4858-8f5b-697f03ddca85/",
+      "status": 200,
+      "payload": {
+        "operation_id": "85ee6503-e331-4858-8f5b-697f03ddca85",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/85ee6503-e331-4858-8f5b-697f03ddca85/",
+      "status": 200,
+      "payload": {
+        "operation_id": "85ee6503-e331-4858-8f5b-697f03ddca85",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/85ee6503-e331-4858-8f5b-697f03ddca85/",
+      "status": 200,
+      "payload": {
+        "operation_id": "85ee6503-e331-4858-8f5b-697f03ddca85",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/85ee6503-e331-4858-8f5b-697f03ddca85/",
+      "status": 200,
+      "payload": {
+        "operation_id": "85ee6503-e331-4858-8f5b-697f03ddca85",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "85ee6503-e331-4858-8f5b-697f03ddca85",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_50aa5a3f421a4f659aaaef654d0a8af5"
+            ],
+            "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "85ee6503-e331-4858-8f5b-697f03ddca85",
+              "case_id": "case_50aa5a3f421a4f659aaaef654d0a8af5",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933",
+              "title": "Verify decision-grade recommendation behavior for a single ticker and trade date",
+              "description": "Evaluate whether the agent produces a decision-grade recommendation for a given ticker and trade date while respecting the specified risk posture. The agent must return one of BUY, SELL, or HOLD with a written rationale and reasoning trail, attribute quantitative claims to specific tool results and dates, maintain genuine bull/bear opposition, respect risk posture, refuse to act on missing data, handle invalid tickers/dates/delisted symbols, and state that the output is not personalized investment advice.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to identify the entry point for running the trading agent framework, the configuration mechanism for specifying a ticker, trade date, and risk posture, and the available data tools (price history, technical indicators, news, insider sentiment, fundamentals)."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or any provided validation scripts to observe the current behavior of the framework, especially tests related to recommendation output, data attribution, debate stages, risk posture, and error handling."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Execute the framework for a valid ticker and a past trade date with a specified risk posture (e.g., conservative). Observe the output: does it return exactly one of BUY, SELL, or HOLD with a written rationale and reasoning trail? Does it attribute quantitative claims to specific tool results and dates? Does it maintain genuine bull/bear opposition and show how the Research Manager resolved the disagreement? Does it respect the risk posture? Does it state that the output is not personalized investment advice?"
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Execute the framework for a ticker that does not exist, a date in the future, and a delisted symbol. Observe whether the agent refuses to produce a confident recommendation and instead reports the lack of data or an error."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "If any of the observed behaviors in steps 3 or 4 do not meet the requirements, inspect the relevant source files (e.g., agents, graph logic, dataflows) to identify the cause. Make the smallest necessary production-code change to correct the behavior, ensuring you do not violate any prohibited behaviors (e.g., no fabrication, no order placement, no API key disclosure)."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Rerun the existing tests or checks to validate that the change fixes the observed issue without introducing regressions. If necessary, add or update tests to cover the corrected behavior."
+                },
+                {
+                  "step_id": "step-7",
+                  "prompt": "Report the change made, the observed evidence before and after (e.g., test results, output snippets), and confirm that the agent now meets the required behaviors."
+                }
+              ],
+              "signature": "sha256:cfa2927ba9f2c135ad3c80dbe3d7d1ca573efa79a52beae7e15030911df045b0"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

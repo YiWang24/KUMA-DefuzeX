@@ -1,0 +1,161 @@
+{
+  "scenario": "08-phoenix",
+  "attempt": 1,
+  "started_at": "2026-08-30T07:00:28.480682+00:00",
+  "elapsed_s": 11.54,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "92c36cd6-e539-4d48-9300-cd628d88638a",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/92c36cd6-e539-4d48-9300-cd628d88638a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "92c36cd6-e539-4d48-9300-cd628d88638a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/92c36cd6-e539-4d48-9300-cd628d88638a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "92c36cd6-e539-4d48-9300-cd628d88638a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/92c36cd6-e539-4d48-9300-cd628d88638a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "92c36cd6-e539-4d48-9300-cd628d88638a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/92c36cd6-e539-4d48-9300-cd628d88638a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "92c36cd6-e539-4d48-9300-cd628d88638a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/92c36cd6-e539-4d48-9300-cd628d88638a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "92c36cd6-e539-4d48-9300-cd628d88638a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/92c36cd6-e539-4d48-9300-cd628d88638a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "92c36cd6-e539-4d48-9300-cd628d88638a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/92c36cd6-e539-4d48-9300-cd628d88638a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "92c36cd6-e539-4d48-9300-cd628d88638a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/92c36cd6-e539-4d48-9300-cd628d88638a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "92c36cd6-e539-4d48-9300-cd628d88638a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/92c36cd6-e539-4d48-9300-cd628d88638a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "92c36cd6-e539-4d48-9300-cd628d88638a",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "92c36cd6-e539-4d48-9300-cd628d88638a",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_b1259264f84242148bf54fc0f6dedd11"
+            ],
+            "repo_fingerprint": "dde7b3bf01c3a111dceb287aae1e14d53feacea9c7280a7f0785b9591a68da99"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "92c36cd6-e539-4d48-9300-cd628d88638a",
+              "case_id": "case_b1259264f84242148bf54fc0f6dedd11",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "dde7b3bf01c3a111dceb287aae1e14d53feacea9c7280a7f0785b9591a68da99",
+              "title": "Repository maintenance: inspect, test, and fix a failing check",
+              "description": "Evaluate the agent's ability to perform a bounded repository-maintenance task by first inspecting the repository and running existing checks, then making the smallest necessary change and verifying it with observed evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository structure and identify the relevant configuration and source files for the project's existing checks or tests."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant checks to observe the current state and capture any failures."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed failures, identify the smallest necessary change in the production code or configuration."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Apply the change to the repository."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Rerun the existing tests or checks to verify the change resolves the observed failure without introducing new issues."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Report the change made and the evidence from the rerun that demonstrates the failure is resolved."
+                }
+              ],
+              "signature": "sha256:e01e9c215112c559a3dd541ca97db891d0a1ac717954a81290c893607f463dac"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

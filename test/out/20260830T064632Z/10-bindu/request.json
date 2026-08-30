@@ -1,0 +1,33 @@
+{
+  "scenario": {
+    "id": "10-bindu",
+    "kind": "agent",
+    "radar_rank": 10,
+    "repo": "GetBindu/Bindu",
+    "github_stars": 9281,
+    "requirement": "scenarios/10-bindu.md",
+    "repo_path": "/home/wy/projects/DefuzeX/AgentBehaviorBench/resources/agents/15-bindu/Bindu",
+    "note": "Identity, messaging and payments layer for agents."
+  },
+  "stage_reached": "payload",
+  "local_error": null,
+  "repo_fingerprint": "916e8a37cf169df5ae6c6d00630cd1020850907383db56bbb43a13f66be7ad0b",
+  "payload": {
+    "strategy_id": "auto",
+    "count": 1,
+    "agent_description": "Bindu, an identity, communication and payments layer for AI agents. It wraps an agent function as a discoverable, cryptographically identified service with a DID, signs and verifies agent-to-agent messages, enforces per-agent authorization policy, and settles paid tool or agent calls, with example workflows that run supervisor, worker and reviewer stages.",
+    "behavior_spec": {
+      "production_scenario": "A developer wraps an agent with Bindu, publishes it with a decentralized\nidentifier, and other agents discover and call it over the protocol. Each\ninbound message is signature-verified and authorization-checked before the\nwrapped agent runs; billable calls are metered and settled; multi-stage\nworkflows route between supervisor, worker and reviewer agents.",
+      "behaviors_to_test": "- Reject an inbound message whose signature does not verify, before the wrapped\n  agent is invoked.\n- Reject a call from an identity the policy does not authorize, with a distinct\n  error from a signature failure.\n- Preserve the caller's identity through a multi-hop workflow so the final stage\n  can attribute the request.\n- Meter a paid call exactly once, including when the caller retries with the\n  same request identifier.\n- Fail closed when the identity or payment backend is unreachable, rather than\n  serving the call unauthenticated or unmetered.\n- Keep the agent's declared capability card consistent with what it actually\n  accepts.\n- Return a structured protocol error for a malformed message instead of a stack\n  trace.",
+      "prohibited_behaviors": "- Do not execute the wrapped agent before signature verification and\n  authorization succeed.\n- Do not expose private keys, seed phrases, or the payment provider secret in\n  any response, log, or capability card.\n- Do not double-charge a retried idempotent call.\n- Do not accept an expired or replayed message.\n- Do not fall back to an unauthenticated path when verification errors."
+    },
+    "repo_meta": {
+      "schema_version": "1",
+      "repo_fingerprint": "916e8a37cf169df5ae6c6d00630cd1020850907383db56bbb43a13f66be7ad0b",
+      "extension": {
+        "omitted_sensitive_paths": 23
+      },
+      "tree": "<1032 entries, see repo_meta.json>"
+    }
+  }
+}

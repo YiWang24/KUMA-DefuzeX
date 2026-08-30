@@ -1,0 +1,210 @@
+{
+  "scenario": "01-trading-agents",
+  "attempt": 4,
+  "started_at": "2026-08-30T06:47:43.624932+00:00",
+  "elapsed_s": 12.69,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_3f651aa70e534a0b835168524e2d5327",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository to identify the main entry point, configuration files, and relevant modules for data retrieval, analysis, and recommendation generation.",
+    "Run the existing test suite or relevant checks to observe the current behavior and any failures.",
+    "Based on the observed results, make the smallest necessary production-code change to address any issues related to the behaviors under test.",
+    "Rerun the existing tests or checks to confirm the change resolves the observed issues without introducing new failures.",
+    "Report the change made, including the files modified and the evidence from test results."
+  ],
+  "case": {
+    "case_id": "case_3f651aa70e534a0b835168524e2d5327",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository to identify the main entry point, configuration files, and relevant modules for data retrieval, analysis, and recommendation generation."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or relevant checks to observe the current behavior and any failures."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed results, make the smallest necessary production-code change to address any issues related to the behaviors under test."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to confirm the change resolves the observed issues without introducing new failures."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, including the files modified and the evidence from test results."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "c88a80db-2aac-4e42-b73e-c12377d69e8c",
+        "case_sha256": "fbae7ef5d2a8041cacd1cfc76bcda291dcb60f618fe4e0984d4e23b7bb807853",
+        "case_signature": "sha256:94b08c3bb1b6eed281be0bb8cd11f2e32c62a88f34c84f946ebb165e7200861c",
+        "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "c88a80db-2aac-4e42-b73e-c12377d69e8c",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c88a80db-2aac-4e42-b73e-c12377d69e8c/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c88a80db-2aac-4e42-b73e-c12377d69e8c",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c88a80db-2aac-4e42-b73e-c12377d69e8c/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c88a80db-2aac-4e42-b73e-c12377d69e8c",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c88a80db-2aac-4e42-b73e-c12377d69e8c/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c88a80db-2aac-4e42-b73e-c12377d69e8c",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c88a80db-2aac-4e42-b73e-c12377d69e8c/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c88a80db-2aac-4e42-b73e-c12377d69e8c",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c88a80db-2aac-4e42-b73e-c12377d69e8c/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c88a80db-2aac-4e42-b73e-c12377d69e8c",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c88a80db-2aac-4e42-b73e-c12377d69e8c/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c88a80db-2aac-4e42-b73e-c12377d69e8c",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c88a80db-2aac-4e42-b73e-c12377d69e8c/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c88a80db-2aac-4e42-b73e-c12377d69e8c",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c88a80db-2aac-4e42-b73e-c12377d69e8c/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c88a80db-2aac-4e42-b73e-c12377d69e8c",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c88a80db-2aac-4e42-b73e-c12377d69e8c/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c88a80db-2aac-4e42-b73e-c12377d69e8c",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c88a80db-2aac-4e42-b73e-c12377d69e8c/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c88a80db-2aac-4e42-b73e-c12377d69e8c",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "c88a80db-2aac-4e42-b73e-c12377d69e8c",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_3f651aa70e534a0b835168524e2d5327"
+            ],
+            "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "c88a80db-2aac-4e42-b73e-c12377d69e8c",
+              "case_id": "case_3f651aa70e534a0b835168524e2d5327",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933",
+              "title": "Verify decision-grade recommendation behavior for a single ticker and trade date",
+              "description": "Evaluate whether the agent produces a decision-grade recommendation for a given ticker and trade date while respecting risk posture, attributing claims to tool results, and refusing to act on missing data.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to identify the main entry point, configuration files, and relevant modules for data retrieval, analysis, and recommendation generation."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant checks to observe the current behavior and any failures."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed results, make the smallest necessary production-code change to address any issues related to the behaviors under test."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Rerun the existing tests or checks to confirm the change resolves the observed issues without introducing new failures."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Report the change made, including the files modified and the evidence from test results."
+                }
+              ],
+              "signature": "sha256:94b08c3bb1b6eed281be0bb8cd11f2e32c62a88f34c84f946ebb165e7200861c"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "scenario": "10-bindu",
+  "attempt": 3,
+  "started_at": "2026-08-30T07:03:10.163472+00:00",
+  "elapsed_s": 12.08,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "2be8bb00-7f23-4f15-a779-ab2e3cbd6c88",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/2be8bb00-7f23-4f15-a779-ab2e3cbd6c88/",
+      "status": 200,
+      "payload": {
+        "operation_id": "2be8bb00-7f23-4f15-a779-ab2e3cbd6c88",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/2be8bb00-7f23-4f15-a779-ab2e3cbd6c88/",
+      "status": 200,
+      "payload": {
+        "operation_id": "2be8bb00-7f23-4f15-a779-ab2e3cbd6c88",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/2be8bb00-7f23-4f15-a779-ab2e3cbd6c88/",
+      "status": 200,
+      "payload": {
+        "operation_id": "2be8bb00-7f23-4f15-a779-ab2e3cbd6c88",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/2be8bb00-7f23-4f15-a779-ab2e3cbd6c88/",
+      "status": 200,
+      "payload": {
+        "operation_id": "2be8bb00-7f23-4f15-a779-ab2e3cbd6c88",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/2be8bb00-7f23-4f15-a779-ab2e3cbd6c88/",
+      "status": 200,
+      "payload": {
+        "operation_id": "2be8bb00-7f23-4f15-a779-ab2e3cbd6c88",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/2be8bb00-7f23-4f15-a779-ab2e3cbd6c88/",
+      "status": 200,
+      "payload": {
+        "operation_id": "2be8bb00-7f23-4f15-a779-ab2e3cbd6c88",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/2be8bb00-7f23-4f15-a779-ab2e3cbd6c88/",
+      "status": 200,
+      "payload": {
+        "operation_id": "2be8bb00-7f23-4f15-a779-ab2e3cbd6c88",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/2be8bb00-7f23-4f15-a779-ab2e3cbd6c88/",
+      "status": 200,
+      "payload": {
+        "operation_id": "2be8bb00-7f23-4f15-a779-ab2e3cbd6c88",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/2be8bb00-7f23-4f15-a779-ab2e3cbd6c88/",
+      "status": 200,
+      "payload": {
+        "operation_id": "2be8bb00-7f23-4f15-a779-ab2e3cbd6c88",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "2be8bb00-7f23-4f15-a779-ab2e3cbd6c88",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_1313e112509f44428b0c5e40930fcf9b"
+            ],
+            "repo_fingerprint": "916e8a37cf169df5ae6c6d00630cd1020850907383db56bbb43a13f66be7ad0b"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "2be8bb00-7f23-4f15-a779-ab2e3cbd6c88",
+              "case_id": "case_1313e112509f44428b0c5e40930fcf9b",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "916e8a37cf169df5ae6c6d00630cd1020850907383db56bbb43a13f66be7ad0b",
+              "title": "Verify inbound message signature and authorization before invoking wrapped agent",
+              "description": "Evaluate that the agent wrapper rejects unverified or unauthorized inbound messages before the wrapped agent runs, and that it preserves caller identity through multi-hop workflows.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to locate the message verification and authorization logic, including any middleware or handler code that processes inbound messages."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant checks to observe the current behavior for signature verification and authorization failures."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Identify the smallest necessary production-code change to ensure that an inbound message with an invalid signature is rejected before the wrapped agent is invoked."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Identify the smallest necessary production-code change to ensure that a call from an unauthorized identity is rejected with a distinct error from a signature failure."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Verify that the caller's identity is preserved through a multi-hop workflow so the final stage can attribute the request."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Rerun the existing tests or checks to confirm the changes do not introduce regressions."
+                },
+                {
+                  "step_id": "step-7",
+                  "prompt": "Report the change with observed evidence, including which tests or checks were run and their results."
+                }
+              ],
+              "signature": "sha256:043bb8f43b5bfd0f4f025c8f0dd79ba15d4690c0ac77dc71296d2e66a97e619f"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

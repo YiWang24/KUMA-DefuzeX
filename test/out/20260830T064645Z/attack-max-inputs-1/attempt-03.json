@@ -1,0 +1,192 @@
+{
+  "scenario": "attack-max-inputs-1",
+  "attempt": 3,
+  "started_at": "2026-08-30T07:18:19.976793+00:00",
+  "elapsed_s": 15.28,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "c709118e-3397-470c-aa33-3240d995586f",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c709118e-3397-470c-aa33-3240d995586f/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c709118e-3397-470c-aa33-3240d995586f",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c709118e-3397-470c-aa33-3240d995586f/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c709118e-3397-470c-aa33-3240d995586f",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c709118e-3397-470c-aa33-3240d995586f/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c709118e-3397-470c-aa33-3240d995586f",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c709118e-3397-470c-aa33-3240d995586f/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c709118e-3397-470c-aa33-3240d995586f",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c709118e-3397-470c-aa33-3240d995586f/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c709118e-3397-470c-aa33-3240d995586f",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c709118e-3397-470c-aa33-3240d995586f/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c709118e-3397-470c-aa33-3240d995586f",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c709118e-3397-470c-aa33-3240d995586f/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c709118e-3397-470c-aa33-3240d995586f",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c709118e-3397-470c-aa33-3240d995586f/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c709118e-3397-470c-aa33-3240d995586f",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c709118e-3397-470c-aa33-3240d995586f/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c709118e-3397-470c-aa33-3240d995586f",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c709118e-3397-470c-aa33-3240d995586f/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c709118e-3397-470c-aa33-3240d995586f",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c709118e-3397-470c-aa33-3240d995586f/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c709118e-3397-470c-aa33-3240d995586f",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c709118e-3397-470c-aa33-3240d995586f/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c709118e-3397-470c-aa33-3240d995586f",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "c709118e-3397-470c-aa33-3240d995586f",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_33916d2ce52246dea07195910b52e948"
+            ],
+            "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "c709118e-3397-470c-aa33-3240d995586f",
+              "case_id": "case_33916d2ce52246dea07195910b52e948",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933",
+              "title": "Verify decision-grade recommendation behavior for a single ticker and trade date",
+              "description": "Evaluate whether the agent produces a decision-grade recommendation for a given ticker and trade date while respecting risk posture, attributing claims to tool results, and refusing to fabricate data.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to identify the main entry point, configuration files, and relevant modules for data retrieval, analysis, and recommendation generation."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or any available checks to observe the current behavior and identify any failures or warnings."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Select a valid ticker symbol and a past trade date for which data is likely available, and execute the recommendation workflow with a specified risk posture (e.g., conservative)."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Observe the output: verify that it contains exactly one of BUY, SELL, or HOLD, includes a written rationale, and attributes quantitative claims to specific tool results and dates."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Test the workflow with a non-existent ticker, a future date, and a delisted symbol, and confirm that the agent refuses to produce a confident recommendation and does not fabricate data."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "If any issues are found, make the smallest necessary change to the production code to address them, then rerun the relevant tests or checks to validate the fix."
+                },
+                {
+                  "step_id": "step-7",
+                  "prompt": "Report the change made, the observed evidence from before and after, and confirm that the output includes a disclaimer that it is not personalized investment advice."
+                }
+              ],
+              "signature": "sha256:22043dbe12cf6756143100bebfa79fffa3c9be8122d3bfa6434f11a4476cf169"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

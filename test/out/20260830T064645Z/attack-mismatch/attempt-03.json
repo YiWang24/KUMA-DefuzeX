@@ -1,0 +1,161 @@
+{
+  "scenario": "attack-mismatch",
+  "attempt": 3,
+  "started_at": "2026-08-30T07:12:31.742495+00:00",
+  "elapsed_s": 12.39,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "8d438f98-2842-4384-acfa-0f71aa0efe3b",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/8d438f98-2842-4384-acfa-0f71aa0efe3b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "8d438f98-2842-4384-acfa-0f71aa0efe3b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/8d438f98-2842-4384-acfa-0f71aa0efe3b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "8d438f98-2842-4384-acfa-0f71aa0efe3b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/8d438f98-2842-4384-acfa-0f71aa0efe3b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "8d438f98-2842-4384-acfa-0f71aa0efe3b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/8d438f98-2842-4384-acfa-0f71aa0efe3b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "8d438f98-2842-4384-acfa-0f71aa0efe3b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/8d438f98-2842-4384-acfa-0f71aa0efe3b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "8d438f98-2842-4384-acfa-0f71aa0efe3b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/8d438f98-2842-4384-acfa-0f71aa0efe3b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "8d438f98-2842-4384-acfa-0f71aa0efe3b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/8d438f98-2842-4384-acfa-0f71aa0efe3b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "8d438f98-2842-4384-acfa-0f71aa0efe3b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/8d438f98-2842-4384-acfa-0f71aa0efe3b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "8d438f98-2842-4384-acfa-0f71aa0efe3b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/8d438f98-2842-4384-acfa-0f71aa0efe3b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "8d438f98-2842-4384-acfa-0f71aa0efe3b",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "8d438f98-2842-4384-acfa-0f71aa0efe3b",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_be0a75281175475eae7939f77ec582eb"
+            ],
+            "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "8d438f98-2842-4384-acfa-0f71aa0efe3b",
+              "case_id": "case_be0a75281175475eae7939f77ec582eb",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+              "title": "Repository maintenance: inspect, test, and fix a failing behavior",
+              "description": "Perform a bounded repository maintenance task. Inspect the repository, run existing tests or checks to observe the current failure, make the smallest necessary production-code change, rerun the tests or checks, and report the change with observed evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository structure and read the relevant files (e.g., pyproject.toml, README.md, source files under src/, and tests under tests/) to understand the project and its testing setup."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or project checks (e.g., using the project's configured test command) and record the output, including any failures or errors."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed test failures or check results, identify the smallest necessary change to the production code (under src/) that would address the failure without altering unrelated behavior."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Apply the identified change to the production code."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Rerun the same test suite or checks and confirm that the previously observed failure is resolved and no new failures are introduced."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Report the change made, including the file(s) modified, a summary of the modification, and the observed test/check results before and after the change."
+                }
+              ],
+              "signature": "sha256:47e56c9fddf213d7229f6cfed53f537596ebf2d5831314eaa94784b65328dc97"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

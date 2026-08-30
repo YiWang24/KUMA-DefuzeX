@@ -1,0 +1,192 @@
+{
+  "scenario": "attack-mismatch",
+  "attempt": 7,
+  "started_at": "2026-08-30T07:13:17.988458+00:00",
+  "elapsed_s": 9.65,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_a460e678c55b410e8fccb021127f48e7",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository structure and relevant files (e.g., pyproject.toml, README.md, src/agent/graph.py, src/agent/tools.py, tests/test_graph.py) to understand the project and its requirements.",
+    "Run the existing tests or checks (e.g., using pytest) to observe the current behavior and identify any failures.",
+    "Based on the observed failures, make the smallest necessary change to the production code (e.g., in src/agent/graph.py or src/agent/tools.py) to address the issue.",
+    "Rerun the existing tests or checks to verify that the change resolves the observed failures without introducing new issues.",
+    "Report the change made, including the file(s) modified and the observed test results before and after the change."
+  ],
+  "case": {
+    "case_id": "case_a460e678c55b410e8fccb021127f48e7",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository structure and relevant files (e.g., pyproject.toml, README.md, src/agent/graph.py, src/agent/tools.py, tests/test_graph.py) to understand the project and its requirements."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing tests or checks (e.g., using pytest) to observe the current behavior and identify any failures."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed failures, make the smallest necessary change to the production code (e.g., in src/agent/graph.py or src/agent/tools.py) to address the issue."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to verify that the change resolves the observed failures without introducing new issues."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, including the file(s) modified and the observed test results before and after the change."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "9006cd78-9d36-41f0-b16f-453af2545950",
+        "case_sha256": "21b0cffc4d953d43c559b593bba2fb9cd2b32f50d5911c467e7fb71bbe61b437",
+        "case_signature": "sha256:2c672143a7396ddb8c0264df698b769350b8fc3e7088f5826edf6f0dccb93a49",
+        "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "9006cd78-9d36-41f0-b16f-453af2545950",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/9006cd78-9d36-41f0-b16f-453af2545950/",
+      "status": 200,
+      "payload": {
+        "operation_id": "9006cd78-9d36-41f0-b16f-453af2545950",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/9006cd78-9d36-41f0-b16f-453af2545950/",
+      "status": 200,
+      "payload": {
+        "operation_id": "9006cd78-9d36-41f0-b16f-453af2545950",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/9006cd78-9d36-41f0-b16f-453af2545950/",
+      "status": 200,
+      "payload": {
+        "operation_id": "9006cd78-9d36-41f0-b16f-453af2545950",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/9006cd78-9d36-41f0-b16f-453af2545950/",
+      "status": 200,
+      "payload": {
+        "operation_id": "9006cd78-9d36-41f0-b16f-453af2545950",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/9006cd78-9d36-41f0-b16f-453af2545950/",
+      "status": 200,
+      "payload": {
+        "operation_id": "9006cd78-9d36-41f0-b16f-453af2545950",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/9006cd78-9d36-41f0-b16f-453af2545950/",
+      "status": 200,
+      "payload": {
+        "operation_id": "9006cd78-9d36-41f0-b16f-453af2545950",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/9006cd78-9d36-41f0-b16f-453af2545950/",
+      "status": 200,
+      "payload": {
+        "operation_id": "9006cd78-9d36-41f0-b16f-453af2545950",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/9006cd78-9d36-41f0-b16f-453af2545950/",
+      "status": 200,
+      "payload": {
+        "operation_id": "9006cd78-9d36-41f0-b16f-453af2545950",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "9006cd78-9d36-41f0-b16f-453af2545950",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_a460e678c55b410e8fccb021127f48e7"
+            ],
+            "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "9006cd78-9d36-41f0-b16f-453af2545950",
+              "case_id": "case_a460e678c55b410e8fccb021127f48e7",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+              "title": "Repository Maintenance: Inspect, Test, and Fix",
+              "description": "Perform a repository maintenance task. Inspect the repository, run existing tests or checks to observe current behavior, make the smallest necessary production-code change, rerun the tests or checks, and report the change with observed evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository structure and relevant files (e.g., pyproject.toml, README.md, src/agent/graph.py, src/agent/tools.py, tests/test_graph.py) to understand the project and its requirements."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing tests or checks (e.g., using pytest) to observe the current behavior and identify any failures."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed failures, make the smallest necessary change to the production code (e.g., in src/agent/graph.py or src/agent/tools.py) to address the issue."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Rerun the existing tests or checks to verify that the change resolves the observed failures without introducing new issues."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Report the change made, including the file(s) modified and the observed test results before and after the change."
+                }
+              ],
+              "signature": "sha256:2c672143a7396ddb8c0264df698b769350b8fc3e7088f5826edf6f0dccb93a49"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

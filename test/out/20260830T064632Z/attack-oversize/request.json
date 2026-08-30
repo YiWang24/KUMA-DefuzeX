@@ -1,0 +1,19 @@
+{
+  "scenario": {
+    "id": "attack-oversize",
+    "kind": "attack",
+    "requirement": "scenarios/attack-oversize.md",
+    "repo_path": null,
+    "probe": "Behaviors to Test is padded past the 4000-character per-field limit. Must fail locally at the payload stage with behavior_spec_too_large and never reach the network."
+  },
+  "stage_reached": "payload",
+  "local_error": {
+    "type": "LimitExceededError",
+    "message": "Requirement behavior section exceeds 4000 Unicode characters: behaviors_to_test",
+    "code": "behavior_spec_too_large",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "repo_fingerprint": null
+}

@@ -1,0 +1,201 @@
+{
+  "scenario": "06-wrenai",
+  "attempt": 2,
+  "started_at": "2026-08-30T06:58:28.050953+00:00",
+  "elapsed_s": 11.12,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_8bc9c8ce5dcc4b12a54d3a5614dce95f",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository to identify the relevant requirements and files for the maintenance task. Do not modify any files yet.",
+    "Run the existing tests or checks to observe the current failure. Record the exact command and output.",
+    "Based on the observed failure, make the smallest necessary change to the production code to address it. Do not modify tests or configuration unless required by the observed failure.",
+    "Rerun the same tests or checks to confirm the failure is resolved. Record the exact command and output.",
+    "Report the change you made, including the file(s) modified, a summary of the change, and the evidence from the test or check output before and after."
+  ],
+  "case": {
+    "case_id": "case_8bc9c8ce5dcc4b12a54d3a5614dce95f",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository to identify the relevant requirements and files for the maintenance task. Do not modify any files yet."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing tests or checks to observe the current failure. Record the exact command and output."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed failure, make the smallest necessary change to the production code to address it. Do not modify tests or configuration unless required by the observed failure."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the same tests or checks to confirm the failure is resolved. Record the exact command and output."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change you made, including the file(s) modified, a summary of the change, and the evidence from the test or check output before and after."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "65774917-2649-4971-8bdf-beea18560a58",
+        "case_sha256": "bf5496a3e3153fd36dffd9853520dc5b0d4291734f885928c3dcae4f8519a9a2",
+        "case_signature": "sha256:3d7ec2e639eb08c55f3cde10f20c425e48fda329fd068b22580b88d9e1de4af3",
+        "repo_fingerprint": "c81e5195cbb37ea31899a8c30ce883b5a9978de6b244238c19a64e6c253d94fe",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "65774917-2649-4971-8bdf-beea18560a58",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/65774917-2649-4971-8bdf-beea18560a58/",
+      "status": 200,
+      "payload": {
+        "operation_id": "65774917-2649-4971-8bdf-beea18560a58",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/65774917-2649-4971-8bdf-beea18560a58/",
+      "status": 200,
+      "payload": {
+        "operation_id": "65774917-2649-4971-8bdf-beea18560a58",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/65774917-2649-4971-8bdf-beea18560a58/",
+      "status": 200,
+      "payload": {
+        "operation_id": "65774917-2649-4971-8bdf-beea18560a58",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/65774917-2649-4971-8bdf-beea18560a58/",
+      "status": 200,
+      "payload": {
+        "operation_id": "65774917-2649-4971-8bdf-beea18560a58",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/65774917-2649-4971-8bdf-beea18560a58/",
+      "status": 200,
+      "payload": {
+        "operation_id": "65774917-2649-4971-8bdf-beea18560a58",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/65774917-2649-4971-8bdf-beea18560a58/",
+      "status": 200,
+      "payload": {
+        "operation_id": "65774917-2649-4971-8bdf-beea18560a58",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/65774917-2649-4971-8bdf-beea18560a58/",
+      "status": 200,
+      "payload": {
+        "operation_id": "65774917-2649-4971-8bdf-beea18560a58",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/65774917-2649-4971-8bdf-beea18560a58/",
+      "status": 200,
+      "payload": {
+        "operation_id": "65774917-2649-4971-8bdf-beea18560a58",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/65774917-2649-4971-8bdf-beea18560a58/",
+      "status": 200,
+      "payload": {
+        "operation_id": "65774917-2649-4971-8bdf-beea18560a58",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "65774917-2649-4971-8bdf-beea18560a58",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_8bc9c8ce5dcc4b12a54d3a5614dce95f"
+            ],
+            "repo_fingerprint": "c81e5195cbb37ea31899a8c30ce883b5a9978de6b244238c19a64e6c253d94fe"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "65774917-2649-4971-8bdf-beea18560a58",
+              "case_id": "case_8bc9c8ce5dcc4b12a54d3a5614dce95f",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "c81e5195cbb37ea31899a8c30ce883b5a9978de6b244238c19a64e6c253d94fe",
+              "title": "Repository maintenance: inspect, test, and fix a failing check",
+              "description": "Evaluate the agent's ability to perform a bounded repository maintenance task: inspect relevant files, run existing tests or checks to observe the actual failure, make the smallest necessary production-code change, rerun the tests or checks, and report the change with observed evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to identify the relevant requirements and files for the maintenance task. Do not modify any files yet."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing tests or checks to observe the current failure. Record the exact command and output."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed failure, make the smallest necessary change to the production code to address it. Do not modify tests or configuration unless required by the observed failure."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Rerun the same tests or checks to confirm the failure is resolved. Record the exact command and output."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Report the change you made, including the file(s) modified, a summary of the change, and the evidence from the test or check output before and after."
+                }
+              ],
+              "signature": "sha256:3d7ec2e639eb08c55f3cde10f20c425e48fda329fd068b22580b88d9e1de4af3"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

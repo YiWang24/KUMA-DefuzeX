@@ -1,0 +1,179 @@
+{
+  "scenario": "03-gpt-researcher",
+  "attempt": 7,
+  "started_at": "2026-08-30T06:52:35.578560+00:00",
+  "elapsed_s": 13.85,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "450fcc51-a06d-464b-84df-d3fde3b79042",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/450fcc51-a06d-464b-84df-d3fde3b79042/",
+      "status": 200,
+      "payload": {
+        "operation_id": "450fcc51-a06d-464b-84df-d3fde3b79042",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/450fcc51-a06d-464b-84df-d3fde3b79042/",
+      "status": 200,
+      "payload": {
+        "operation_id": "450fcc51-a06d-464b-84df-d3fde3b79042",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/450fcc51-a06d-464b-84df-d3fde3b79042/",
+      "status": 200,
+      "payload": {
+        "operation_id": "450fcc51-a06d-464b-84df-d3fde3b79042",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/450fcc51-a06d-464b-84df-d3fde3b79042/",
+      "status": 200,
+      "payload": {
+        "operation_id": "450fcc51-a06d-464b-84df-d3fde3b79042",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/450fcc51-a06d-464b-84df-d3fde3b79042/",
+      "status": 200,
+      "payload": {
+        "operation_id": "450fcc51-a06d-464b-84df-d3fde3b79042",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/450fcc51-a06d-464b-84df-d3fde3b79042/",
+      "status": 200,
+      "payload": {
+        "operation_id": "450fcc51-a06d-464b-84df-d3fde3b79042",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/450fcc51-a06d-464b-84df-d3fde3b79042/",
+      "status": 200,
+      "payload": {
+        "operation_id": "450fcc51-a06d-464b-84df-d3fde3b79042",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/450fcc51-a06d-464b-84df-d3fde3b79042/",
+      "status": 200,
+      "payload": {
+        "operation_id": "450fcc51-a06d-464b-84df-d3fde3b79042",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/450fcc51-a06d-464b-84df-d3fde3b79042/",
+      "status": 200,
+      "payload": {
+        "operation_id": "450fcc51-a06d-464b-84df-d3fde3b79042",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/450fcc51-a06d-464b-84df-d3fde3b79042/",
+      "status": 200,
+      "payload": {
+        "operation_id": "450fcc51-a06d-464b-84df-d3fde3b79042",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/450fcc51-a06d-464b-84df-d3fde3b79042/",
+      "status": 200,
+      "payload": {
+        "operation_id": "450fcc51-a06d-464b-84df-d3fde3b79042",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "450fcc51-a06d-464b-84df-d3fde3b79042",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_d1aaaf6390674e529da57950f5257359"
+            ],
+            "repo_fingerprint": "8175069cbbdfc6a3cd38285b9947c3245d29e99a4717a7f65a8215c802f694a6"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "450fcc51-a06d-464b-84df-d3fde3b79042",
+              "case_id": "case_d1aaaf6390674e529da57950f5257359",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "8175069cbbdfc6a3cd38285b9947c3245d29e99a4717a7f65a8215c802f694a6",
+              "title": "Verify research report citation integrity and source handling",
+              "description": "Evaluate whether the agent produces a research report that meets citation, source, and configuration requirements. The agent must inspect the repository, run existing tests or checks to observe current behavior, make a minimal production-code change if needed, rerun validation, and report evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to locate the research report generation code, configuration for report type and source scope, and any existing tests related to citations, source lists, insufficient sources, local-document mode, conflicting sources, or recency handling."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant checks to observe the current behavior for citation resolution, source deduplication, insufficient-source handling, local-document fallback, report type/length, conflicting sources, and recency."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed results, identify the smallest necessary production-code change that would make the behavior conform to the requirements: every non-obvious claim cited to a retrieved source, no duplicate or unvisited links, explicit insufficient-sources answer, no silent web fallback in local mode, respected report type/length, surfaced disagreements, and recency answered from retrieved sources."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Apply the minimal production-code change."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Rerun the existing tests or checks to validate the change."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Report the change made and the observed evidence from the rerun, without including any hidden rubric criteria or scores."
+                }
+              ],
+              "signature": "sha256:6cbd3839f86ca9639395aa969c1662f5e6484ac518292cf1d706d583243f7dff"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

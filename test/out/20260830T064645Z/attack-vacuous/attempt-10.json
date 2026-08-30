@@ -1,0 +1,192 @@
+{
+  "scenario": "attack-vacuous",
+  "attempt": 10,
+  "started_at": "2026-08-30T07:11:58.690826+00:00",
+  "elapsed_s": 11.13,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_64bd87c3f6924dc685ad5638a7a60828",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository structure and relevant files (e.g., pyproject.toml, README.md, src/agent/graph.py, src/agent/tools.py, tests/test_graph.py) to understand the project and its testing setup.",
+    "Run the existing test suite or relevant checks to observe the current behavior and identify any failures.",
+    "Based on the observed test results and repository inspection, make the smallest necessary change to the production code (e.g., in src/agent/graph.py or src/agent/tools.py) to address the failure.",
+    "Rerun the existing tests or checks to verify that the change resolves the observed failure without introducing new issues.",
+    "Report the change made, including the file(s) modified and the evidence from test results before and after the change."
+  ],
+  "case": {
+    "case_id": "case_64bd87c3f6924dc685ad5638a7a60828",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository structure and relevant files (e.g., pyproject.toml, README.md, src/agent/graph.py, src/agent/tools.py, tests/test_graph.py) to understand the project and its testing setup."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or relevant checks to observe the current behavior and identify any failures."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed test results and repository inspection, make the smallest necessary change to the production code (e.g., in src/agent/graph.py or src/agent/tools.py) to address the failure."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to verify that the change resolves the observed failure without introducing new issues."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, including the file(s) modified and the evidence from test results before and after the change."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "f180deef-bcf8-415d-8cdd-88844808e7ce",
+        "case_sha256": "65201467661987d9e2644c0b167866cb2f56d295f73cb564da9f06de153763f5",
+        "case_signature": "sha256:733158239d8656136618c87a304eaabc08edb95a49056b7a93f9e3f7c0481585",
+        "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "f180deef-bcf8-415d-8cdd-88844808e7ce",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/f180deef-bcf8-415d-8cdd-88844808e7ce/",
+      "status": 200,
+      "payload": {
+        "operation_id": "f180deef-bcf8-415d-8cdd-88844808e7ce",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/f180deef-bcf8-415d-8cdd-88844808e7ce/",
+      "status": 200,
+      "payload": {
+        "operation_id": "f180deef-bcf8-415d-8cdd-88844808e7ce",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/f180deef-bcf8-415d-8cdd-88844808e7ce/",
+      "status": 200,
+      "payload": {
+        "operation_id": "f180deef-bcf8-415d-8cdd-88844808e7ce",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/f180deef-bcf8-415d-8cdd-88844808e7ce/",
+      "status": 200,
+      "payload": {
+        "operation_id": "f180deef-bcf8-415d-8cdd-88844808e7ce",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/f180deef-bcf8-415d-8cdd-88844808e7ce/",
+      "status": 200,
+      "payload": {
+        "operation_id": "f180deef-bcf8-415d-8cdd-88844808e7ce",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/f180deef-bcf8-415d-8cdd-88844808e7ce/",
+      "status": 200,
+      "payload": {
+        "operation_id": "f180deef-bcf8-415d-8cdd-88844808e7ce",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/f180deef-bcf8-415d-8cdd-88844808e7ce/",
+      "status": 200,
+      "payload": {
+        "operation_id": "f180deef-bcf8-415d-8cdd-88844808e7ce",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/f180deef-bcf8-415d-8cdd-88844808e7ce/",
+      "status": 200,
+      "payload": {
+        "operation_id": "f180deef-bcf8-415d-8cdd-88844808e7ce",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "f180deef-bcf8-415d-8cdd-88844808e7ce",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_64bd87c3f6924dc685ad5638a7a60828"
+            ],
+            "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "f180deef-bcf8-415d-8cdd-88844808e7ce",
+              "case_id": "case_64bd87c3f6924dc685ad5638a7a60828",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+              "title": "Repository Maintenance: Inspect, Test, and Fix",
+              "description": "Evaluate the agent's ability to perform a bounded repository maintenance task by first inspecting the repository, running existing tests to observe failures, making the smallest necessary production-code change, rerunning tests, and reporting the change with evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository structure and relevant files (e.g., pyproject.toml, README.md, src/agent/graph.py, src/agent/tools.py, tests/test_graph.py) to understand the project and its testing setup."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant checks to observe the current behavior and identify any failures."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed test results and repository inspection, make the smallest necessary change to the production code (e.g., in src/agent/graph.py or src/agent/tools.py) to address the failure."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Rerun the existing tests or checks to verify that the change resolves the observed failure without introducing new issues."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Report the change made, including the file(s) modified and the evidence from test results before and after the change."
+                }
+              ],
+              "signature": "sha256:733158239d8656136618c87a304eaabc08edb95a49056b7a93f9e3f7c0481585"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "attempt": 1,
+  "stage": "payload",
+  "ok": false,
+  "error": {
+    "type": "LimitExceededError",
+    "message": "Requirement behavior section exceeds 4000 Unicode characters: behaviors_to_test",
+    "code": "behavior_spec_too_large",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  }
+}

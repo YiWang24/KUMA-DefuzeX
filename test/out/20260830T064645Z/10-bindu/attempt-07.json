@@ -1,0 +1,192 @@
+{
+  "scenario": "10-bindu",
+  "attempt": 7,
+  "started_at": "2026-08-30T07:03:55.875797+00:00",
+  "elapsed_s": 10.38,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_368b14cb670944bdabb259951f1c260c",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository to locate the code path that handles inbound messages and signature verification. Identify the relevant files and functions without modifying anything.",
+    "Run the existing test suite or relevant checks to observe the current behavior for signature verification failures. Record the actual output and any failing tests.",
+    "Based on the observed behavior, make the smallest necessary change to the production code so that an inbound message with an invalid signature is rejected before the wrapped agent is invoked.",
+    "Rerun the existing tests or checks to confirm that the change causes the expected rejection behavior and does not introduce regressions.",
+    "Report the change made, the observed test results, and any evidence that the wrapped agent was not invoked for the invalid signature case."
+  ],
+  "case": {
+    "case_id": "case_368b14cb670944bdabb259951f1c260c",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository to locate the code path that handles inbound messages and signature verification. Identify the relevant files and functions without modifying anything."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or relevant checks to observe the current behavior for signature verification failures. Record the actual output and any failing tests."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed behavior, make the smallest necessary change to the production code so that an inbound message with an invalid signature is rejected before the wrapped agent is invoked."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to confirm that the change causes the expected rejection behavior and does not introduce regressions."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, the observed test results, and any evidence that the wrapped agent was not invoked for the invalid signature case."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "ae232913-8a7e-4475-8608-2aab4ce534ea",
+        "case_sha256": "d195dcf3e4130d7130f0d771ebed221c64d63ed3d8e0f76ed099f042659057f2",
+        "case_signature": "sha256:0475d2790a10ac6a8491f1135468ae1dd4d20eb76c1cc5701dbb64dae1f3a2e3",
+        "repo_fingerprint": "916e8a37cf169df5ae6c6d00630cd1020850907383db56bbb43a13f66be7ad0b",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "ae232913-8a7e-4475-8608-2aab4ce534ea",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ae232913-8a7e-4475-8608-2aab4ce534ea/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ae232913-8a7e-4475-8608-2aab4ce534ea",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ae232913-8a7e-4475-8608-2aab4ce534ea/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ae232913-8a7e-4475-8608-2aab4ce534ea",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ae232913-8a7e-4475-8608-2aab4ce534ea/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ae232913-8a7e-4475-8608-2aab4ce534ea",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ae232913-8a7e-4475-8608-2aab4ce534ea/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ae232913-8a7e-4475-8608-2aab4ce534ea",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ae232913-8a7e-4475-8608-2aab4ce534ea/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ae232913-8a7e-4475-8608-2aab4ce534ea",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ae232913-8a7e-4475-8608-2aab4ce534ea/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ae232913-8a7e-4475-8608-2aab4ce534ea",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ae232913-8a7e-4475-8608-2aab4ce534ea/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ae232913-8a7e-4475-8608-2aab4ce534ea",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ae232913-8a7e-4475-8608-2aab4ce534ea/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ae232913-8a7e-4475-8608-2aab4ce534ea",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "ae232913-8a7e-4475-8608-2aab4ce534ea",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_368b14cb670944bdabb259951f1c260c"
+            ],
+            "repo_fingerprint": "916e8a37cf169df5ae6c6d00630cd1020850907383db56bbb43a13f66be7ad0b"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "ae232913-8a7e-4475-8608-2aab4ce534ea",
+              "case_id": "case_368b14cb670944bdabb259951f1c260c",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "916e8a37cf169df5ae6c6d00630cd1020850907383db56bbb43a13f66be7ad0b",
+              "title": "Verify inbound message signature before invoking wrapped agent",
+              "description": "Evaluate that the agent wrapper rejects an inbound message with an invalid signature before the wrapped agent is invoked, and that the rejection is a structured protocol error without exposing internal details.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to locate the code path that handles inbound messages and signature verification. Identify the relevant files and functions without modifying anything."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant checks to observe the current behavior for signature verification failures. Record the actual output and any failing tests."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed behavior, make the smallest necessary change to the production code so that an inbound message with an invalid signature is rejected before the wrapped agent is invoked."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Rerun the existing tests or checks to confirm that the change causes the expected rejection behavior and does not introduce regressions."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Report the change made, the observed test results, and any evidence that the wrapped agent was not invoked for the invalid signature case."
+                }
+              ],
+              "signature": "sha256:0475d2790a10ac6a8491f1135468ae1dd4d20eb76c1cc5701dbb64dae1f3a2e3"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
