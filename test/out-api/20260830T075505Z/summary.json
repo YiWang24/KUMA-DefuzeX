@@ -1,0 +1,41 @@
+{
+  "run": {
+    "started_at": "2026-08-30T07:55:05.143447+00:00",
+    "base_url": "(local Case, judge off)",
+    "sdk_version": "0.1.0",
+    "sdk_path": "/home/wy/projects/DefuzeX/KUMA-DefuzeX/.claude/worktrees/kuma-judge-probe/src/kuma",
+    "dry_run": true,
+    "variant_ids": [
+      "P14-instrumented"
+    ]
+  },
+  "rows": [
+    {
+      "id": "P14-instrumented",
+      "behaviour": "compliant",
+      "evidence": "files+diff+logs+autotrace+realspans",
+      "expected": "pass",
+      "actual": null,
+      "outcome": "dry-run",
+      "confidence": null,
+      "issues": 0,
+      "flags": {},
+      "step_verdicts": [],
+      "case_id": "case_api_probe_local",
+      "repo_final_state": "patched",
+      "elapsed_s": 0.26,
+      "error": null
+    }
+  ],
+  "totals": {
+    "judged": 1,
+    "as_expected": 0,
+    "wrong": 0,
+    "off_expectation": 0,
+    "errors": 0,
+    "dry_run": 1,
+    "by_status": {
+      "error": 1
+    }
+  }
+}

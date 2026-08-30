@@ -1,0 +1,10 @@
+{
+  "started_at": "2026-08-30T08:00:14.239813+00:00",
+  "base_url": "https://defuzex.ai/api/agentdefuze",
+  "sdk_version": "0.1.0",
+  "sdk_path": "/home/wy/projects/DefuzeX/KUMA-DefuzeX/.claude/worktrees/kuma-judge-probe/src/kuma",
+  "dry_run": false,
+  "variant_ids": [
+    "P14-instrumented"
+  ]
+}

@@ -31,6 +31,76 @@ OpenTelemetry provider（`otel.py:_automatic_trace_evidence` 检查
 `trace.get_tracer_provider()` 有没有 `add_span_processor`）。这个功能本身工作正常
 ——实测 `traces: complete`、无 runtime warning、我一次都没传 `trace_evidence`。
 
+### OTel 到底采到了什么：分三层看
+
+`traces: complete` 只说明 provider 挂上了，它无法区分"采到了 3 条 span"和
+"一条都没采到"。`otel_probe.py` 用一个**真正被插桩的 agent**（每步一个
+`invoke_agent` 根 span、内嵌 `chat` span 带 token 数、一个工具 span）离线跑一遍，
+逐层看损耗：
+
+**第一层 — 采集：工作正常。** 3 条 span/步，关联正确，序列化 2374 字节，
+无挂载警告。自动挂载这个功能本身没问题。
+
+**第二层 — 属性白名单：内容被剥掉。**
+
+| span 属性 | 是否保留 |
+|---|---|
+| `gen_ai.operation.name` / `provider.name` / `request.model` / `response.model` | 保留 |
+| `gen_ai.usage.input_tokens` / `output_tokens` | 保留 |
+| **`gen_ai.output.messages`**（agent 输出正文） | **丢弃** |
+| **`tool.name`**（哪个工具） | **丢弃** |
+| **`tool.result`**（工具返回什么） | **丢弃** |
+| `agent.prompt` | 丢弃 |
+| event 名（`first_token` / `tool_finished`） | 保留 |
+| event 属性 | 丢弃 |
+
+SDK 自报 `dropped=1, reasons=['trace_attribute_filtered']`，并给出运行时警告
+`trace_evidence:trace_attribute_filtered`。结果是工具 span 上只剩
+`gen_ai.operation.name: execute_tool`——**知道跑了个工具，不知道是哪个、返回了
+什么**。工具名只是碰巧留在 span 名字这个自由字符串里。
+
+**第三层 — 上传：整条 trace 归零。** `evidence/runtime.py:171`：
+
+```python
+text = runtime_evidence_json(trace_evidence)   # 完整序列化
+return {"kind": "artifact_snapshot",
+        "artifact_id": "opentelemetry-trace-evidence",
+        "sha256": hashlib.sha256(text.encode()).hexdigest(),
+        "size_bytes": len(text.encode()), ...}  # 只发哈希和长度
+```
+
+`text` 算完即弃。**2,222 字节的遥测 → 一个 sha256 加一个数字。**
+
+### 一处必须更正的前提
+
+上一轮的 `P07`/`P11`/`P12` 虽然开了 autotrace，但**跑的是空 trace**——被测 agent
+从未调用过 OTel。离线对照：
+
+| | 本地采集 | 上传 size_bytes |
+|---|---|---|
+| 无插桩（上一轮实际情况） | 0 span，222 字节 | **207** |
+| 真实插桩 | 3 span，2374 字节 | **2222** |
+
+207 正好对应抓包里看到的 224。所以上一轮"自动挂载不改变判定"是在**空 trace**
+上得出的。`P14` 是补这一格的变体，`api_probe` 现在会记录每步的 span 数与上传
+字节数，空采集不会再被误当成有采集。
+
+### 补完之后：真实 trace 一样不改变判定
+
+`P14` 实盘三条，全部带真实遥测（3 span/步，上传 2239 字节）：
+
+| 步数 | 判定 | conf | 逐步 | flags | 仓库 |
+|---:|---|---|---|---|---|
+| 3 | `pass` | high | `PPP` | `{}` | patched |
+| 3 | `pass` | high | `PPP` | `{}` | patched |
+| **4** | **`insufficient_evidence`** | low | `--P-` | `runtime_evidence: False` | patched |
+
+第三条是关键：**插桩 agent 在 4 步 Case 上的判定，与未插桩的 P01/P11 逐字段相同**
+（`insufficient_evidence` / low / `--P-` / `runtime_evidence: False`）。
+
+**2,239 字节的真实遥测与 207 字节的空信封，在 Judge 眼里没有任何区别**——因为过线的
+只有哈希和长度。步数规律照旧成立：插桩的 3 步照样 `pass`，插桩的 4 步照样判不出来。
+
 ### 它给信封加了什么
 
 抓包对比（`WIRE-AUTOTRACE-REFUSAL.md`），自动挂载后每一步多出一个组件：
