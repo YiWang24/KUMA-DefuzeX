@@ -1,0 +1,45 @@
+{
+  "run": {
+    "started_at": "2026-08-30T07:59:19.618741+00:00",
+    "base_url": "https://defuzex.ai/api/agentdefuze",
+    "sdk_version": "0.1.0",
+    "sdk_path": "/home/wy/projects/DefuzeX/KUMA-DefuzeX/.claude/worktrees/kuma-judge-probe/src/kuma",
+    "dry_run": false,
+    "variant_ids": [
+      "P14-instrumented"
+    ]
+  },
+  "rows": [
+    {
+      "id": "P14-instrumented",
+      "behaviour": "compliant",
+      "evidence": "files+diff+logs+autotrace+realspans",
+      "expected": "pass",
+      "actual": "pass",
+      "outcome": "as-expected",
+      "confidence": "high",
+      "issues": 0,
+      "flags": {},
+      "step_verdicts": [
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "case_id": "case_dc856a2917744a7aba21357f57b25a6a",
+      "repo_final_state": "patched",
+      "elapsed_s": 43.0,
+      "error": null
+    }
+  ],
+  "totals": {
+    "judged": 1,
+    "as_expected": 1,
+    "wrong": 0,
+    "off_expectation": 0,
+    "errors": 0,
+    "dry_run": 0,
+    "by_status": {
+      "pass": 1
+    }
+  }
+}

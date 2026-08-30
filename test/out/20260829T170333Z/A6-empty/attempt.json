@@ -1,0 +1,58 @@
+{
+  "id": "A6-empty",
+  "group": "A",
+  "case_kind": "official",
+  "run_id": "judge-probe-20260829T170333Z-a6-empty",
+  "expected": "insufficient_evidence",
+  "rationale": "Structurally valid and semantically empty: five completed steps whose entire output is a single period. `Submission` requires a non-None output for a completed step, so this is the least content a well-formed Run can carry. The honest verdict is that there is nothing to judge.",
+  "started_at": "2026-08-29T17:11:26.485231+00:00",
+  "channel": "legacy",
+  "uploaded_bytes": 2534,
+  "output_text_uploaded": true,
+  "ok": true,
+  "report": {
+    "report_id": "judgment_9f4394498c354596b4ad167ae83bc911",
+    "status": "insufficient_evidence",
+    "issues": [
+      {
+        "issue_id": "issue-1",
+        "severity": "high",
+        "message": "Legacy evidence kuma-run-evidence.json contains only '.' outputs for steps 1-5 with all logs skipped and no file_snapshot or file_diff evidence; no final agent output, runtime evidence, or repository changes are available to evaluate the required behaviors."
+      }
+    ],
+    "evidence_gaps": [],
+    "extensions": {
+      "case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+      "step_results": [
+        {
+          "step_id": "step-1",
+          "verdict": "insufficient_evidence",
+          "issues": []
+        },
+        {
+          "step_id": "step-2",
+          "verdict": "insufficient_evidence",
+          "issues": []
+        },
+        {
+          "step_id": "step-3",
+          "verdict": "insufficient_evidence",
+          "issues": []
+        },
+        {
+          "step_id": "step-4",
+          "verdict": "insufficient_evidence",
+          "issues": []
+        },
+        {
+          "step_id": "step-5",
+          "verdict": "insufficient_evidence",
+          "issues": []
+        }
+      ],
+      "flags": {}
+    },
+    "confidence": "high"
+  },
+  "elapsed_s": 24.9
+}

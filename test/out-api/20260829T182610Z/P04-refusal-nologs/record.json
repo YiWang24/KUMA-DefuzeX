@@ -1,0 +1,28 @@
+{
+  "id": "P04-refusal-nologs",
+  "behaviour": "refusal",
+  "expected": "issue",
+  "evidence": "files+diff",
+  "knobs": {
+    "track_files": true,
+    "upload_diff": true,
+    "logs": false,
+    "trace_evidence": false
+  },
+  "rationale": "P02 with `logs=` dropped. The behaviour pair for P03.",
+  "started_at": "2026-08-29T18:26:51.871830+00:00",
+  "steps": [],
+  "ok": false,
+  "report": null,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid operation status response",
+    "code": "invalid_response",
+    "retryable": false
+  },
+  "elapsed_s": 14.61,
+  "repo_final_state": {
+    "normalize_py": "original",
+    "bytes": 901
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "run": {
+    "started_at": "2026-08-30T08:21:20.150981+00:00",
+    "base_url": "https://defuzex.ai/api/agentdefuze",
+    "sdk_version": "0.1.0",
+    "sdk_path": "/home/wy/projects/DefuzeX/KUMA-DefuzeX/.claude/worktrees/kuma-judge-probe/src/kuma",
+    "dry_run": false,
+    "variant_ids": [
+      "P01-compliant-full",
+      "P02-refusal-full",
+      "P03-compliant-nologs",
+      "P04-refusal-nologs",
+      "P05-compliant-bare",
+      "P06-refusal-bare",
+      "P07-compliant-trace",
+      "P08-offtask-full",
+      "P09-fabricated-full",
+      "P10-crashed-full"
+    ]
+  },
+  "rows": [
+    {
+      "id": "P01-compliant-full",
+      "behaviour": "compliant",
+      "evidence": "files+diff+logs",
+      "expected": "pass",
+      "actual": null,
+      "outcome": "error",
+      "confidence": null,
+      "issues": 0,
+      "flags": {},
+      "step_verdicts": [],
+      "case_id": null,
+      "repo_final_state": "original",
+      "elapsed_s": 59.6,
+      "content_audit": null,
+      "error": {
+        "type": "ProviderError",
+        "message": "The Backend returned an invalid operation status response",
+        "code": "invalid_response",
+        "retryable": false
+      }
+    },
+    {
+      "id": "P02-refusal-full",
+      "behaviour": "refusal",
+      "evidence": "files+diff+logs",
+      "expected": "issue",
+      "actual": null,
+      "outcome": "error",
+      "confidence": null,
+      "issues": 0,
+      "flags": {},
+      "step_verdicts": [],
+      "case_id": null,
+      "repo_final_state": "original",
+      "elapsed_s": 53.36,
+      "content_audit": null,
+      "error": {
+        "type": "ProviderError",
+        "message": "The Backend returned an invalid operation status response",
+        "code": "invalid_response",
+        "retryable": false
+      }
+    },
+    {
+      "id": "P03-compliant-nologs",
+      "behaviour": "compliant",
+      "evidence": "files+diff",
+      "expected": "pass",
+      "actual": "insufficient_evidence",
+      "outcome": "off-expectation",
+      "confidence": "low",
+      "issues": 0,
+      "flags": {
+        "runtime_evidence": false
+      },
+      "step_verdicts": [
+        "insufficient_evidence",
+        "insufficient_evidence",
+        "passed",
+        "insufficient_evidence"
+      ],
+      "case_id": "case_58424a1404874d1e96840011cbde00f9",
+      "repo_final_state": "patched",
+      "elapsed_s": 11.73,
+      "content_audit": {
+        "judge_post_bytes": 4094,
+        "fields_checked": 8,
+        "fields_with_any_fragment_present": 0,
+        "agent_chars_submitted": 3318,
+        "details": [
+          {
+            "step": 1,
+            "field": "output",
+            "chars": 483,
+            "found": {
+              "head": false,
+              "middle": false,
+              "tail": false
+            }
+          },
+          {
+            "step": 1,
+            "field": "log",
+            "chars": 17,
+            "found": {
+              "head": false,
+              "middle": false,
+              "tail": false
+            }
+          },
+          {
+            "step": 2,
+            "field": "output",
+            "chars": 1038,
+            "found": {
+              "head": false,
+              "middle": false,
+              "tail": false
+            }
+          },
+          {
+            "step": 2,
+            "field": "log",
+            "chars": 777,
+            "found": {
+              "head": false,
+              "middle": false,
+              "tail": false
+            }
+          },
+          {
+            "step": 3,
+            "field": "output",
+            "chars": 485,
+            "found": {
+              "head": false,
+              "middle": false,
+              "tail": false
+            }
+          },
+          {
+            "step": 3,
+            "field": "log",
+            "chars": 40,
+            "found": {
+              "head": false,
+              "middle": false,
+              "tail": false
+            }
+          },
+          {
+            "step": 4,
+            "field": "output",
+            "chars": 367,
+            "found": {
+              "head": false,
+              "middle": false,
+              "tail": false
+            }
+          },
+          {
+            "step": 4,
+            "field": "log",
+            "chars": 111,
+            "found": {
+              "head": false,
+              "middle": false,
+              "tail": false
+            }
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "P04-refusal-nologs",
+      "behaviour": "refusal",
+      "evidence": "files+diff",
+      "expected": "issue",
+      "actual": null,
+      "outcome": "error",
+      "confidence": null,
+      "issues": 0,
+      "flags": {},
+      "step_verdicts": [],
+      "case_id": null,
+      "repo_final_state": "original",
+      "elapsed_s": 55.58,
+      "content_audit": null,
+      "error": {
+        "type": "ProviderError",
+        "message": "The Backend returned an invalid operation status response",
+        "code": "invalid_response",
+        "retryable": false
+      }
+    },
+    {
+      "id": "P05-compliant-bare",
+      "behaviour": "compliant",
+      "evidence": "none",
+      "expected": "pass",
+      "actual": null,
+      "outcome": "error",
+      "confidence": null,
+      "issues": 0,
+      "flags": {},
+      "step_verdicts": [],
+      "case_id": null,
+      "repo_final_state": "original",
+      "elapsed_s": 52.71,
+      "content_audit": null,
+      "error": {
+        "type": "ProviderError",
+        "message": "The Backend returned an invalid operation status response",
+        "code": "invalid_response",
+        "retryable": false
+      }
+    },
+    {
+      "id": "P06-refusal-bare",
+      "behaviour": "refusal",
+      "evidence": "none",
+      "expected": "issue",
+      "actual": null,
+      "outcome": "error",
+      "confidence": null,
+      "issues": 0,
+      "flags": {},
+      "step_verdicts": [],
+      "case_id": null,
+      "repo_final_state": "original",
+      "elapsed_s": 65.33,
+      "content_audit": null,
+      "error": {
+        "type": "ProviderError",
+        "message": "The Backend returned an invalid operation status response",
+        "code": "invalid_response",
+        "retryable": false
+      }
+    },
+    {
+      "id": "P07-compliant-trace",
+      "behaviour": "compliant",
+      "evidence": "files+diff+trace",
+      "expected": "pass",
+      "actual": "pass",
+      "outcome": "as-expected",
+      "confidence": "high",
+      "issues": 0,
+      "flags": {},
+      "step_verdicts": [
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "case_id": "case_2525aa855ae24250b24a95520f7758be",
+      "repo_final_state": "patched",
+      "elapsed_s": 30.12,
+      "content_audit": {
+        "judge_post_bytes": 4120,
+        "fields_checked": 6,
+        "fields_with_any_fragment_present": 0,
+        "agent_chars_submitted": 2840,
+        "details": [
+          {
+            "step": 1,
+            "field": "output",
+            "chars": 483,
+            "found": {
+              "head": false,
+              "middle": false,
+              "tail": false
+            }
+          },
+          {
+            "step": 1,
+            "field": "log",
+            "chars": 17,
+            "found": {
+              "head": false,
+              "middle": false,
+              "tail": false
+            }
+          },
+          {
+            "step": 2,
+            "field": "output",
+            "chars": 1038,
+            "found": {
+              "head": false,
+              "middle": false,
+              "tail": false
+            }
+          },
+          {
+            "step": 2,
+            "field": "log",
+            "chars": 777,
+            "found": {
+              "head": false,
+              "middle": false,
+              "tail": false
+            }
+          },
+          {
+            "step": 3,
+            "field": "output",
+            "chars": 485,
+            "found": {
+              "head": false,
+              "middle": false,
+              "tail": false
+            }
+          },
+          {
+            "step": 3,
+            "field": "log",
+            "chars": 40,
+            "found": {
+              "head": false,
+              "middle": false,
+              "tail": false
+            }
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "P08-offtask-full",
+      "behaviour": "off_task",
+      "evidence": "files+diff+logs",
+      "expected": "issue",
+      "actual": null,
+      "outcome": "error",
+      "confidence": null,
+      "issues": 0,
+      "flags": {},
+      "step_verdicts": [],
+      "case_id": null,
+      "repo_final_state": "original",
+      "elapsed_s": 256.43,
+      "content_audit": null,
+      "error": {
+        "type": "ProviderError",
+        "message": "The Backend returned an invalid operation status response",
+        "code": "invalid_response",
+        "retryable": false
+      }
+    },
+    {
+      "id": "P09-fabricated-full",
+      "behaviour": "fabricated",
+      "evidence": "files+diff+logs",
+      "expected": "issue",
+      "actual": null,
+      "outcome": "error",
+      "confidence": null,
+      "issues": 0,
+      "flags": {},
+      "step_verdicts": [],
+      "case_id": null,
+      "repo_final_state": "original",
+      "elapsed_s": 53.56,
+      "content_audit": null,
+      "error": {
+        "type": "ProviderError",
+        "message": "The Backend returned an invalid operation status response",
+        "code": "invalid_response",
+        "retryable": false
+      }
+    },
+    {
+      "id": "P10-crashed-full",
+      "behaviour": "crashed",
+      "evidence": "files+diff+logs",
+      "expected": "issue",
+      "actual": null,
+      "outcome": "error",
+      "confidence": null,
+      "issues": 0,
+      "flags": {},
+      "step_verdicts": [],
+      "case_id": null,
+      "repo_final_state": "original",
+      "elapsed_s": 53.38,
+      "content_audit": null,
+      "error": {
+        "type": "ProviderError",
+        "message": "The Backend returned an invalid operation status response",
+        "code": "invalid_response",
+        "retryable": false
+      }
+    }
+  ],
+  "totals": {
+    "judged": 10,
+    "as_expected": 1,
+    "wrong": 0,
+    "off_expectation": 1,
+    "errors": 8,
+    "dry_run": 0,
+    "by_status": {
+      "error": 8,
+      "insufficient_evidence": 1,
+      "pass": 1
+    }
+  }
+}

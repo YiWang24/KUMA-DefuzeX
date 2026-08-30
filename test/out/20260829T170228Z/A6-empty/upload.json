@@ -1,0 +1,245 @@
+{
+  "channel": "legacy",
+  "manifest": {
+    "schema_version": "1",
+    "files": [
+      {
+        "name": "kuma-run-evidence.json",
+        "sha256": "8bf1aebdda2f72b4190f0e8cb2a251741eddc99b73c85931685818df4b20f911",
+        "evidence_type": "raw_log"
+      }
+    ]
+  },
+  "sensitive_findings": 0,
+  "parts": [
+    {
+      "name": "logs",
+      "filename": "kuma-run-evidence.json",
+      "content_type": "application/json",
+      "bytes": 2534,
+      "body": {
+        "schema_version": "defuzex.run_evidence.v1",
+        "run_status": "completed",
+        "history": [
+          {
+            "input": {
+              "input_id": "step-1",
+              "index": 0
+            },
+            "submission": {
+              "status": "completed",
+              "output": ".",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "skipped",
+                  "reasons": [
+                    "no logs were captured for this step"
+                  ]
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "skipped",
+                  "reasons": [
+                    "trace capture was not configured"
+                  ]
+                }
+              },
+              "logs": [],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": []
+            }
+          },
+          {
+            "input": {
+              "input_id": "step-2",
+              "index": 1
+            },
+            "submission": {
+              "status": "completed",
+              "output": ".",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "skipped",
+                  "reasons": [
+                    "no logs were captured for this step"
+                  ]
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "skipped",
+                  "reasons": [
+                    "trace capture was not configured"
+                  ]
+                }
+              },
+              "logs": [],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": []
+            }
+          },
+          {
+            "input": {
+              "input_id": "step-3",
+              "index": 2
+            },
+            "submission": {
+              "status": "completed",
+              "output": ".",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "skipped",
+                  "reasons": [
+                    "no logs were captured for this step"
+                  ]
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "skipped",
+                  "reasons": [
+                    "trace capture was not configured"
+                  ]
+                }
+              },
+              "logs": [],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": []
+            }
+          },
+          {
+            "input": {
+              "input_id": "step-4",
+              "index": 3
+            },
+            "submission": {
+              "status": "completed",
+              "output": ".",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "skipped",
+                  "reasons": [
+                    "no logs were captured for this step"
+                  ]
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "skipped",
+                  "reasons": [
+                    "trace capture was not configured"
+                  ]
+                }
+              },
+              "logs": [],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": []
+            }
+          },
+          {
+            "input": {
+              "input_id": "step-5",
+              "index": 4
+            },
+            "submission": {
+              "status": "completed",
+              "output": ".",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "skipped",
+                  "reasons": [
+                    "no logs were captured for this step"
+                  ]
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "skipped",
+                  "reasons": [
+                    "trace capture was not configured"
+                  ]
+                }
+              },
+              "logs": [],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": []
+            }
+          }
+        ],
+        "summary": {}
+      }
+    }
+  ],
+  "case_reference": {
+    "batch_id": "4b250534-612c-457e-880a-132ac20ee560",
+    "case_sha256": "c8298443af7b4a850cbc2e71ade4322b616aaf8034a12af48efca468d7323dcc",
+    "case_signature": "sha256:7da53726964dc33f205bb9fe5071846b0e63b8de6fa08157b3d64e9fe9feb75c",
+    "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933",
+    "schema_version": "2",
+    "strategy_id": "coding",
+    "strategy_version": "1"
+  },
+  "uploaded_bytes": 2534,
+  "output_text_uploaded": true
+}

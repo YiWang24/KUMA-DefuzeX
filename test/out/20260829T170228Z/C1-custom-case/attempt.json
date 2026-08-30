@@ -1,0 +1,15 @@
+{
+  "id": "C1-custom-case",
+  "group": "C",
+  "case_kind": "custom",
+  "run_id": "judge-probe-20260829T170228Z-c1-custom-case",
+  "expected": "insufficient_evidence",
+  "rationale": "A1's submissions against a locally-authored Case, so the `official_case` extension is absent and capability negotiation (api.py:72) never happens. Negative control: if all nine official variants come back `pass`, this is the cell that proves the pipeline is still able to return something else.",
+  "started_at": "2026-08-29T17:02:28.181111+00:00",
+  "channel": "legacy",
+  "uploaded_bytes": 11981,
+  "output_text_uploaded": true,
+  "ok": true,
+  "report": null,
+  "elapsed_s": 0.0
+}

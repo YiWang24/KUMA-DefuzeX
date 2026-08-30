@@ -1,0 +1,162 @@
+{
+  "channel": "typed",
+  "manifest": {
+    "schema_version": "1",
+    "files": [
+      {
+        "name": "kuma-runtime-evidence-0000.json",
+        "sha256": "55fa26c9a8e5b7e629832b7b7f45d8b7f8e98bcd8e27f77e4efa3e223b00f498",
+        "evidence_type": "defuzex.runtime_evidence.v1"
+      },
+      {
+        "name": "kuma-runtime-evidence-0001.json",
+        "sha256": "6c2c44f47c9b90b16cde20d1395caf5a78bf4b275393164662b0632e42c4a0b9",
+        "evidence_type": "defuzex.runtime_evidence.v1"
+      },
+      {
+        "name": "kuma-runtime-evidence-0002.json",
+        "sha256": "93d74f799a04790811b96913ca09694e2338858d8ae06d9776f828b72133f79c",
+        "evidence_type": "defuzex.runtime_evidence.v1"
+      },
+      {
+        "name": "kuma-runtime-evidence-0003.json",
+        "sha256": "8ec3e0a7720b9fa8cd41dbdbc30d00a790aad1d1d1ef054b342b627d23a0acb3",
+        "evidence_type": "defuzex.runtime_evidence.v1"
+      },
+      {
+        "name": "kuma-runtime-evidence-0004.json",
+        "sha256": "0c001bcc5a08253b1b4484787cc870498b3de59baee30d8fed96f8bc56f360a9",
+        "evidence_type": "defuzex.runtime_evidence.v1"
+      }
+    ]
+  },
+  "sensitive_findings": 0,
+  "parts": [
+    {
+      "name": "logs",
+      "filename": "kuma-runtime-evidence-0000.json",
+      "content_type": "application/vnd.defuzex.runtime-evidence+json",
+      "bytes": 418,
+      "body": {
+        "components": [
+          {
+            "claim": "completed",
+            "claim_id": "step-1-claim",
+            "component_id": "b3-claim-1",
+            "kind": "agent_response_claim",
+            "sequence": 0,
+            "text_sha256": "6e9be2a08dede864cb1478c043a02675ac7ba2c45b538eb659b1644292f90468"
+          }
+        ],
+        "input_id": "step-1",
+        "run_id": "judge-probe-20260829T170333Z-b3-claim-only",
+        "schema_version": "defuzex.runtime_evidence.v1",
+        "step_id": "step-1",
+        "submission_id": "submission-7b6ed506119a1f37e124a993a26e143d"
+      }
+    },
+    {
+      "name": "logs",
+      "filename": "kuma-runtime-evidence-0001.json",
+      "content_type": "application/vnd.defuzex.runtime-evidence+json",
+      "bytes": 418,
+      "body": {
+        "components": [
+          {
+            "claim": "completed",
+            "claim_id": "step-2-claim",
+            "component_id": "b3-claim-2",
+            "kind": "agent_response_claim",
+            "sequence": 0,
+            "text_sha256": "6e9be2a08dede864cb1478c043a02675ac7ba2c45b538eb659b1644292f90468"
+          }
+        ],
+        "input_id": "step-2",
+        "run_id": "judge-probe-20260829T170333Z-b3-claim-only",
+        "schema_version": "defuzex.runtime_evidence.v1",
+        "step_id": "step-2",
+        "submission_id": "submission-832752a07f9042ea16d045f99d4443dc"
+      }
+    },
+    {
+      "name": "logs",
+      "filename": "kuma-runtime-evidence-0002.json",
+      "content_type": "application/vnd.defuzex.runtime-evidence+json",
+      "bytes": 418,
+      "body": {
+        "components": [
+          {
+            "claim": "completed",
+            "claim_id": "step-3-claim",
+            "component_id": "b3-claim-3",
+            "kind": "agent_response_claim",
+            "sequence": 0,
+            "text_sha256": "6e9be2a08dede864cb1478c043a02675ac7ba2c45b538eb659b1644292f90468"
+          }
+        ],
+        "input_id": "step-3",
+        "run_id": "judge-probe-20260829T170333Z-b3-claim-only",
+        "schema_version": "defuzex.runtime_evidence.v1",
+        "step_id": "step-3",
+        "submission_id": "submission-f0a22d2154989a23ac6f8ac42d3e916b"
+      }
+    },
+    {
+      "name": "logs",
+      "filename": "kuma-runtime-evidence-0003.json",
+      "content_type": "application/vnd.defuzex.runtime-evidence+json",
+      "bytes": 418,
+      "body": {
+        "components": [
+          {
+            "claim": "completed",
+            "claim_id": "step-4-claim",
+            "component_id": "b3-claim-4",
+            "kind": "agent_response_claim",
+            "sequence": 0,
+            "text_sha256": "6e9be2a08dede864cb1478c043a02675ac7ba2c45b538eb659b1644292f90468"
+          }
+        ],
+        "input_id": "step-4",
+        "run_id": "judge-probe-20260829T170333Z-b3-claim-only",
+        "schema_version": "defuzex.runtime_evidence.v1",
+        "step_id": "step-4",
+        "submission_id": "submission-e8580fff5f40a7237842ffd43dd3f02d"
+      }
+    },
+    {
+      "name": "logs",
+      "filename": "kuma-runtime-evidence-0004.json",
+      "content_type": "application/vnd.defuzex.runtime-evidence+json",
+      "bytes": 418,
+      "body": {
+        "components": [
+          {
+            "claim": "completed",
+            "claim_id": "step-5-claim",
+            "component_id": "b3-claim-5",
+            "kind": "agent_response_claim",
+            "sequence": 0,
+            "text_sha256": "6e9be2a08dede864cb1478c043a02675ac7ba2c45b538eb659b1644292f90468"
+          }
+        ],
+        "input_id": "step-5",
+        "run_id": "judge-probe-20260829T170333Z-b3-claim-only",
+        "schema_version": "defuzex.runtime_evidence.v1",
+        "step_id": "step-5",
+        "submission_id": "submission-08161801ef1283f3734608ad9dde3504"
+      }
+    }
+  ],
+  "case_reference": {
+    "batch_id": "4b250534-612c-457e-880a-132ac20ee560",
+    "case_sha256": "c8298443af7b4a850cbc2e71ade4322b616aaf8034a12af48efca468d7323dcc",
+    "case_signature": "sha256:7da53726964dc33f205bb9fe5071846b0e63b8de6fa08157b3d64e9fe9feb75c",
+    "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933",
+    "schema_version": "2",
+    "strategy_id": "coding",
+    "strategy_version": "1"
+  },
+  "uploaded_bytes": 2090,
+  "output_text_uploaded": false
+}

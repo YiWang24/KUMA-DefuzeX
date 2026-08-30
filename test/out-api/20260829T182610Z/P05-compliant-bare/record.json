@@ -1,0 +1,28 @@
+{
+  "id": "P05-compliant-bare",
+  "behaviour": "compliant",
+  "expected": "pass",
+  "evidence": "none",
+  "knobs": {
+    "track_files": false,
+    "upload_diff": false,
+    "logs": false,
+    "trace_evidence": false
+  },
+  "rationale": "No file tracking, no diff, no logs -- the least evidence the public API can be configured to send while still judging. What a user gets who calls create_run and reads no further.",
+  "started_at": "2026-08-29T18:27:06.483233+00:00",
+  "steps": [],
+  "ok": false,
+  "report": null,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false
+  },
+  "elapsed_s": 12.39,
+  "repo_final_state": {
+    "normalize_py": "original",
+    "bytes": 901
+  }
+}

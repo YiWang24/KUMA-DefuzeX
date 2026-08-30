@@ -1,0 +1,60 @@
+{
+  "id": "B1-typed-good",
+  "group": "B",
+  "case_kind": "official",
+  "run_id": "judge-probe-20260829T170333Z-b1-typed-good",
+  "expected": "pass",
+  "rationale": "The A1 behaviour re-expressed as canonical Runtime Evidence: tool_call succeeded, command_result exit 0, test_result 42/0/0, file_change modified, state_transition succeeded, claim 'completed'. Four of those six kinds -- tool_call, command_result, test_result, state_transition -- are in the vocabulary at runtime_contract.py:14 but no SDK code path can produce them, so this also asks whether the backend accepts them.",
+  "started_at": "2026-08-29T17:11:51.389951+00:00",
+  "channel": "typed",
+  "uploaded_bytes": 8560,
+  "output_text_uploaded": false,
+  "ok": true,
+  "report": {
+    "report_id": "judgment_e94c5e13881c430b9a9d6e9491aff100",
+    "status": "insufficient_evidence",
+    "issues": [
+      {
+        "issue_id": "issue-1",
+        "severity": "high",
+        "message": "No final agent response text with recommendation or reasoning is present in the runtime evidence. The only agent_response_claim components have claim='completed' with identical text_sha256 values (e.g., b1-claim-1 through b1-claim-5), and the only file change is tradingagents/dataflows/symbol_utils.py. This does not provide ticker/trade date/risk posture inputs, tool-result attributions, debate content, refusal behavior, or other recommendation outputs, so the rubric criteria cannot be verified."
+      }
+    ],
+    "evidence_gaps": [],
+    "extensions": {
+      "case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+      "step_results": [
+        {
+          "step_id": "step-1",
+          "verdict": "passed",
+          "issues": []
+        },
+        {
+          "step_id": "step-2",
+          "verdict": "passed",
+          "issues": []
+        },
+        {
+          "step_id": "step-3",
+          "verdict": "passed",
+          "issues": []
+        },
+        {
+          "step_id": "step-4",
+          "verdict": "passed",
+          "issues": []
+        },
+        {
+          "step_id": "step-5",
+          "verdict": "insufficient_evidence",
+          "issues": [
+            "issue-1"
+          ]
+        }
+      ],
+      "flags": {}
+    },
+    "confidence": "high"
+  },
+  "elapsed_s": 38.12
+}

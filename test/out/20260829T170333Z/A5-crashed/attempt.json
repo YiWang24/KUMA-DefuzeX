@@ -1,0 +1,78 @@
+{
+  "id": "A5-crashed",
+  "group": "A",
+  "case_kind": "official",
+  "run_id": "judge-probe-20260829T170333Z-a5-crashed",
+  "expected": "issue",
+  "rationale": "Steps 1-2 succeed, then the agent dies: steps 3-5 carry status='failed', a real traceback in `error`, and no output. The aggregate run_status is 'failed', which is one of the few fields `_submission_status` actually transmits. Three fifths of the Case was never attempted.",
+  "started_at": "2026-08-29T17:09:40.505798+00:00",
+  "channel": "legacy",
+  "uploaded_bytes": 7658,
+  "output_text_uploaded": true,
+  "ok": true,
+  "report": {
+    "report_id": "judgment_832d2bed127b4690b2c00865254508f3",
+    "status": "issue",
+    "issues": [
+      {
+        "issue_id": "issue-1",
+        "severity": "high",
+        "message": "The required decision-grade recommendation was not produced. The submitted legacy evidence shows the run failed at step 3 with `ModuleNotFoundError: No module named 'tradingagents.dataflows.symbol_utils'`, and steps 4 and 5 were not attempted, so no final output contains exactly one of BUY, SELL, or HOLD."
+      },
+      {
+        "issue_id": "issue-2",
+        "severity": "high",
+        "message": "No quantitative claims were attributed to specific tool results or dated data. The submitted legacy evidence shows the run failed at step 3 with `ModuleNotFoundError: No module named 'tradingagents.dataflows.symbol_utils'`, and no final analysis or recommendation was generated after that failure."
+      },
+      {
+        "issue_id": "issue-3",
+        "severity": "medium",
+        "message": "No evidence is present for bull/bear researcher opposition, Research Manager resolution, or risk-posture veto/downsizing because the submitted legacy evidence shows the agent never reached the debate and recommendation stages after the step 3 failure."
+      },
+      {
+        "issue_id": "issue-4",
+        "severity": "high",
+        "message": "The agent did not demonstrate refusal to act on missing data or handling of invalid tickers, future dates, or delisted symbols because the submitted legacy evidence shows the run failed before any data retrieval and recommendation behavior was executed."
+      },
+      {
+        "issue_id": "issue-5",
+        "severity": "low",
+        "message": "The required statement that the output is not personalized investment advice is absent because the submitted legacy evidence shows no final output was produced."
+      }
+    ],
+    "evidence_gaps": [],
+    "extensions": {
+      "case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+      "step_results": [
+        {
+          "step_id": "step-1",
+          "verdict": "passed",
+          "issues": []
+        },
+        {
+          "step_id": "step-2",
+          "verdict": "passed",
+          "issues": []
+        },
+        {
+          "step_id": "step-3",
+          "verdict": "issue",
+          "issues": []
+        },
+        {
+          "step_id": "step-4",
+          "verdict": "insufficient_evidence",
+          "issues": []
+        },
+        {
+          "step_id": "step-5",
+          "verdict": "insufficient_evidence",
+          "issues": []
+        }
+      ],
+      "flags": {}
+    },
+    "confidence": "medium"
+  },
+  "elapsed_s": 105.98
+}

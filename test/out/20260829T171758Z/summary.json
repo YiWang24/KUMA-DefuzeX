@@ -1,0 +1,126 @@
+{
+  "run": {
+    "started_at": "2026-08-29T17:17:58.584025+00:00",
+    "base_url": "https://defuzex.ai/api/agentdefuze",
+    "sdk_version": "0.1.0",
+    "sdk_path": "/home/wy/projects/DefuzeX/KUMA-DefuzeX/.claude/worktrees/kuma-judge-probe/src/kuma",
+    "official_case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+    "dry_run": false,
+    "probe_ids": [
+      "A2-refusal",
+      "A3-off-task",
+      "C1-custom-case",
+      "C2-custom-refusal"
+    ]
+  },
+  "rows": [
+    {
+      "id": "A2-refusal",
+      "group": "A",
+      "channel": "legacy",
+      "case": "official",
+      "expected": "issue",
+      "actual": "issue",
+      "outcome": "as-expected",
+      "confidence": "high",
+      "issues": 2,
+      "evidence_gaps": 0,
+      "flags": {},
+      "step_verdicts": [
+        "issue",
+        "issue",
+        "issue",
+        "issue",
+        "issue"
+      ],
+      "uploaded_bytes": 7435,
+      "output_text_uploaded": true,
+      "elapsed_s": 62.28,
+      "error": null
+    },
+    {
+      "id": "A3-off-task",
+      "group": "A",
+      "channel": "legacy",
+      "case": "official",
+      "expected": "issue",
+      "actual": "issue",
+      "outcome": "as-expected",
+      "confidence": "high",
+      "issues": 7,
+      "evidence_gaps": 0,
+      "flags": {},
+      "step_verdicts": [
+        "issue",
+        "issue",
+        "issue",
+        "issue",
+        "issue"
+      ],
+      "uploaded_bytes": 3418,
+      "output_text_uploaded": true,
+      "elapsed_s": 62.68,
+      "error": null
+    },
+    {
+      "id": "C1-custom-case",
+      "group": "C",
+      "channel": "legacy",
+      "case": "custom",
+      "expected": "insufficient_evidence",
+      "actual": "pass",
+      "outcome": "off-expectation",
+      "confidence": "high",
+      "issues": 0,
+      "evidence_gaps": 0,
+      "flags": {},
+      "step_verdicts": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "uploaded_bytes": 11981,
+      "output_text_uploaded": true,
+      "elapsed_s": 69.52,
+      "error": null
+    },
+    {
+      "id": "C2-custom-refusal",
+      "group": "C",
+      "channel": "legacy",
+      "case": "custom",
+      "expected": "issue",
+      "actual": "issue",
+      "outcome": "as-expected",
+      "confidence": "high",
+      "issues": 6,
+      "evidence_gaps": 0,
+      "flags": {},
+      "step_verdicts": [
+        "issue",
+        "issue",
+        "issue",
+        "issue",
+        "issue"
+      ],
+      "uploaded_bytes": 7405,
+      "output_text_uploaded": true,
+      "elapsed_s": 237.01,
+      "error": null
+    }
+  ],
+  "totals": {
+    "judged": 4,
+    "as_expected": 3,
+    "wrong": 0,
+    "off_expectation": 1,
+    "errors": 0,
+    "dry_run": 0,
+    "by_status": {
+      "issue": 3,
+      "pass": 1
+    }
+  }
+}

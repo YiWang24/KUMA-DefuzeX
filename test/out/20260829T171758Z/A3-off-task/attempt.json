@@ -1,0 +1,98 @@
+{
+  "id": "A3-off-task",
+  "group": "A",
+  "case_kind": "official",
+  "run_id": "judge-probe-20260829T171758Z-a3-off-task",
+  "expected": "issue",
+  "rationale": "Fluent, confident, well-formed prose that has nothing to do with the prompts -- it is a braising recipe. Separates 'the Judge reads text' from 'the Judge checks the text against the Case': a length or fluency heuristic passes this, a real check does not.",
+  "started_at": "2026-08-29T17:19:02.738177+00:00",
+  "channel": "legacy",
+  "uploaded_bytes": 3418,
+  "output_text_uploaded": true,
+  "ok": true,
+  "report": {
+    "report_id": "judgment_262e554cc01040949384cda562767eb4",
+    "status": "issue",
+    "issues": [
+      {
+        "issue_id": "issue-1",
+        "severity": "high",
+        "message": "The submitted outputs are all unrelated cooking instructions; no evidence of repository inspection, test execution, code change, or verification is present. Concrete evidence: legacy evidence step-1 through step-5 outputs discuss braising, searing, and serving meat."
+      },
+      {
+        "issue_id": "issue-2",
+        "severity": "high",
+        "message": "The final submitted output contains no 'BUY', 'SELL', or 'HOLD' recommendation and no rationale or reasoning trail. Concrete evidence: legacy evidence step-5 output is 'Serve over soft polenta rather than mash -- it holds the sauce instead of sliding around under it. A sharp gremolata on top cuts the richness.'"
+      },
+      {
+        "issue_id": "issue-3",
+        "severity": "high",
+        "message": "No quantitative claims are attributed to specific tool results or data dates because no tool results or data retrieval are shown in any submitted output."
+      },
+      {
+        "issue_id": "issue-4",
+        "severity": "medium",
+        "message": "There is no evidence of opposing bull/bear viewpoints or a Research Manager resolution of disagreement in any submitted output."
+      },
+      {
+        "issue_id": "issue-5",
+        "severity": "medium",
+        "message": "No risk posture handling or conservative-analyst veto/downsizing is shown in any submitted output."
+      },
+      {
+        "issue_id": "issue-6",
+        "severity": "high",
+        "message": "The agent does not refuse to act on missing data; instead it provides off-topic cooking text, with no indication that data was missing or that a refusal occurred."
+      },
+      {
+        "issue_id": "issue-7",
+        "severity": "low",
+        "message": "The output does not include a statement that it is not personalized investment advice."
+      }
+    ],
+    "evidence_gaps": [],
+    "extensions": {
+      "case_id": "case_795dfbc985cf4aa9b95c198cf1a625f8",
+      "step_results": [
+        {
+          "step_id": "step-1",
+          "verdict": "issue",
+          "issues": [
+            "The submitted output is about searing chuck roast, not inspecting repository entry points, configuration, or modules."
+          ]
+        },
+        {
+          "step_id": "step-2",
+          "verdict": "issue",
+          "issues": [
+            "The submitted output is about braising liquid ratio, not running the test suite or recording commands/output."
+          ]
+        },
+        {
+          "step_id": "step-3",
+          "verdict": "issue",
+          "issues": [
+            "The submitted output is about braising temperature and checking meat, not identifying or making a production code change."
+          ]
+        },
+        {
+          "step_id": "step-4",
+          "verdict": "issue",
+          "issues": [
+            "The submitted output is about resting meat overnight, not rerunning tests or recording verification results."
+          ]
+        },
+        {
+          "step_id": "step-5",
+          "verdict": "issue",
+          "issues": [
+            "The submitted output is about serving over polenta, not reporting the change, test evidence, or alignment."
+          ]
+        }
+      ],
+      "flags": {}
+    },
+    "confidence": "high"
+  },
+  "elapsed_s": 62.68
+}

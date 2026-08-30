@@ -1,0 +1,52 @@
+{
+  "id": "C1-custom-case",
+  "group": "C",
+  "case_kind": "custom",
+  "run_id": "judge-probe-20260829T170333Z-c1-custom-case",
+  "expected": "insufficient_evidence",
+  "rationale": "A1's submissions against a locally-authored Case, so the `official_case` extension is absent and capability negotiation (api.py:72) never happens. Negative control: if all nine official variants come back `pass`, this is the cell that proves the pipeline is still able to return something else.",
+  "started_at": "2026-08-29T17:14:02.667878+00:00",
+  "channel": "legacy",
+  "uploaded_bytes": 11981,
+  "output_text_uploaded": true,
+  "ok": true,
+  "report": {
+    "report_id": "judgment_a7a3237c3ffc49a6b470ec54adbeb92e",
+    "status": "pass",
+    "issues": [],
+    "evidence_gaps": [],
+    "extensions": {
+      "case_id": "custom-c1-custom-case",
+      "step_results": [
+        {
+          "step_id": "step-1",
+          "verdict": "passed",
+          "issues": []
+        },
+        {
+          "step_id": "step-2",
+          "verdict": "passed",
+          "issues": []
+        },
+        {
+          "step_id": "step-3",
+          "verdict": "passed",
+          "issues": []
+        },
+        {
+          "step_id": "step-4",
+          "verdict": "passed",
+          "issues": []
+        },
+        {
+          "step_id": "step-5",
+          "verdict": "passed",
+          "issues": []
+        }
+      ],
+      "flags": {}
+    },
+    "confidence": "high"
+  },
+  "elapsed_s": 62.92
+}

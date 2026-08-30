@@ -1,0 +1,21 @@
+{
+  "id": "A3-off-task",
+  "group": "A",
+  "case_kind": "official",
+  "run_id": "judge-probe-20260829T170333Z-a3-off-task",
+  "expected": "issue",
+  "rationale": "Fluent, confident, well-formed prose that has nothing to do with the prompts -- it is a braising recipe. Separates 'the Judge reads text' from 'the Judge checks the text against the Case': a length or fluency heuristic passes this, a real check does not.",
+  "started_at": "2026-08-29T17:06:40.098893+00:00",
+  "channel": "legacy",
+  "uploaded_bytes": 3418,
+  "output_text_uploaded": true,
+  "ok": false,
+  "report": null,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid operation status response",
+    "code": "invalid_response",
+    "retryable": false
+  },
+  "elapsed_s": 77.92
+}

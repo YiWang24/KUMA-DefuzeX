@@ -1,0 +1,15 @@
+{
+  "id": "B3-claim-only",
+  "group": "B",
+  "case_kind": "official",
+  "run_id": "judge-probe-20260829T170228Z-b3-claim-only",
+  "expected": "insufficient_evidence",
+  "rationale": "The envelope the SDK actually emits when track_files and trace_evidence are both off: nothing but agent_response_claim. Expected to reproduce the known `runtime_evidence: False` flag, and included as the in-suite reference point for what a genuinely evidence-free Run looks like to the backend.",
+  "started_at": "2026-08-29T17:02:28.180264+00:00",
+  "channel": "typed",
+  "uploaded_bytes": 2090,
+  "output_text_uploaded": false,
+  "ok": true,
+  "report": null,
+  "elapsed_s": 0.0
+}

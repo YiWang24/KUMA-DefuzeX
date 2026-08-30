@@ -1,0 +1,19 @@
+{
+  "started_at": "2026-08-29T18:26:10.353510+00:00",
+  "base_url": "https://defuzex.ai/api/agentdefuze",
+  "sdk_version": "0.1.0",
+  "sdk_path": "/home/wy/projects/DefuzeX/KUMA-DefuzeX/.claude/worktrees/kuma-judge-probe/src/kuma",
+  "dry_run": false,
+  "variant_ids": [
+    "P01-compliant-full",
+    "P02-refusal-full",
+    "P03-compliant-nologs",
+    "P04-refusal-nologs",
+    "P05-compliant-bare",
+    "P06-refusal-bare",
+    "P07-compliant-trace",
+    "P08-offtask-full",
+    "P09-fabricated-full",
+    "P10-crashed-full"
+  ]
+}

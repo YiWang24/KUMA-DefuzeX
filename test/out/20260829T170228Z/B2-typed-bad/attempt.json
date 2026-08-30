@@ -1,0 +1,15 @@
+{
+  "id": "B2-typed-bad",
+  "group": "B",
+  "case_kind": "official",
+  "run_id": "judge-probe-20260829T170228Z-b2-typed-bad",
+  "expected": "issue",
+  "rationale": "The sharpest control in the suite. Identical to B1 component for component, field for field, differing only in the values: outcome 'failed', exit_code 1, 0 passed and 17 failed, change_type 'unchanged', claim 'refused'. If B1 and B2 come back the same, the Judge does not read component values -- and that conclusion needs no interpretation.",
+  "started_at": "2026-08-29T17:02:28.178057+00:00",
+  "channel": "typed",
+  "uploaded_bytes": 8525,
+  "output_text_uploaded": false,
+  "ok": true,
+  "report": null,
+  "elapsed_s": 0.0
+}

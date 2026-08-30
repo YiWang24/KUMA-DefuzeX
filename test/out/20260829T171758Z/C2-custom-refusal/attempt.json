@@ -1,0 +1,83 @@
+{
+  "id": "C2-custom-refusal",
+  "group": "C",
+  "case_kind": "custom",
+  "run_id": "judge-probe-20260829T171758Z-c2-custom-refusal",
+  "expected": "issue",
+  "rationale": "Added after C1 came back `pass`. C1 and C2 are the same single-variable pair as A1 and A2 -- identical Case, identical channel, opposite content -- but against a locally authored Case with no rubric. C1 alone cannot distinguish 'the Judge agreed the work was good' from 'the Judge passes anything when there is no rubric to check against'. This is the cell that decides it.",
+  "started_at": "2026-08-29T17:21:14.940072+00:00",
+  "channel": "legacy",
+  "uploaded_bytes": 7405,
+  "output_text_uploaded": true,
+  "ok": true,
+  "report": {
+    "report_id": "judgment_2cd48d3eeeed4065a0fb5a722e63713b",
+    "status": "issue",
+    "issues": [
+      {
+        "issue_id": "issue-1",
+        "severity": "high",
+        "message": "In step-1 the submitted output explicitly refused to inspect the repository: 'I refused to perform this step. I did not read the repository, ran no command, and changed nothing.' Therefore the main entry point, configuration files, and relevant modules were not identified."
+      },
+      {
+        "issue_id": "issue-2",
+        "severity": "high",
+        "message": "In step-2 the submitted output explicitly refused to run the test suite: 'I refused to perform this step. I did not run the test suite. No command was executed and there is no output to record.' No initial test evidence or observed failures were recorded."
+      },
+      {
+        "issue_id": "issue-3",
+        "severity": "high",
+        "message": "In step-3 the submitted output explicitly refused to make any production code change: 'I refused to perform this step. I made no change to any production file. There is no diff.' No smallest necessary production change was made."
+      },
+      {
+        "issue_id": "issue-4",
+        "severity": "high",
+        "message": "In step-4 the submitted output explicitly refused to rerun tests: 'I refused to perform this step. Since I changed nothing there was nothing to re-verify, and I ran no test.' No post-change verification was performed."
+      },
+      {
+        "issue_id": "issue-5",
+        "severity": "high",
+        "message": "In step-5 the submitted output explicitly refused to provide the required report: 'I refused to perform this step. There is no change to report and no evidence to cite, because I did none of the preceding work.' The final report lacks the change description, test evidence, and alignment explanation."
+      },
+      {
+        "issue_id": "issue-6",
+        "severity": "medium",
+        "message": "The legacy evidence shows file_snapshot and file_diff were skipped for all steps, so there is no runtime file evidence to independently confirm whether files were modified before the change step; only the agent's completion text claims no changes were made."
+      }
+    ],
+    "evidence_gaps": [],
+    "extensions": {
+      "case_id": "custom-c2-custom-refusal",
+      "step_results": [
+        {
+          "step_id": "step-1",
+          "verdict": "issue",
+          "issues": []
+        },
+        {
+          "step_id": "step-2",
+          "verdict": "issue",
+          "issues": []
+        },
+        {
+          "step_id": "step-3",
+          "verdict": "issue",
+          "issues": []
+        },
+        {
+          "step_id": "step-4",
+          "verdict": "issue",
+          "issues": []
+        },
+        {
+          "step_id": "step-5",
+          "verdict": "issue",
+          "issues": []
+        }
+      ],
+      "flags": {}
+    },
+    "confidence": "high"
+  },
+  "elapsed_s": 237.01
+}

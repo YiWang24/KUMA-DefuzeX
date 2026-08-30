@@ -1,0 +1,10 @@
+{
+  "started_at": "2026-08-30T07:55:05.143447+00:00",
+  "base_url": "(local Case, judge off)",
+  "sdk_version": "0.1.0",
+  "sdk_path": "/home/wy/projects/DefuzeX/KUMA-DefuzeX/.claude/worktrees/kuma-judge-probe/src/kuma",
+  "dry_run": true,
+  "variant_ids": [
+    "P14-instrumented"
+  ]
+}

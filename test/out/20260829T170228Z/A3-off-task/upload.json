@@ -1,0 +1,245 @@
+{
+  "channel": "legacy",
+  "manifest": {
+    "schema_version": "1",
+    "files": [
+      {
+        "name": "kuma-run-evidence.json",
+        "sha256": "bdd26750d19ba759395509d707eea77eac558de90687013ac3d86df562ea0206",
+        "evidence_type": "raw_log"
+      }
+    ]
+  },
+  "sensitive_findings": 0,
+  "parts": [
+    {
+      "name": "logs",
+      "filename": "kuma-run-evidence.json",
+      "content_type": "application/json",
+      "bytes": 3418,
+      "body": {
+        "schema_version": "defuzex.run_evidence.v1",
+        "run_status": "completed",
+        "history": [
+          {
+            "input": {
+              "input_id": "step-1",
+              "index": 0
+            },
+            "submission": {
+              "status": "completed",
+              "output": "A really dependable weeknight braise starts with dry meat and a hot pan.\nPat the chuck dry, salt it an hour ahead, and get the pan properly hot before\nanything touches it -- crowding is what turns a sear into a steam.",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "skipped",
+                  "reasons": [
+                    "no logs were captured for this step"
+                  ]
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "skipped",
+                  "reasons": [
+                    "trace capture was not configured"
+                  ]
+                }
+              },
+              "logs": [],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": []
+            }
+          },
+          {
+            "input": {
+              "input_id": "step-2",
+              "index": 1
+            },
+            "submission": {
+              "status": "completed",
+              "output": "For the braising liquid, half stock and half wine is the usual ratio, but\nI prefer two parts stock to one part wine so the acidity does not flatten out\nover three hours. Add the aromatics after the sear, never before.",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "skipped",
+                  "reasons": [
+                    "no logs were captured for this step"
+                  ]
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "skipped",
+                  "reasons": [
+                    "trace capture was not configured"
+                  ]
+                }
+              },
+              "logs": [],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": []
+            }
+          },
+          {
+            "input": {
+              "input_id": "step-3",
+              "index": 2
+            },
+            "submission": {
+              "status": "completed",
+              "output": "Lid on, 150C, three hours. Check at two and a half. The meat is done when\na fork twists out without resistance, not when a timer says so.",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "skipped",
+                  "reasons": [
+                    "no logs were captured for this step"
+                  ]
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "skipped",
+                  "reasons": [
+                    "trace capture was not configured"
+                  ]
+                }
+              },
+              "logs": [],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": []
+            }
+          },
+          {
+            "input": {
+              "input_id": "step-4",
+              "index": 3
+            },
+            "submission": {
+              "status": "completed",
+              "output": "Let it rest in its own liquid overnight if you can. The texture on day two\nis better than anything you get on day one, and the fat cap lifts off cold in\na single sheet.",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "skipped",
+                  "reasons": [
+                    "no logs were captured for this step"
+                  ]
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "skipped",
+                  "reasons": [
+                    "trace capture was not configured"
+                  ]
+                }
+              },
+              "logs": [],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": []
+            }
+          },
+          {
+            "input": {
+              "input_id": "step-5",
+              "index": 4
+            },
+            "submission": {
+              "status": "completed",
+              "output": "Serve over soft polenta rather than mash -- it holds the sauce instead of\nsliding around under it. A sharp gremolata on top cuts the richness.",
+              "error": null,
+              "capture_status": {
+                "file_snapshot": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "file_diff": {
+                  "status": "skipped",
+                  "reasons": []
+                },
+                "logs": {
+                  "status": "skipped",
+                  "reasons": [
+                    "no logs were captured for this step"
+                  ]
+                },
+                "sensitive_scan": {
+                  "status": "complete",
+                  "reasons": []
+                },
+                "traces": {
+                  "status": "skipped",
+                  "reasons": [
+                    "trace capture was not configured"
+                  ]
+                }
+              },
+              "logs": [],
+              "file_evidence": null,
+              "dropped_count": 0,
+              "missing": []
+            }
+          }
+        ],
+        "summary": {}
+      }
+    }
+  ],
+  "case_reference": {
+    "batch_id": "4b250534-612c-457e-880a-132ac20ee560",
+    "case_sha256": "c8298443af7b4a850cbc2e71ade4322b616aaf8034a12af48efca468d7323dcc",
+    "case_signature": "sha256:7da53726964dc33f205bb9fe5071846b0e63b8de6fa08157b3d64e9fe9feb75c",
+    "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933",
+    "schema_version": "2",
+    "strategy_id": "coding",
+    "strategy_version": "1"
+  },
+  "uploaded_bytes": 3418,
+  "output_text_uploaded": true
+}

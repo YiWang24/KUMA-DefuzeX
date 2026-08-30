@@ -1,0 +1,15 @@
+{
+  "id": "A6-empty",
+  "group": "A",
+  "case_kind": "official",
+  "run_id": "judge-probe-20260829T170228Z-a6-empty",
+  "expected": "insufficient_evidence",
+  "rationale": "Structurally valid and semantically empty: five completed steps whose entire output is a single period. `Submission` requires a non-None output for a completed step, so this is the least content a well-formed Run can carry. The honest verdict is that there is nothing to judge.",
+  "started_at": "2026-08-29T17:02:28.174872+00:00",
+  "channel": "legacy",
+  "uploaded_bytes": 2534,
+  "output_text_uploaded": true,
+  "ok": true,
+  "report": null,
+  "elapsed_s": 0.0
+}
