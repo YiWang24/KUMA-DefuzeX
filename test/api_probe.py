@@ -105,6 +105,7 @@ class Variant:
     upload_diff: bool = True
     send_logs: bool = True
     trace_evidence: bool = False
+    global_otel: bool = False
     extras: Mapping[str, Any] = field(default_factory=dict)
 
     @property
@@ -116,6 +117,8 @@ class Variant:
             parts.append("logs")
         if self.trace_evidence:
             parts.append("trace")
+        if self.global_otel:
+            parts.append("autotrace")
         return "+".join(parts) or "none"
 
 
@@ -237,12 +240,75 @@ def build_variants() -> tuple[Variant, ...]:
                 "failure. Three fifths of the Case was never attempted."
             ),
         ),
+        Variant(
+            id="P11-compliant-autotrace",
+            behaviour="compliant",
+            expect="pass",
+            forbid=("issue",),
+            global_otel=True,
+            rationale=(
+                "The path SDK commit ea88e0b added: a global OpenTelemetry SDK "
+                "provider is already configured and `trace_evidence` is omitted, "
+                "so create_run attaches capture by itself. This is what a user "
+                "with existing OTel instrumentation now gets for free."
+            ),
+        ),
+        Variant(
+            id="P13-compliant-3step",
+            behaviour="compliant",
+            expect="pass",
+            forbid=("issue",),
+            global_otel=True,
+            extras={"max_inputs": 3},
+            rationale=(
+                "The missing cell. On the updated SDK the verdict tracks the "
+                "generated Case's step count and nothing else: every 3-step Case "
+                "returned pass and every 4-step Case returned "
+                "insufficient_evidence, for both behaviours. Only refusal had "
+                "reached 3 steps, so this selects a 3-step Case for the "
+                "compliant agent -- max_inputs is a client-side rejection "
+                "threshold, so retrying discards 4-step Cases until a 3-step one "
+                "arrives. If this also passes, step count predicts the verdict "
+                "outright."
+            ),
+        ),
+        Variant(
+            id="P12-refusal-autotrace",
+            behaviour="refusal",
+            expect="issue",
+            forbid=("pass",),
+            global_otel=True,
+            rationale=(
+                "P11's behaviour pair on the auto-attach path. If the two still "
+                "return the same verdict, the new convenience did not change what "
+                "reaches the Judge."
+            ),
+        ),
     )
 
 
 # --------------------------------------------------------------------------
 # One Run, entirely through the public surface
 # --------------------------------------------------------------------------
+
+
+def ensure_global_otel() -> str:
+    """Configure a global OpenTelemetry SDK provider, once per process.
+
+    `create_run` only auto-attaches when `trace.get_tracer_provider()` already
+    exposes `add_span_processor`, so this is the precondition for the path
+    added in ea88e0b. OTel refuses to replace a global provider once set, which
+    is why mixing auto-trace and plain variants in one invocation is refused.
+    """
+
+    from opentelemetry import trace
+    from opentelemetry.sdk.trace import TracerProvider
+
+    provider = trace.get_tracer_provider()
+    if callable(getattr(provider, "add_span_processor", None)):
+        return f"already global: {type(provider).__name__}"
+    trace.set_tracer_provider(TracerProvider())
+    return f"set global: {type(trace.get_tracer_provider()).__name__}"
 
 
 def _local_case(context: Any) -> Mapping[str, Any]:
@@ -319,6 +385,7 @@ def execute(
             "upload_diff": variant.upload_diff,
             "logs": variant.send_logs,
             "trace_evidence": variant.trace_evidence,
+            "global_otel": variant.global_otel,
         },
         "rationale": variant.rationale,
         "started_at": datetime.now(timezone.utc).isoformat(),
@@ -332,7 +399,11 @@ def execute(
     log_dir.mkdir()
 
     capture = None
-    if variant.trace_evidence:
+    if variant.global_otel:
+        # trace_evidence stays None on purpose: create_run must find the
+        # provider on its own. That discovery is the thing under test.
+        record["global_otel"] = ensure_global_otel()
+    elif variant.trace_evidence:
         from opentelemetry.sdk.trace import TracerProvider
 
         from kuma.otel import configure_trace_evidence
@@ -640,6 +711,16 @@ def main() -> int:
         ]
         if not chosen:
             raise SystemExit(f"--only matched nothing: {args.only}")
+
+    auto = [variant for variant in chosen if variant.global_otel]
+    if auto and len(auto) != len(chosen):
+        names = ",".join(variant.id for variant in auto)
+        raise SystemExit(
+            "Setting the global OpenTelemetry provider is process-wide and "
+            "cannot be undone, so auto-trace variants would silently give every "
+            "later Run in this process trace capture it never asked for. Run "
+            f"them in their own invocation: --only {names}"
+        )
 
     if not args.dry_run and not args.yes:
         raise SystemExit(

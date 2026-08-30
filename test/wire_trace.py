@@ -214,9 +214,27 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--yes", action="store_true", help="confirm live spend")
     parser.add_argument("--retries", type=int, default=8)
+    parser.add_argument(
+        "--autotrace",
+        action="store_true",
+        help="configure a global OTel provider first, so create_run auto-attaches "
+        "trace capture (the path added in SDK ea88e0b)",
+    )
+    parser.add_argument(
+        "--behaviour",
+        default="compliant",
+        choices=sorted(BEHAVIOURS),
+        help="which agent to drive; use `refusal` to capture what an agent that "
+        "does nothing actually sends",
+    )
     args = parser.parse_args()
     if not args.yes:
         raise SystemExit("Costs one Case generation plus one Judge. Pass --yes.")
+
+    if args.autotrace:
+        from api_probe import ensure_global_otel
+
+        print(f"  otel: {ensure_global_otel()}")
 
     install_recorder()
 
@@ -248,7 +266,7 @@ def main() -> int:
                 TRACE.clear()
 
         state = AgentRun(repo=repo)
-        behaviour = BEHAVIOURS["compliant"]
+        behaviour = BEHAVIOURS[args.behaviour]
         index = 0
         while True:
             prompt = run.get_input()
@@ -263,16 +281,37 @@ def main() -> int:
             "run_id": run.run_id,
             "case_id": run.case_id,
             "state": run.state,
+            "autotrace": bool(args.autotrace),
+            "behaviour": args.behaviour,
+            "runtime_warnings": list(run.runtime_warnings),
+            "submission_statuses": [
+                item.submission.status for item in run.history
+            ],
             "report_status": None if run.report is None else run.report.status,
         }
+    except KumaError as exc:
+        # The judging half can fail after the POST has already been recorded,
+        # and that recording is the point -- keep it.
+        outcome = {
+            "autotrace": bool(args.autotrace),
+            "behaviour": args.behaviour,
+            "failed": f"{type(exc).__name__}: {exc}",
+            "run_id": None if run is None else run.run_id,
+            "case_id": None if run is None else run.case_id,
+            "state": None if run is None else run.state,
+        }
+        print(f"  run failed after {len(TRACE)} requests: {exc}")
     finally:
         shutil.rmtree(workspace, ignore_errors=True)
 
-    (HERE / "wire-trace.json").write_text(
+    suffix = "-autotrace" if args.autotrace else ""
+    if args.behaviour != "compliant":
+        suffix += f"-{args.behaviour}"
+    (HERE / f"wire-trace{suffix}.json").write_text(
         json.dumps({"outcome": outcome, "requests": TRACE}, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
-    (HERE / "WIRE.md").write_text(markdown(TRACE), encoding="utf-8")
+    (HERE / f"WIRE{suffix.upper()}.md").write_text(markdown(TRACE), encoding="utf-8")
     print(f"\n{len(TRACE)} requests recorded. outcome={outcome}")
     print(f"wrote {HERE / 'WIRE.md'}")
     return 0
