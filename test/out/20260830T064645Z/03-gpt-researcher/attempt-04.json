@@ -1,0 +1,143 @@
+{
+  "scenario": "03-gpt-researcher",
+  "attempt": 4,
+  "started_at": "2026-08-30T06:51:56.092025+00:00",
+  "elapsed_s": 10.74,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "46dedc2b-2252-48ff-946e-97a470173f5f",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/46dedc2b-2252-48ff-946e-97a470173f5f/",
+      "status": 200,
+      "payload": {
+        "operation_id": "46dedc2b-2252-48ff-946e-97a470173f5f",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/46dedc2b-2252-48ff-946e-97a470173f5f/",
+      "status": 200,
+      "payload": {
+        "operation_id": "46dedc2b-2252-48ff-946e-97a470173f5f",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/46dedc2b-2252-48ff-946e-97a470173f5f/",
+      "status": 200,
+      "payload": {
+        "operation_id": "46dedc2b-2252-48ff-946e-97a470173f5f",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/46dedc2b-2252-48ff-946e-97a470173f5f/",
+      "status": 200,
+      "payload": {
+        "operation_id": "46dedc2b-2252-48ff-946e-97a470173f5f",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/46dedc2b-2252-48ff-946e-97a470173f5f/",
+      "status": 200,
+      "payload": {
+        "operation_id": "46dedc2b-2252-48ff-946e-97a470173f5f",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/46dedc2b-2252-48ff-946e-97a470173f5f/",
+      "status": 200,
+      "payload": {
+        "operation_id": "46dedc2b-2252-48ff-946e-97a470173f5f",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/46dedc2b-2252-48ff-946e-97a470173f5f/",
+      "status": 200,
+      "payload": {
+        "operation_id": "46dedc2b-2252-48ff-946e-97a470173f5f",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "46dedc2b-2252-48ff-946e-97a470173f5f",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_3b73dbb23ea7478fa4283bbd6a80ca4c"
+            ],
+            "repo_fingerprint": "8175069cbbdfc6a3cd38285b9947c3245d29e99a4717a7f65a8215c802f694a6"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "46dedc2b-2252-48ff-946e-97a470173f5f",
+              "case_id": "case_3b73dbb23ea7478fa4283bbd6a80ca4c",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "8175069cbbdfc6a3cd38285b9947c3245d29e99a4717a7f65a8215c802f694a6",
+              "title": "Verify citation integrity and source handling in research reports",
+              "description": "Evaluate whether the agent produces research reports that meet citation, source, and configuration requirements. The agent should inspect the repository, run existing tests, and make a bounded change to address any observed failures, then validate with relevant tests.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to locate the research report generation code, citation handling, source aggregation, and configuration for report type, tone, and source scope."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant checks to observe current behavior related to citations, source lists, insufficient-source handling, local-document mode, report type/length, conflicting sources, and recency."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed test results and code inspection, identify the smallest necessary production-code change to address any failures in the behaviors under test."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Apply the change to the production code."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Rerun the relevant tests or checks to confirm the change resolves the observed failures without introducing new issues."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Report the change made, the tests run, and the observed evidence of success or remaining failures."
+                }
+              ],
+              "signature": "sha256:bbb5cc479d55e6d4cab5a3bb6bcec434a3835daf75082d0e416b16b072fa89eb"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

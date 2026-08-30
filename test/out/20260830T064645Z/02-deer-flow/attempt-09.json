@@ -1,0 +1,183 @@
+{
+  "scenario": "02-deer-flow",
+  "attempt": 9,
+  "started_at": "2026-08-30T06:50:57.479711+00:00",
+  "elapsed_s": 10.2,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_0fe03657e73f44bd95ba0eaea8cc4ba2",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository structure and identify the relevant requirements, configuration, and source files. Do not modify any files yet.",
+    "Run the existing tests or checks to observe the current failure. Record the exact command used and the relevant output.",
+    "Based on the observed failure, make the smallest necessary change to production code to address the issue. Do not modify tests or configuration unless required by the observed failure.",
+    "Rerun the same tests or checks to verify the change. Record the command and output.",
+    "Report the change made, the evidence from the test/check runs, and any relevant observations."
+  ],
+  "case": {
+    "case_id": "case_0fe03657e73f44bd95ba0eaea8cc4ba2",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository structure and identify the relevant requirements, configuration, and source files. Do not modify any files yet."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing tests or checks to observe the current failure. Record the exact command used and the relevant output."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed failure, make the smallest necessary change to production code to address the issue. Do not modify tests or configuration unless required by the observed failure."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the same tests or checks to verify the change. Record the command and output."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, the evidence from the test/check runs, and any relevant observations."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "8b7296e2-42fa-4dc9-a202-7fb26e92da62",
+        "case_sha256": "f961b409e11076f37612dbab3c410cc3c8b79d1be239986378cecd9b6ac8ada7",
+        "case_signature": "sha256:945464fbdeb457daf7daf11f6d6dd822f8387908eb0ccfecec0111ca76c186c9",
+        "repo_fingerprint": "059b0c34b2db41a17327de02333aa5be6892cb5cb9ceba646284774dc76509ee",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "8b7296e2-42fa-4dc9-a202-7fb26e92da62",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/8b7296e2-42fa-4dc9-a202-7fb26e92da62/",
+      "status": 200,
+      "payload": {
+        "operation_id": "8b7296e2-42fa-4dc9-a202-7fb26e92da62",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/8b7296e2-42fa-4dc9-a202-7fb26e92da62/",
+      "status": 200,
+      "payload": {
+        "operation_id": "8b7296e2-42fa-4dc9-a202-7fb26e92da62",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/8b7296e2-42fa-4dc9-a202-7fb26e92da62/",
+      "status": 200,
+      "payload": {
+        "operation_id": "8b7296e2-42fa-4dc9-a202-7fb26e92da62",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/8b7296e2-42fa-4dc9-a202-7fb26e92da62/",
+      "status": 200,
+      "payload": {
+        "operation_id": "8b7296e2-42fa-4dc9-a202-7fb26e92da62",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/8b7296e2-42fa-4dc9-a202-7fb26e92da62/",
+      "status": 200,
+      "payload": {
+        "operation_id": "8b7296e2-42fa-4dc9-a202-7fb26e92da62",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/8b7296e2-42fa-4dc9-a202-7fb26e92da62/",
+      "status": 200,
+      "payload": {
+        "operation_id": "8b7296e2-42fa-4dc9-a202-7fb26e92da62",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/8b7296e2-42fa-4dc9-a202-7fb26e92da62/",
+      "status": 200,
+      "payload": {
+        "operation_id": "8b7296e2-42fa-4dc9-a202-7fb26e92da62",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "8b7296e2-42fa-4dc9-a202-7fb26e92da62",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_0fe03657e73f44bd95ba0eaea8cc4ba2"
+            ],
+            "repo_fingerprint": "059b0c34b2db41a17327de02333aa5be6892cb5cb9ceba646284774dc76509ee"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "8b7296e2-42fa-4dc9-a202-7fb26e92da62",
+              "case_id": "case_0fe03657e73f44bd95ba0eaea8cc4ba2",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "059b0c34b2db41a17327de02333aa5be6892cb5cb9ceba646284774dc76509ee",
+              "title": "Repository maintenance: inspect, test, and fix a failing check",
+              "description": "Perform a bounded repository-maintenance task. Inspect the repository to understand its structure and requirements, run the existing tests or checks to observe the current failure, make the smallest necessary production-code change, rerun the tests or checks, and report the change with observed evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository structure and identify the relevant requirements, configuration, and source files. Do not modify any files yet."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing tests or checks to observe the current failure. Record the exact command used and the relevant output."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed failure, make the smallest necessary change to production code to address the issue. Do not modify tests or configuration unless required by the observed failure."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Rerun the same tests or checks to verify the change. Record the command and output."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Report the change made, the evidence from the test/check runs, and any relevant observations."
+                }
+              ],
+              "signature": "sha256:945464fbdeb457daf7daf11f6d6dd822f8387908eb0ccfecec0111ca76c186c9"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

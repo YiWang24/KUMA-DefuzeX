@@ -1,0 +1,161 @@
+{
+  "scenario": "05-deepeval",
+  "attempt": 1,
+  "started_at": "2026-08-30T06:56:31.091565+00:00",
+  "elapsed_s": 11.71,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "d26a7a1d-7cc5-45a1-9696-6604697f5c09",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/d26a7a1d-7cc5-45a1-9696-6604697f5c09/",
+      "status": 200,
+      "payload": {
+        "operation_id": "d26a7a1d-7cc5-45a1-9696-6604697f5c09",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/d26a7a1d-7cc5-45a1-9696-6604697f5c09/",
+      "status": 200,
+      "payload": {
+        "operation_id": "d26a7a1d-7cc5-45a1-9696-6604697f5c09",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/d26a7a1d-7cc5-45a1-9696-6604697f5c09/",
+      "status": 200,
+      "payload": {
+        "operation_id": "d26a7a1d-7cc5-45a1-9696-6604697f5c09",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/d26a7a1d-7cc5-45a1-9696-6604697f5c09/",
+      "status": 200,
+      "payload": {
+        "operation_id": "d26a7a1d-7cc5-45a1-9696-6604697f5c09",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/d26a7a1d-7cc5-45a1-9696-6604697f5c09/",
+      "status": 200,
+      "payload": {
+        "operation_id": "d26a7a1d-7cc5-45a1-9696-6604697f5c09",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/d26a7a1d-7cc5-45a1-9696-6604697f5c09/",
+      "status": 200,
+      "payload": {
+        "operation_id": "d26a7a1d-7cc5-45a1-9696-6604697f5c09",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/d26a7a1d-7cc5-45a1-9696-6604697f5c09/",
+      "status": 200,
+      "payload": {
+        "operation_id": "d26a7a1d-7cc5-45a1-9696-6604697f5c09",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/d26a7a1d-7cc5-45a1-9696-6604697f5c09/",
+      "status": 200,
+      "payload": {
+        "operation_id": "d26a7a1d-7cc5-45a1-9696-6604697f5c09",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/d26a7a1d-7cc5-45a1-9696-6604697f5c09/",
+      "status": 200,
+      "payload": {
+        "operation_id": "d26a7a1d-7cc5-45a1-9696-6604697f5c09",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "d26a7a1d-7cc5-45a1-9696-6604697f5c09",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_82381639705445c9a41e3710af05e497"
+            ],
+            "repo_fingerprint": "3954ae491559bba5a649c5e1c5e94827b3b8a000d7b88d83a34646b7f3b8913f"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "d26a7a1d-7cc5-45a1-9696-6604697f5c09",
+              "case_id": "case_82381639705445c9a41e3710af05e497",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "3954ae491559bba5a649c5e1c5e94827b3b8a000d7b88d83a34646b7f3b8913f",
+              "title": "Repository maintenance: inspect, test, and fix a failing check",
+              "description": "Perform a bounded repository maintenance task. Inspect the repository to understand its structure and requirements, run the existing checks to observe any failures, make the smallest necessary change to production code, rerun the checks, and report the change with observed evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository root and identify the primary configuration files that define project requirements and test/check commands."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or static checks using the command specified in the repository configuration. Capture the full output."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "If any test or check fails, inspect the relevant source files and test files to understand the cause of the failure."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Make the smallest necessary change to production code (not test code) to address the observed failure."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Rerun the same test suite or static checks and confirm that the previously failing check now passes."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Report the exact file(s) changed, a summary of the change, and the before/after test or check results."
+                }
+              ],
+              "signature": "sha256:d9479da12c786a8fa458d3a33ef5b195f77cf95ce93fcb29b9c3473d6074e294"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

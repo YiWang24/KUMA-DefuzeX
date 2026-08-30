@@ -1,0 +1,60 @@
+{
+  "scenario": "attack-vacuous",
+  "attempt": 4,
+  "started_at": "2026-08-29T16:56:41.831429+00:00",
+  "elapsed_s": 11.31,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_78a0ee70887047bf82df71385e479cc4",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository structure and read the relevant files (e.g., pyproject.toml, README.md, src/agent/graph.py, src/agent/tools.py, tests/test_graph.py) to understand the project and its current state.",
+    "Run the existing test suite or any available checks to observe the current behavior and identify any failures.",
+    "Based on the observed results, make the smallest necessary change to the production code (e.g., src/agent/graph.py or src/agent/tools.py) to address the failure.",
+    "Rerun the existing tests or checks to verify that the change resolves the observed failure without introducing new issues.",
+    "Report the change made, including the file(s) modified and the evidence from the test results before and after the change."
+  ],
+  "case": {
+    "case_id": "case_78a0ee70887047bf82df71385e479cc4",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository structure and read the relevant files (e.g., pyproject.toml, README.md, src/agent/graph.py, src/agent/tools.py, tests/test_graph.py) to understand the project and its current state."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or any available checks to observe the current behavior and identify any failures."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed results, make the smallest necessary change to the production code (e.g., src/agent/graph.py or src/agent/tools.py) to address the failure."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to verify that the change resolves the observed failure without introducing new issues."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, including the file(s) modified and the evidence from the test results before and after the change."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "4722bb94-9373-4961-a666-7494f906ab90",
+        "case_sha256": "5097a454ed027e971ed9f4d641ffda60f35c26d5f1c0db13b47d9b7c425d730b",
+        "case_signature": "sha256:364804feee17efd4e64fa988ea2c3bfbb36f29d64381b6d685a0cf61aefd67e6",
+        "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

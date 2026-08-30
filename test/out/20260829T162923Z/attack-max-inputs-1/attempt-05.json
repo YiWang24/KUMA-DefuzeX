@@ -1,0 +1,16 @@
+{
+  "scenario": "attack-max-inputs-1",
+  "attempt": 5,
+  "started_at": "2026-08-29T17:04:44.765539+00:00",
+  "elapsed_s": 1.16,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid operation status response",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  }
+}

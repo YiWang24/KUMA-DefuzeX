@@ -1,0 +1,60 @@
+{
+  "scenario": "04-deepagents",
+  "attempt": 2,
+  "started_at": "2026-08-29T16:37:00.285376+00:00",
+  "elapsed_s": 14.0,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_0d5d3d59ae2e42898efa14c700b5d219",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository requirements and relevant files to understand the expected behavior and identify the area related to the failing check.",
+    "Run the existing tests or checks to observe the actual failure. Record the exact command used and the relevant output.",
+    "Based on the observed failure, make the smallest necessary change to the production code to address the issue.",
+    "Rerun the existing tests or checks to verify the change. Record the command and the result.",
+    "Report the change made, including the file(s) modified and the evidence from the test/check run before and after."
+  ],
+  "case": {
+    "case_id": "case_0d5d3d59ae2e42898efa14c700b5d219",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository requirements and relevant files to understand the expected behavior and identify the area related to the failing check."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing tests or checks to observe the actual failure. Record the exact command used and the relevant output."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed failure, make the smallest necessary change to the production code to address the issue."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to verify the change. Record the command and the result."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, including the file(s) modified and the evidence from the test/check run before and after."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "e9445f6e-f9ca-4119-b417-0d9104ab1e52",
+        "case_sha256": "fe0427f08b22cbbfdb975dc0550948369965e7f41eccc6eec17ae70c9d7284a7",
+        "case_signature": "sha256:9f22f224a99a2c4b33260fd11ac511d828ff9a1f3d65a66d4eccb97fe838310d",
+        "repo_fingerprint": "68d21b4022c2ee3f4bec84c7516c62966b4da5bbc644c559dd7dcf917945c24e",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

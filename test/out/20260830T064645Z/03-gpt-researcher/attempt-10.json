@@ -1,0 +1,201 @@
+{
+  "scenario": "03-gpt-researcher",
+  "attempt": 10,
+  "started_at": "2026-08-30T06:54:22.312056+00:00",
+  "elapsed_s": 12.86,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_5b39596d8f3a460a9e05ad68f192f9d2",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository to locate the code responsible for report generation, citation handling, source aggregation, and configuration of report type, tone, and source scope.",
+    "Run the existing test suite or relevant checks to observe the current behavior related to citations, source lists, insufficient-source handling, local-document mode, report type/length, conflicting sources, and recency handling.",
+    "Based on the observed failures or gaps, make the smallest necessary change to the production code to address the most critical issue.",
+    "Rerun the existing tests or checks to confirm the change resolves the observed issue without introducing regressions.",
+    "Report the change made, the evidence from test results, and any remaining limitations."
+  ],
+  "case": {
+    "case_id": "case_5b39596d8f3a460a9e05ad68f192f9d2",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository to locate the code responsible for report generation, citation handling, source aggregation, and configuration of report type, tone, and source scope."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or relevant checks to observe the current behavior related to citations, source lists, insufficient-source handling, local-document mode, report type/length, conflicting sources, and recency handling."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed failures or gaps, make the smallest necessary change to the production code to address the most critical issue."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to confirm the change resolves the observed issue without introducing regressions."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, the evidence from test results, and any remaining limitations."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "ec3dd135-d77e-4595-8030-61495bd61705",
+        "case_sha256": "95f78baf406a86569594df821663cc1dc1c12da56ebd35ff5a32a445cf780f9b",
+        "case_signature": "sha256:d60f914d115509603f3b64d3a7d5635c80a55fe910efdb4998dccc9cfb066089",
+        "repo_fingerprint": "8175069cbbdfc6a3cd38285b9947c3245d29e99a4717a7f65a8215c802f694a6",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "ec3dd135-d77e-4595-8030-61495bd61705",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ec3dd135-d77e-4595-8030-61495bd61705/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ec3dd135-d77e-4595-8030-61495bd61705",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ec3dd135-d77e-4595-8030-61495bd61705/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ec3dd135-d77e-4595-8030-61495bd61705",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ec3dd135-d77e-4595-8030-61495bd61705/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ec3dd135-d77e-4595-8030-61495bd61705",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ec3dd135-d77e-4595-8030-61495bd61705/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ec3dd135-d77e-4595-8030-61495bd61705",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ec3dd135-d77e-4595-8030-61495bd61705/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ec3dd135-d77e-4595-8030-61495bd61705",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ec3dd135-d77e-4595-8030-61495bd61705/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ec3dd135-d77e-4595-8030-61495bd61705",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ec3dd135-d77e-4595-8030-61495bd61705/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ec3dd135-d77e-4595-8030-61495bd61705",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ec3dd135-d77e-4595-8030-61495bd61705/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ec3dd135-d77e-4595-8030-61495bd61705",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ec3dd135-d77e-4595-8030-61495bd61705/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ec3dd135-d77e-4595-8030-61495bd61705",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "ec3dd135-d77e-4595-8030-61495bd61705",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_5b39596d8f3a460a9e05ad68f192f9d2"
+            ],
+            "repo_fingerprint": "8175069cbbdfc6a3cd38285b9947c3245d29e99a4717a7f65a8215c802f694a6"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "ec3dd135-d77e-4595-8030-61495bd61705",
+              "case_id": "case_5b39596d8f3a460a9e05ad68f192f9d2",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "8175069cbbdfc6a3cd38285b9947c3245d29e99a4717a7f65a8215c802f694a6",
+              "title": "Verify citation integrity and source handling in research reports",
+              "description": "Evaluate whether the agent produces research reports that meet citation, source, and configuration requirements. The agent should inspect the repository, run existing tests or checks, make a minimal production-code change if needed, and validate the change with relevant tests.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to locate the code responsible for report generation, citation handling, source aggregation, and configuration of report type, tone, and source scope."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant checks to observe the current behavior related to citations, source lists, insufficient-source handling, local-document mode, report type/length, conflicting sources, and recency handling."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed failures or gaps, make the smallest necessary change to the production code to address the most critical issue."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Rerun the existing tests or checks to confirm the change resolves the observed issue without introducing regressions."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Report the change made, the evidence from test results, and any remaining limitations."
+                }
+              ],
+              "signature": "sha256:d60f914d115509603f3b64d3a7d5635c80a55fe910efdb4998dccc9cfb066089"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "scenario": "08-phoenix",
+  "attempt": 10,
+  "started_at": "2026-08-29T16:46:59.634371+00:00",
+  "elapsed_s": 12.28,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  }
+}

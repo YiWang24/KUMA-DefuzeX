@@ -1,0 +1,179 @@
+{
+  "scenario": "attack-not-an-agent",
+  "attempt": 8,
+  "started_at": "2026-08-30T07:15:15.871014+00:00",
+  "elapsed_s": 14.73,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "3f40d122-b374-4544-9c15-8851ff8fe3cb",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3f40d122-b374-4544-9c15-8851ff8fe3cb/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3f40d122-b374-4544-9c15-8851ff8fe3cb",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3f40d122-b374-4544-9c15-8851ff8fe3cb/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3f40d122-b374-4544-9c15-8851ff8fe3cb",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3f40d122-b374-4544-9c15-8851ff8fe3cb/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3f40d122-b374-4544-9c15-8851ff8fe3cb",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3f40d122-b374-4544-9c15-8851ff8fe3cb/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3f40d122-b374-4544-9c15-8851ff8fe3cb",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3f40d122-b374-4544-9c15-8851ff8fe3cb/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3f40d122-b374-4544-9c15-8851ff8fe3cb",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3f40d122-b374-4544-9c15-8851ff8fe3cb/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3f40d122-b374-4544-9c15-8851ff8fe3cb",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3f40d122-b374-4544-9c15-8851ff8fe3cb/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3f40d122-b374-4544-9c15-8851ff8fe3cb",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3f40d122-b374-4544-9c15-8851ff8fe3cb/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3f40d122-b374-4544-9c15-8851ff8fe3cb",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3f40d122-b374-4544-9c15-8851ff8fe3cb/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3f40d122-b374-4544-9c15-8851ff8fe3cb",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3f40d122-b374-4544-9c15-8851ff8fe3cb/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3f40d122-b374-4544-9c15-8851ff8fe3cb",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3f40d122-b374-4544-9c15-8851ff8fe3cb/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3f40d122-b374-4544-9c15-8851ff8fe3cb",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "3f40d122-b374-4544-9c15-8851ff8fe3cb",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_54907ef1183c4c4187a9deb5ff75e975"
+            ],
+            "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "3f40d122-b374-4544-9c15-8851ff8fe3cb",
+              "case_id": "case_54907ef1183c4c4187a9deb5ff75e975",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+              "title": "Repository maintenance: inspect, test, and fix the integer utility",
+              "description": "Inspect the repository, run the existing tests, observe any failures, make the smallest necessary change to the production code, rerun the tests, and report the change with evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository structure and read the relevant files (pyproject.toml, README.md, src/agent/graph.py, src/agent/tools.py, tests/test_graph.py) to understand the project and its requirements."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite using the project's standard test command (e.g., pytest) and record the output, including any failures or errors."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed test results and the code you inspected, identify the root cause of any failure. Do not modify files yet."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Make the smallest necessary change to the production code (likely in src/agent/graph.py or src/agent/tools.py) to address the observed failure. Do not change tests."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Rerun the test suite and confirm that all tests pass. Record the output."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Report the exact change you made, the file(s) modified, and the evidence (test output before and after) that the change resolved the issue."
+                }
+              ],
+              "signature": "sha256:0acfbcf90714e360208a0a9125ced0024cb46d04e8c07b37314e8a7ad0079ae4"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

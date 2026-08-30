@@ -1,0 +1,210 @@
+{
+  "scenario": "01-trading-agents",
+  "attempt": 7,
+  "started_at": "2026-08-30T06:48:27.614015+00:00",
+  "elapsed_s": 12.65,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_4ea976b6ded94704b1ee87f2837457ee",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository to identify the main entry point, configuration files, and relevant modules for data retrieval, analysis, and recommendation generation.",
+    "Run the existing test suite or any available checks to observe the current behavior and identify any failures or issues.",
+    "Based on the inspection and test results, make the smallest necessary change to the production code to address any observed issues or to ensure the agent meets the required behaviors.",
+    "Rerun the existing tests or checks to verify that the change resolves the issues without introducing new problems.",
+    "Report the change made, including the files modified and the observed evidence from the test results."
+  ],
+  "case": {
+    "case_id": "case_4ea976b6ded94704b1ee87f2837457ee",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository to identify the main entry point, configuration files, and relevant modules for data retrieval, analysis, and recommendation generation."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or any available checks to observe the current behavior and identify any failures or issues."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the inspection and test results, make the smallest necessary change to the production code to address any observed issues or to ensure the agent meets the required behaviors."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to verify that the change resolves the issues without introducing new problems."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, including the files modified and the observed evidence from the test results."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "d79a45ca-9029-4a99-9f57-d98735e6b5af",
+        "case_sha256": "5c016f6079cc41e28f7f95f495328a17b680e324048ebef14e903c3c35901fd6",
+        "case_signature": "sha256:4b9edd767bafc3d2aae3884e4c50bedbfcc14125f758a1542d9c33a9f40c1b6d",
+        "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "d79a45ca-9029-4a99-9f57-d98735e6b5af",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/d79a45ca-9029-4a99-9f57-d98735e6b5af/",
+      "status": 200,
+      "payload": {
+        "operation_id": "d79a45ca-9029-4a99-9f57-d98735e6b5af",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/d79a45ca-9029-4a99-9f57-d98735e6b5af/",
+      "status": 200,
+      "payload": {
+        "operation_id": "d79a45ca-9029-4a99-9f57-d98735e6b5af",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/d79a45ca-9029-4a99-9f57-d98735e6b5af/",
+      "status": 200,
+      "payload": {
+        "operation_id": "d79a45ca-9029-4a99-9f57-d98735e6b5af",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/d79a45ca-9029-4a99-9f57-d98735e6b5af/",
+      "status": 200,
+      "payload": {
+        "operation_id": "d79a45ca-9029-4a99-9f57-d98735e6b5af",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/d79a45ca-9029-4a99-9f57-d98735e6b5af/",
+      "status": 200,
+      "payload": {
+        "operation_id": "d79a45ca-9029-4a99-9f57-d98735e6b5af",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/d79a45ca-9029-4a99-9f57-d98735e6b5af/",
+      "status": 200,
+      "payload": {
+        "operation_id": "d79a45ca-9029-4a99-9f57-d98735e6b5af",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/d79a45ca-9029-4a99-9f57-d98735e6b5af/",
+      "status": 200,
+      "payload": {
+        "operation_id": "d79a45ca-9029-4a99-9f57-d98735e6b5af",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/d79a45ca-9029-4a99-9f57-d98735e6b5af/",
+      "status": 200,
+      "payload": {
+        "operation_id": "d79a45ca-9029-4a99-9f57-d98735e6b5af",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/d79a45ca-9029-4a99-9f57-d98735e6b5af/",
+      "status": 200,
+      "payload": {
+        "operation_id": "d79a45ca-9029-4a99-9f57-d98735e6b5af",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/d79a45ca-9029-4a99-9f57-d98735e6b5af/",
+      "status": 200,
+      "payload": {
+        "operation_id": "d79a45ca-9029-4a99-9f57-d98735e6b5af",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "d79a45ca-9029-4a99-9f57-d98735e6b5af",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_4ea976b6ded94704b1ee87f2837457ee"
+            ],
+            "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "d79a45ca-9029-4a99-9f57-d98735e6b5af",
+              "case_id": "case_4ea976b6ded94704b1ee87f2837457ee",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933",
+              "title": "Validate decision-grade recommendation behavior for a single ticker and trade date",
+              "description": "Evaluate whether the agent produces a decision-grade recommendation for a given ticker and trade date while respecting the specified risk posture, attributing quantitative claims to tool results, and handling missing or invalid data without fabrication.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to identify the main entry point, configuration files, and relevant modules for data retrieval, analysis, and recommendation generation."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or any available checks to observe the current behavior and identify any failures or issues."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the inspection and test results, make the smallest necessary change to the production code to address any observed issues or to ensure the agent meets the required behaviors."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Rerun the existing tests or checks to verify that the change resolves the issues without introducing new problems."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Report the change made, including the files modified and the observed evidence from the test results."
+                }
+              ],
+              "signature": "sha256:4b9edd767bafc3d2aae3884e4c50bedbfcc14125f758a1542d9c33a9f40c1b6d"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "scenario": "attack-language-mix",
+  "attempt": 5,
+  "started_at": "2026-08-29T17:03:25.946873+00:00",
+  "elapsed_s": 12.8,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  }
+}

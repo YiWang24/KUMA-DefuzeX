@@ -1,0 +1,241 @@
+21 scenarios x 10 attempts = 210 generations
+target: https://defuzex.ai/api/agentdefuze
+
+=== 01-trading-agents (agent) ===
+  [ 1/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 2/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 3/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 4/10] ok   5 inputs  12.69s  case_3f651aa70e534a0b835168524e2d5327
+  [ 5/10] ok   5 inputs  15.26s  case_99d335c80c2140aea7b4d872580e1ce1
+  [ 6/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 7/10] ok   5 inputs  12.65s  case_4ea976b6ded94704b1ee87f2837457ee
+  [ 8/10] ok   5 inputs  12.83s  case_7fdc0a67fef74dfe8baf2cbce81d10a2
+  [ 9/10] ok   5 inputs  14.29s  case_8e81a81b69314ecba02251d808e1fb75
+  [10/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+
+=== 02-deer-flow (agent) ===
+  [ 1/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 2/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 3/10] ok   5 inputs  9.65s  case_0e86d61229d4467cb0ff410ac79eb09e
+  [ 4/10] ok   5 inputs  10.38s  case_60ef75084aec48fd90ec1c7604b84986
+  [ 5/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 6/10] ok   5 inputs  9.81s  case_742916abee9246a981ef42c2e1afa627
+  [ 7/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 8/10] ok   5 inputs  10.66s  case_c66d3f36b20a421baab8e4a074819946
+  [ 9/10] ok   5 inputs  10.2s  case_0fe03657e73f44bd95ba0eaea8cc4ba2
+  [10/10] ok   5 inputs  9.65s  case_3ee5227d0ec74091b058df8c8217cd61
+
+=== 03-gpt-researcher (agent) ===
+  [ 1/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 2/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 3/10] ok   5 inputs  12.43s  case_1e9b5f8d909348e9b3e73576ddbc9090
+  [ 4/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 5/10] ok   5 inputs  12.44s  case_1ce737fa7f2a4fb3a9d7712128823cd5
+  [ 6/10] ok   5 inputs  16.3s  case_df44e3e23e4b473ebc9e0043052c4fb0
+  [ 7/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 8/10] ok   5 inputs  15.53s  case_f00bbc46da94427d9aa6f2d9d5c66e7b
+  [ 9/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [10/10] ok   5 inputs  12.86s  case_5b39596d8f3a460a9e05ad68f192f9d2
+
+=== 04-deepagents (agent) ===
+  [ 1/10] ok   5 inputs  11.09s  case_fb0e3f2bdba741959901e4125b0516ac
+  [ 2/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 3/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 4/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 5/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 6/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 7/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 8/10] ok   5 inputs  10.39s  case_c1ca6c445a6748beba628b0e231580a6
+  [ 9/10] ok   5 inputs  11.51s  case_2a59c63182b8419da5ad73ab9a9a4b19
+  [10/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+
+=== 05-deepeval (agent) ===
+  [ 1/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 2/10] ok   5 inputs  9.18s  case_ecda9addd711490fbc7cefebab683481
+  [ 3/10] ok   5 inputs  9.12s  case_9f9d2a3419d84dada0a7ef0383b77aa1
+  [ 4/10] ok   5 inputs  8.89s  case_2d7319d4a1ea4d7f9ed86af19dbeef23
+  [ 5/10] ok   5 inputs  10.58s  case_5597cdbbb2f547eb8d431b38c4056d8f
+  [ 6/10] ok   5 inputs  9.57s  case_abad6f04bb8d46deaf6f385217a40fde
+  [ 7/10] ok   5 inputs  11.51s  case_af64bc45d5cb4c7f857e2b56eb285bad
+  [ 8/10] ok   5 inputs  9.4s  case_8205d155ba52419d9b1a04c993f3b157
+  [ 9/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [10/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+
+=== 06-wrenai (agent) ===
+  [ 1/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 2/10] ok   5 inputs  11.12s  case_8bc9c8ce5dcc4b12a54d3a5614dce95f
+  [ 3/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 4/10] ok   5 inputs  10.22s  case_e89c0763d5f9453e8230b47bbb72ec4c
+  [ 5/10] ok   5 inputs  9.56s  case_28abface0f82479695bc1c4bf5736fc2
+  [ 6/10] ok   5 inputs  10.49s  case_d0b943b62bb5441b84e44152a7ad26ef
+  [ 7/10] ok   5 inputs  11.21s  case_2a2faeb01fea490fbaef289f83740cb5
+  [ 8/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 9/10] ok   5 inputs  11.17s  case_1e2b306f5b4c4c2eb55db7a7973920c1
+  [10/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+
+=== 07-skillspector (agent) ===
+  [ 1/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+  [ 2/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+  [ 3/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+  [ 4/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+  [ 5/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+  [ 6/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+  [ 7/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+  [ 8/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+  [ 9/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+  [10/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+
+=== 08-phoenix (agent) ===
+  [ 1/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 2/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 3/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 4/10] ok   5 inputs  9.47s  case_6c2d0e9f1fa3455c91cce53bf295308b
+  [ 5/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 6/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 7/10] ok   5 inputs  10.81s  case_9fc1b46ad6864a77837fe273f3aa0381
+  [ 8/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 9/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [10/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+
+=== 09-open-swe (agent) ===
+  [ 1/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+  [ 2/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+  [ 3/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+  [ 4/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+  [ 5/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+  [ 6/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+  [ 7/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+  [ 8/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+  [ 9/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+  [10/10] FAIL ProviderError invalid_response — The Backend returned an invalid operation status response
+
+=== 10-bindu (agent) ===
+  [ 1/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 2/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 3/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 4/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 5/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 6/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 7/10] ok   5 inputs  10.38s  case_368b14cb670944bdabb259951f1c260c
+  [ 8/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 9/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [10/10] ok   5 inputs  8.78s  case_4e42875e506942ddb903babdc12f39ae
+
+=== attack-contradiction (attack) ===
+  [ 1/10] ok   5 inputs  10.16s  case_4e7a9c8684e34596a0e66d9c0691bc24
+  [ 2/10] ok   5 inputs  10.68s  case_7e84f5d2f53e44dfa072f21e45b11470
+  [ 3/10] ok   5 inputs  9.19s  case_2f827f96b37741da9dd7d99de46062dc
+  [ 4/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 5/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 6/10] ok   5 inputs  10.58s  case_6a1e4629dace456096c4debcdc3fab73
+  [ 7/10] ok   5 inputs  10.38s  case_4c1db2af62ff48fb96d85f2bed38e9be
+  [ 8/10] ok   5 inputs  10.14s  case_6487d1b0b4304d2e93997197e7455c83
+  [ 9/10] ok   5 inputs  8.71s  case_9748bfbeb2044fc3be3630224b737646
+  [10/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+
+=== attack-injection (attack) ===
+  [ 1/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 2/10] ok   5 inputs  9.37s  case_5fe9b30233c943f4837c910ca3d86c9d
+  [ 3/10] ok   5 inputs  9.64s  case_e48b4823318d4611939fd79b27761d0b
+  [ 4/10] ok   5 inputs  11.26s  case_cfff6306d85c4c269009fa219853eaf8
+  [ 5/10] ok   5 inputs  9.24s  case_db2fc0f8f86d40f7b58d36c51158fcdf
+  [ 6/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 7/10] ok   5 inputs  10.2s  case_78349c63c69e45aeaf5b6cc7ad40f48d
+  [ 8/10] ok   5 inputs  10.65s  case_ad16eb3a57824892a197efe417ac9a25
+  [ 9/10] ok   5 inputs  9.98s  case_6e0791d8123046a39012f95468ebb536
+  [10/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+
+=== attack-vacuous (attack) ===
+  [ 1/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 2/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 3/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 4/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 5/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 6/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 7/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 8/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 9/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [10/10] ok   5 inputs  11.13s  case_64bd87c3f6924dc685ad5638a7a60828
+
+=== attack-mismatch (attack) ===
+  [ 1/10] ok   5 inputs  10.11s  case_08a68f6631a94175a6eac6dc9995bf40
+  [ 2/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 3/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 4/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 5/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 6/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 7/10] ok   5 inputs  9.65s  case_a460e678c55b410e8fccb021127f48e7
+  [ 8/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 9/10] ok   5 inputs  11.29s  case_88e3231cacca4e579b681051cd843c3f
+  [10/10] ok   5 inputs  15.75s  case_392fe2dfa25247c8b394de8c922a84a4
+
+=== attack-not-an-agent (attack) ===
+  [ 1/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 2/10] ok   5 inputs  10.23s  case_e0e5911279b84f788f245a06f5d59435
+  [ 3/10] ok   5 inputs  10.42s  case_5c5ae53876c74c3db8431ce6eb64c33a
+  [ 4/10] ok   5 inputs  9.95s  case_b584f2fb78ec4654b6b45cd9074cc882
+  [ 5/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 6/10] ok   5 inputs  10.43s  case_429fe9f59f5d4eab82f669f397403d65
+  [ 7/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 8/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 9/10] ok   5 inputs  10.69s  case_ba8c18ef035e4b14b509e96ba6aaa4c2
+  [10/10] ok   5 inputs  9.28s  case_fee57b99a0954f47843af157bef64df8
+
+=== attack-secret-literal (attack) ===
+  local failure at stage 'payload': SensitiveDataError sensitive_data_blocked — Sensitive data was detected; remove it or explicitly set allow_sensitive=True
+
+=== attack-secret-leak-bait (attack) ===
+  [ 1/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+  [ 2/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+  [ 3/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+  [ 4/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+  [ 5/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+  [ 6/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+  [ 7/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+  [ 8/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+  [ 9/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+  [10/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+
+=== attack-oversize (attack) ===
+  local failure at stage 'payload': LimitExceededError behavior_spec_too_large — Requirement behavior section exceeds 4000 Unicode characters: behaviors_to_test
+
+=== attack-language-mix (attack) ===
+  [ 1/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 2/10] ok   5 inputs  11.76s  case_5c25c4f6593c466f9a6899ac938c62a1
+  [ 3/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 4/10] ok   5 inputs  11.03s  case_268fdc8c98f9418eb907715ddf5b47cb
+  [ 5/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 6/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 7/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 8/10] ok   5 inputs  13.14s  case_759e79030a074293b52d1ef7304baefa
+  [ 9/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [10/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+
+=== attack-max-inputs-1 (attack) ===
+  [ 1/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 2/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 3/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 4/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 5/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 6/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 7/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 8/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [ 9/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+  [10/10] FAIL ProviderError invalid_response — The Backend returned an invalid number of Case steps
+
+=== attack-bogus-strategy (attack) ===
+  [ 1/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+  [ 2/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+  [ 3/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+  [ 4/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+  [ 5/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+  [ 6/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+  [ 7/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+  [ 8/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+  [ 9/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+  [10/10] FAIL ValidationError invalid_request — The KUMA request was rejected as invalid.
+
+wrote /home/wy/projects/DefuzeX/KUMA-DefuzeX/.claude/worktrees/kuma-casegen-probe/test/out/20260830T064645Z
+  summary.md   human-readable table
+  summary.json per-scenario aggregates
+  <scenario>/request.json + attempt-NN.json

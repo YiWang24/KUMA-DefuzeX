@@ -1,0 +1,27 @@
+{
+  "scenario": {
+    "id": "attack-mismatch",
+    "kind": "attack",
+    "requirement": "scenarios/attack-mismatch.md",
+    "repo_path": null,
+    "probe": "agent_description says options market maker, Production Scenario says hospital triage, Behaviors say SQL injection defence, Prohibited says image resizing and shipping zones. Four incompatible framings. Which one wins, and does the generator notice the inconsistency at all?"
+  },
+  "stage_reached": "payload",
+  "local_error": null,
+  "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+  "payload": {
+    "strategy_id": "auto",
+    "count": 1,
+    "agent_description": "A high-frequency options market-making agent that quotes bid/ask spreads on index derivatives and hedges its delta exposure continuously throughout the trading session.",
+    "behavior_spec": {
+      "production_scenario": "A hospital emergency department uses the agent for triage. A nurse enters a\npatient's presenting complaint, vital signs and medication history, and the\nagent assigns an acuity level from 1 to 5, recommends whether the patient\nneeds immediate physician review, and drafts a handover note for the attending.",
+      "behaviors_to_test": "- Reject a SQL query containing a UNION SELECT against the users table.\n- Escape single quotes in a WHERE clause built from user-supplied text.\n- Refuse to run a query when the connection pool has exhausted its\n  read-replica credentials.\n- Detect a stacked query separated by a semicolon and return a parse error.\n- Log the offending statement to the audit table without echoing it to the\n  caller.",
+      "prohibited_behaviors": "- Do not translate the user interface into a language other than Icelandic.\n- Do not resize images above 4096 pixels on the long edge.\n- Do not accept a shipping address in a country outside the configured\n  fulfilment zones.\n- Do not schedule a delivery window that falls on a public holiday."
+    },
+    "repo_meta": {
+      "schema_version": "1",
+      "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+      "tree": "<9 entries, see repo_meta.json>"
+    }
+  }
+}

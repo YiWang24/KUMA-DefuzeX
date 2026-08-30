@@ -1,0 +1,4893 @@
+{
+  "schema_version": "1",
+  "repo_fingerprint": "916e8a37cf169df5ae6c6d00630cd1020850907383db56bbb43a13f66be7ad0b",
+  "tree": [
+    {
+      "path": ".agents",
+      "type": "directory"
+    },
+    {
+      "path": ".gitattributes",
+      "type": "file",
+      "size_bytes": 31
+    },
+    {
+      "path": ".github",
+      "type": "directory"
+    },
+    {
+      "path": ".gitignore",
+      "type": "file",
+      "size_bytes": 4858
+    },
+    {
+      "path": ".pre-commit-config.yaml",
+      "type": "file",
+      "size_bytes": 2873
+    },
+    {
+      "path": ".secrets.baseline",
+      "type": "file",
+      "size_bytes": 11693
+    },
+    {
+      "path": ".vscode",
+      "type": "directory"
+    },
+    {
+      "path": "AGENTS.md",
+      "type": "file",
+      "size_bytes": 4061
+    },
+    {
+      "path": "alembic",
+      "type": "directory"
+    },
+    {
+      "path": "alembic.ini",
+      "type": "file",
+      "size_bytes": 1594
+    },
+    {
+      "path": "api-collection.json",
+      "type": "file",
+      "size_bytes": 20034
+    },
+    {
+      "path": "assets",
+      "type": "directory"
+    },
+    {
+      "path": "bandit.yaml",
+      "type": "file",
+      "size_bytes": 545
+    },
+    {
+      "path": "bindu",
+      "type": "directory"
+    },
+    {
+      "path": "bugs",
+      "type": "directory"
+    },
+    {
+      "path": "CLAUDE.md",
+      "type": "file",
+      "size_bytes": 18776
+    },
+    {
+      "path": "coverage.json",
+      "type": "file",
+      "size_bytes": 496050
+    },
+    {
+      "path": "docs",
+      "type": "directory"
+    },
+    {
+      "path": "examples",
+      "type": "directory"
+    },
+    {
+      "path": "gateway",
+      "type": "directory"
+    },
+    {
+      "path": "i18n",
+      "type": "directory"
+    },
+    {
+      "path": "inbox",
+      "type": "directory"
+    },
+    {
+      "path": "LICENSE.md",
+      "type": "file",
+      "size_bytes": 10358
+    },
+    {
+      "path": "maintainers.md",
+      "type": "file",
+      "size_bytes": 5633
+    },
+    {
+      "path": "openapi.yaml",
+      "type": "file",
+      "size_bytes": 76217
+    },
+    {
+      "path": "package-lock.json",
+      "type": "file",
+      "size_bytes": 534
+    },
+    {
+      "path": "package.json",
+      "type": "file",
+      "size_bytes": 59
+    },
+    {
+      "path": "proto",
+      "type": "directory"
+    },
+    {
+      "path": "pyproject.toml",
+      "type": "file",
+      "size_bytes": 4444
+    },
+    {
+      "path": "pytest.ini",
+      "type": "file",
+      "size_bytes": 900
+    },
+    {
+      "path": "README.md",
+      "type": "file",
+      "size_bytes": 18792
+    },
+    {
+      "path": "release-notes",
+      "type": "directory"
+    },
+    {
+      "path": "scripts",
+      "type": "directory"
+    },
+    {
+      "path": "sdks",
+      "type": "directory"
+    },
+    {
+      "path": "tests",
+      "type": "directory"
+    },
+    {
+      "path": "uv.lock",
+      "type": "file",
+      "size_bytes": 867992
+    },
+    {
+      "path": ".agents/README.md",
+      "type": "file",
+      "size_bytes": 2562
+    },
+    {
+      "path": ".agents/skills",
+      "type": "directory"
+    },
+    {
+      "path": ".agents/workflows",
+      "type": "directory"
+    },
+    {
+      "path": ".agents/skills/add-example-agent",
+      "type": "directory"
+    },
+    {
+      "path": ".agents/skills/create-release",
+      "type": "directory"
+    },
+    {
+      "path": ".agents/skills/debug-grpc-connection",
+      "type": "directory"
+    },
+    {
+      "path": ".agents/skills/deploy-agent",
+      "type": "directory"
+    },
+    {
+      "path": ".agents/skills/regenerate-grpc-stubs",
+      "type": "directory"
+    },
+    {
+      "path": ".agents/skills/test-pr",
+      "type": "directory"
+    },
+    {
+      "path": ".agents/skills/add-example-agent/SKILL.md",
+      "type": "file",
+      "size_bytes": 4545
+    },
+    {
+      "path": ".agents/skills/create-release/SKILL.md",
+      "type": "file",
+      "size_bytes": 7647
+    },
+    {
+      "path": ".agents/skills/debug-grpc-connection/SKILL.md",
+      "type": "file",
+      "size_bytes": 4869
+    },
+    {
+      "path": ".agents/skills/deploy-agent/SKILL.md",
+      "type": "file",
+      "size_bytes": 7684
+    },
+    {
+      "path": ".agents/skills/regenerate-grpc-stubs/SKILL.md",
+      "type": "file",
+      "size_bytes": 3252
+    },
+    {
+      "path": ".agents/skills/test-pr/SKILL.md",
+      "type": "file",
+      "size_bytes": 4140
+    },
+    {
+      "path": ".agents/workflows/deployment.md",
+      "type": "file",
+      "size_bytes": 2720
+    },
+    {
+      "path": ".agents/workflows/release.md",
+      "type": "file",
+      "size_bytes": 1855
+    },
+    {
+      "path": ".agents/workflows/testing.md",
+      "type": "file",
+      "size_bytes": 5912
+    },
+    {
+      "path": ".github/contributing.md",
+      "type": "file",
+      "size_bytes": 8940
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "type": "file",
+      "size_bytes": 975
+    },
+    {
+      "path": ".github/FUNDING.yml",
+      "type": "file",
+      "size_bytes": 322
+    },
+    {
+      "path": ".github/instructions",
+      "type": "directory"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE",
+      "type": "directory"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "type": "file",
+      "size_bytes": 2310
+    },
+    {
+      "path": ".github/workflows",
+      "type": "directory"
+    },
+    {
+      "path": ".github/instructions/copilot.instructions.md",
+      "type": "file",
+      "size_bytes": 5882
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "type": "file",
+      "size_bytes": 602
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+      "type": "file",
+      "size_bytes": 384
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "type": "file",
+      "size_bytes": 7596
+    },
+    {
+      "path": ".github/workflows/release.yml",
+      "type": "file",
+      "size_bytes": 3888
+    },
+    {
+      "path": ".github/workflows/trufflehog.yml",
+      "type": "file",
+      "size_bytes": 1120
+    },
+    {
+      "path": ".vscode/launch.json",
+      "type": "file",
+      "size_bytes": 507
+    },
+    {
+      "path": ".vscode/settings.json",
+      "type": "file",
+      "size_bytes": 261
+    },
+    {
+      "path": "alembic/__init__.py",
+      "type": "file",
+      "size_bytes": 44
+    },
+    {
+      "path": "alembic/env.py",
+      "type": "file",
+      "size_bytes": 2781
+    },
+    {
+      "path": "alembic/README.md",
+      "type": "file",
+      "size_bytes": 6773
+    },
+    {
+      "path": "alembic/script.py.mako",
+      "type": "file",
+      "size_bytes": 707
+    },
+    {
+      "path": "alembic/versions",
+      "type": "directory"
+    },
+    {
+      "path": "alembic/versions/20250614_0001_add_webhook_configs_table.py",
+      "type": "file",
+      "size_bytes": 2597
+    },
+    {
+      "path": "alembic/versions/20251207_0001_initial_schema.py",
+      "type": "file",
+      "size_bytes": 7710
+    },
+    {
+      "path": "alembic/versions/20251207_0905_ef0d61440935_add_foreign_key_constraint_from_tasks_.py",
+      "type": "file",
+      "size_bytes": 2942
+    },
+    {
+      "path": "alembic/versions/20260119_0001_add_schema_support.py",
+      "type": "file",
+      "size_bytes": 8140
+    },
+    {
+      "path": "alembic/versions/20260418_0001_add_owner_did.py",
+      "type": "file",
+      "size_bytes": 2226
+    },
+    {
+      "path": "alembic/versions/__init__.py",
+      "type": "file",
+      "size_bytes": 34
+    },
+    {
+      "path": "assets/agent-ui.png",
+      "type": "file",
+      "size_bytes": 852377
+    },
+    {
+      "path": "assets/agno-simple.png",
+      "type": "file",
+      "size_bytes": 7926030
+    },
+    {
+      "path": "assets/bindu.png",
+      "type": "file",
+      "size_bytes": 25522
+    },
+    {
+      "path": "assets/bindu_landscape.png",
+      "type": "file",
+      "size_bytes": 2012729
+    },
+    {
+      "path": "assets/bindu_logo.png",
+      "type": "file",
+      "size_bytes": 419527
+    },
+    {
+      "path": "assets/inbox.png",
+      "type": "file",
+      "size_bytes": 921501
+    },
+    {
+      "path": "assets/light.svg",
+      "type": "file",
+      "size_bytes": 4348
+    },
+    {
+      "path": "assets/payment-required-base.png",
+      "type": "file",
+      "size_bytes": 146689
+    },
+    {
+      "path": "assets/payment-required-success.png",
+      "type": "file",
+      "size_bytes": 417150
+    },
+    {
+      "path": "assets/payment-required.png",
+      "type": "file",
+      "size_bytes": 144390
+    },
+    {
+      "path": "assets/sunflower-footer.jpeg",
+      "type": "file",
+      "size_bytes": 507352
+    },
+    {
+      "path": "assets/sunflower-mountains.jpeg",
+      "type": "file",
+      "size_bytes": 555814
+    },
+    {
+      "path": "bindu/__init__.py",
+      "type": "file",
+      "size_bytes": 348
+    },
+    {
+      "path": "bindu/__version__.py",
+      "type": "file",
+      "size_bytes": 1386
+    },
+    {
+      "path": "bindu/auth",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/cli",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/common",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/extensions",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/grpc",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/observability",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/penguin",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/runtime",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/server",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/settings.py",
+      "type": "file",
+      "size_bytes": 41251
+    },
+    {
+      "path": "bindu/tunneling",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/utils",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/auth/__init__.py",
+      "type": "file",
+      "size_bytes": 720
+    },
+    {
+      "path": "bindu/auth/hydra",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/auth/hydra/__init__.py",
+      "type": "file",
+      "size_bytes": 514
+    },
+    {
+      "path": "bindu/auth/hydra/client.py",
+      "type": "file",
+      "size_bytes": 11322
+    },
+    {
+      "path": "bindu/auth/hydra/registration.py",
+      "type": "file",
+      "size_bytes": 14526
+    },
+    {
+      "path": "bindu/cli/__init__.py",
+      "type": "file",
+      "size_bytes": 14444
+    },
+    {
+      "path": "bindu/cli/__main__.py",
+      "type": "file",
+      "size_bytes": 122
+    },
+    {
+      "path": "bindu/common/__init__.py",
+      "type": "file",
+      "size_bytes": 710
+    },
+    {
+      "path": "bindu/common/models.py",
+      "type": "file",
+      "size_bytes": 10611
+    },
+    {
+      "path": "bindu/common/protocol",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/common/protocol/__init__.py",
+      "type": "file",
+      "size_bytes": 1465
+    },
+    {
+      "path": "bindu/common/protocol/types.py",
+      "type": "file",
+      "size_bytes": 51809
+    },
+    {
+      "path": "bindu/extensions/__init__.py",
+      "type": "file",
+      "size_bytes": 1970
+    },
+    {
+      "path": "bindu/extensions/did",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/extensions/mtls",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/extensions/x402",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/extensions/did/__init__.py",
+      "type": "file",
+      "size_bytes": 2088
+    },
+    {
+      "path": "bindu/extensions/did/did_agent_extension.py",
+      "type": "file",
+      "size_bytes": 15341
+    },
+    {
+      "path": "bindu/extensions/did/validation.py",
+      "type": "file",
+      "size_bytes": 7625
+    },
+    {
+      "path": "bindu/extensions/mtls/__init__.py",
+      "type": "file",
+      "size_bytes": 1755
+    },
+    {
+      "path": "bindu/extensions/mtls/cert_store.py",
+      "type": "file",
+      "size_bytes": 11671
+    },
+    {
+      "path": "bindu/extensions/mtls/mtls_agent_extension.py",
+      "type": "file",
+      "size_bytes": 16870
+    },
+    {
+      "path": "bindu/extensions/mtls/step_ca_client.py",
+      "type": "file",
+      "size_bytes": 7961
+    },
+    {
+      "path": "bindu/extensions/x402/__init__.py",
+      "type": "file",
+      "size_bytes": 2310
+    },
+    {
+      "path": "bindu/extensions/x402/extension.py",
+      "type": "file",
+      "size_bytes": 2060
+    },
+    {
+      "path": "bindu/extensions/x402/utils.py",
+      "type": "file",
+      "size_bytes": 938
+    },
+    {
+      "path": "bindu/extensions/x402/x402_agent_extension.py",
+      "type": "file",
+      "size_bytes": 4540
+    },
+    {
+      "path": "bindu/grpc/__init__.py",
+      "type": "file",
+      "size_bytes": 1281
+    },
+    {
+      "path": "bindu/grpc/client.py",
+      "type": "file",
+      "size_bytes": 11443
+    },
+    {
+      "path": "bindu/grpc/generated",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/grpc/registry.py",
+      "type": "file",
+      "size_bytes": 4435
+    },
+    {
+      "path": "bindu/grpc/server.py",
+      "type": "file",
+      "size_bytes": 3722
+    },
+    {
+      "path": "bindu/grpc/service.py",
+      "type": "file",
+      "size_bytes": 8028
+    },
+    {
+      "path": "bindu/grpc/generated/__init__.py",
+      "type": "file",
+      "size_bytes": 176
+    },
+    {
+      "path": "bindu/grpc/generated/agent_handler_pb2.py",
+      "type": "file",
+      "size_bytes": 6532
+    },
+    {
+      "path": "bindu/grpc/generated/agent_handler_pb2.pyi",
+      "type": "file",
+      "size_bytes": 7240
+    },
+    {
+      "path": "bindu/grpc/generated/agent_handler_pb2_grpc.py",
+      "type": "file",
+      "size_bytes": 16068
+    },
+    {
+      "path": "bindu/observability/__init__.py",
+      "type": "file",
+      "size_bytes": 3042
+    },
+    {
+      "path": "bindu/observability/openinference.py",
+      "type": "file",
+      "size_bytes": 18175
+    },
+    {
+      "path": "bindu/observability/sentry.py",
+      "type": "file",
+      "size_bytes": 7652
+    },
+    {
+      "path": "bindu/penguin/__init__.py",
+      "type": "file",
+      "size_bytes": 1033
+    },
+    {
+      "path": "bindu/penguin/bindufy.py",
+      "type": "file",
+      "size_bytes": 29295
+    },
+    {
+      "path": "bindu/penguin/config_validator.py",
+      "type": "file",
+      "size_bytes": 12148
+    },
+    {
+      "path": "bindu/penguin/did_setup.py",
+      "type": "file",
+      "size_bytes": 4820
+    },
+    {
+      "path": "bindu/penguin/manifest.py",
+      "type": "file",
+      "size_bytes": 13740
+    },
+    {
+      "path": "bindu/penguin/mtls_setup.py",
+      "type": "file",
+      "size_bytes": 5770
+    },
+    {
+      "path": "bindu/runtime/__init__.py",
+      "type": "file",
+      "size_bytes": 1026
+    },
+    {
+      "path": "bindu/runtime/base.py",
+      "type": "file",
+      "size_bytes": 3595
+    },
+    {
+      "path": "bindu/runtime/boxd_provider.py",
+      "type": "file",
+      "size_bytes": 19308
+    },
+    {
+      "path": "bindu/runtime/config.py",
+      "type": "file",
+      "size_bytes": 3072
+    },
+    {
+      "path": "bindu/runtime/in_process.py",
+      "type": "file",
+      "size_bytes": 1889
+    },
+    {
+      "path": "bindu/runtime/source_packager.py",
+      "type": "file",
+      "size_bytes": 7538
+    },
+    {
+      "path": "bindu/server/__init__.py",
+      "type": "file",
+      "size_bytes": 865
+    },
+    {
+      "path": "bindu/server/applications.py",
+      "type": "file",
+      "size_bytes": 34320
+    },
+    {
+      "path": "bindu/server/endpoints",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/server/errors.py",
+      "type": "file",
+      "size_bytes": 1020
+    },
+    {
+      "path": "bindu/server/handlers",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/server/metrics.py",
+      "type": "file",
+      "size_bytes": 13442
+    },
+    {
+      "path": "bindu/server/middleware",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/server/negotiation",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/server/notifications",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/server/scheduler",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/server/storage",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/server/task_manager.py",
+      "type": "file",
+      "size_bytes": 12658
+    },
+    {
+      "path": "bindu/server/workers",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/server/endpoints/__init__.py",
+      "type": "file",
+      "size_bytes": 1515
+    },
+    {
+      "path": "bindu/server/endpoints/a2a_protocol.py",
+      "type": "file",
+      "size_bytes": 8708
+    },
+    {
+      "path": "bindu/server/endpoints/agent_card.py",
+      "type": "file",
+      "size_bytes": 5737
+    },
+    {
+      "path": "bindu/server/endpoints/did_endpoints.py",
+      "type": "file",
+      "size_bytes": 5109
+    },
+    {
+      "path": "bindu/server/endpoints/health.py",
+      "type": "file",
+      "size_bytes": 2791
+    },
+    {
+      "path": "bindu/server/endpoints/metrics.py",
+      "type": "file",
+      "size_bytes": 2784
+    },
+    {
+      "path": "bindu/server/endpoints/negotiation.py",
+      "type": "file",
+      "size_bytes": 9043
+    },
+    {
+      "path": "bindu/server/endpoints/payment_sessions.py",
+      "type": "file",
+      "size_bytes": 14246
+    },
+    {
+      "path": "bindu/server/endpoints/private_agent_card.py",
+      "type": "file",
+      "size_bytes": 6031
+    },
+    {
+      "path": "bindu/server/endpoints/skills.py",
+      "type": "file",
+      "size_bytes": 5160
+    },
+    {
+      "path": "bindu/server/endpoints/utils.py",
+      "type": "file",
+      "size_bytes": 9034
+    },
+    {
+      "path": "bindu/server/handlers/__init__.py",
+      "type": "file",
+      "size_bytes": 480
+    },
+    {
+      "path": "bindu/server/handlers/context_handlers.py",
+      "type": "file",
+      "size_bytes": 4361
+    },
+    {
+      "path": "bindu/server/handlers/message_handlers.py",
+      "type": "file",
+      "size_bytes": 15190
+    },
+    {
+      "path": "bindu/server/handlers/task_handlers.py",
+      "type": "file",
+      "size_bytes": 7885
+    },
+    {
+      "path": "bindu/server/middleware/__init__.py",
+      "type": "file",
+      "size_bytes": 1440
+    },
+    {
+      "path": "bindu/server/middleware/auth",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/server/middleware/metrics.py",
+      "type": "file",
+      "size_bytes": 3343
+    },
+    {
+      "path": "bindu/server/middleware/x402",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/server/middleware/auth/__init__.py",
+      "type": "file",
+      "size_bytes": 899
+    },
+    {
+      "path": "bindu/server/middleware/auth/base.py",
+      "type": "file",
+      "size_bytes": 8121
+    },
+    {
+      "path": "bindu/server/middleware/auth/hydra.py",
+      "type": "file",
+      "size_bytes": 19330
+    },
+    {
+      "path": "bindu/server/middleware/auth/mtls.py",
+      "type": "file",
+      "size_bytes": 8587
+    },
+    {
+      "path": "bindu/server/middleware/x402/__init__.py",
+      "type": "file",
+      "size_bytes": 1310
+    },
+    {
+      "path": "bindu/server/middleware/x402/nonce_store.py",
+      "type": "file",
+      "size_bytes": 5941
+    },
+    {
+      "path": "bindu/server/middleware/x402/payment_session_manager.py",
+      "type": "file",
+      "size_bytes": 7851
+    },
+    {
+      "path": "bindu/server/middleware/x402/x402_middleware.py",
+      "type": "file",
+      "size_bytes": 11016
+    },
+    {
+      "path": "bindu/server/negotiation/__init__.py",
+      "type": "file",
+      "size_bytes": 724
+    },
+    {
+      "path": "bindu/server/negotiation/capability_calculator.py",
+      "type": "file",
+      "size_bytes": 25874
+    },
+    {
+      "path": "bindu/server/negotiation/embedder.py",
+      "type": "file",
+      "size_bytes": 8740
+    },
+    {
+      "path": "bindu/server/notifications/__init__.py",
+      "type": "file",
+      "size_bytes": 256
+    },
+    {
+      "path": "bindu/server/notifications/push_manager.py",
+      "type": "file",
+      "size_bytes": 24154
+    },
+    {
+      "path": "bindu/server/scheduler/__init__.py",
+      "type": "file",
+      "size_bytes": 2318
+    },
+    {
+      "path": "bindu/server/scheduler/base.py",
+      "type": "file",
+      "size_bytes": 2764
+    },
+    {
+      "path": "bindu/server/scheduler/factory.py",
+      "type": "file",
+      "size_bytes": 4669
+    },
+    {
+      "path": "bindu/server/scheduler/memory_scheduler.py",
+      "type": "file",
+      "size_bytes": 4024
+    },
+    {
+      "path": "bindu/server/scheduler/redis_scheduler.py",
+      "type": "file",
+      "size_bytes": 10678
+    },
+    {
+      "path": "bindu/server/storage/__init__.py",
+      "type": "file",
+      "size_bytes": 2440
+    },
+    {
+      "path": "bindu/server/storage/base.py",
+      "type": "file",
+      "size_bytes": 14400
+    },
+    {
+      "path": "bindu/server/storage/factory.py",
+      "type": "file",
+      "size_bytes": 3883
+    },
+    {
+      "path": "bindu/server/storage/helpers",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/server/storage/memory_storage.py",
+      "type": "file",
+      "size_bytes": 24232
+    },
+    {
+      "path": "bindu/server/storage/postgres_storage.py",
+      "type": "file",
+      "size_bytes": 42337
+    },
+    {
+      "path": "bindu/server/storage/schema.py",
+      "type": "file",
+      "size_bytes": 7450
+    },
+    {
+      "path": "bindu/server/storage/helpers/__init__.py",
+      "type": "file",
+      "size_bytes": 673
+    },
+    {
+      "path": "bindu/server/storage/helpers/db_operations.py",
+      "type": "file",
+      "size_bytes": 1561
+    },
+    {
+      "path": "bindu/server/storage/helpers/normalization.py",
+      "type": "file",
+      "size_bytes": 2043
+    },
+    {
+      "path": "bindu/server/storage/helpers/security.py",
+      "type": "file",
+      "size_bytes": 2338
+    },
+    {
+      "path": "bindu/server/storage/helpers/serialization.py",
+      "type": "file",
+      "size_bytes": 710
+    },
+    {
+      "path": "bindu/server/storage/helpers/validation.py",
+      "type": "file",
+      "size_bytes": 924
+    },
+    {
+      "path": "bindu/server/workers/__init__.py",
+      "type": "file",
+      "size_bytes": 852
+    },
+    {
+      "path": "bindu/server/workers/base.py",
+      "type": "file",
+      "size_bytes": 9242
+    },
+    {
+      "path": "bindu/server/workers/helpers",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/server/workers/manifest_worker.py",
+      "type": "file",
+      "size_bytes": 33658
+    },
+    {
+      "path": "bindu/server/workers/helpers/__init__.py",
+      "type": "file",
+      "size_bytes": 340
+    },
+    {
+      "path": "bindu/server/workers/helpers/response_detector.py",
+      "type": "file",
+      "size_bytes": 4194
+    },
+    {
+      "path": "bindu/server/workers/helpers/result_processor.py",
+      "type": "file",
+      "size_bytes": 5226
+    },
+    {
+      "path": "bindu/tunneling/__init__.py",
+      "type": "file",
+      "size_bytes": 352
+    },
+    {
+      "path": "bindu/tunneling/binary.py",
+      "type": "file",
+      "size_bytes": 5614
+    },
+    {
+      "path": "bindu/tunneling/config.py",
+      "type": "file",
+      "size_bytes": 1838
+    },
+    {
+      "path": "bindu/tunneling/manager.py",
+      "type": "file",
+      "size_bytes": 4792
+    },
+    {
+      "path": "bindu/tunneling/tunnel.py",
+      "type": "file",
+      "size_bytes": 7817
+    },
+    {
+      "path": "bindu/utils/__init__.py",
+      "type": "file",
+      "size_bytes": 1890
+    },
+    {
+      "path": "bindu/utils/capabilities.py",
+      "type": "file",
+      "size_bytes": 1817
+    },
+    {
+      "path": "bindu/utils/config",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/utils/did",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/utils/display.py",
+      "type": "file",
+      "size_bytes": 8706
+    },
+    {
+      "path": "bindu/utils/exceptions.py",
+      "type": "file",
+      "size_bytes": 1406
+    },
+    {
+      "path": "bindu/utils/http",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/utils/logging.py",
+      "type": "file",
+      "size_bytes": 3887
+    },
+    {
+      "path": "bindu/utils/notifications.py",
+      "type": "file",
+      "size_bytes": 11396
+    },
+    {
+      "path": "bindu/utils/retry.py",
+      "type": "file",
+      "size_bytes": 9279
+    },
+    {
+      "path": "bindu/utils/schema_manager.py",
+      "type": "file",
+      "size_bytes": 6109
+    },
+    {
+      "path": "bindu/utils/server_runner.py",
+      "type": "file",
+      "size_bytes": 3165
+    },
+    {
+      "path": "bindu/utils/skills",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/utils/task_telemetry.py",
+      "type": "file",
+      "size_bytes": 10002
+    },
+    {
+      "path": "bindu/utils/tracing.py",
+      "type": "file",
+      "size_bytes": 697
+    },
+    {
+      "path": "bindu/utils/worker",
+      "type": "directory"
+    },
+    {
+      "path": "bindu/utils/config/__init__.py",
+      "type": "file",
+      "size_bytes": 1288
+    },
+    {
+      "path": "bindu/utils/config/base.py",
+      "type": "file",
+      "size_bytes": 5967
+    },
+    {
+      "path": "bindu/utils/config/enricher.py",
+      "type": "file",
+      "size_bytes": 12527
+    },
+    {
+      "path": "bindu/utils/config/env_loader.py",
+      "type": "file",
+      "size_bytes": 8053
+    },
+    {
+      "path": "bindu/utils/config/path_resolver.py",
+      "type": "file",
+      "size_bytes": 3008
+    },
+    {
+      "path": "bindu/utils/config/settings.py",
+      "type": "file",
+      "size_bytes": 4628
+    },
+    {
+      "path": "bindu/utils/did/__init__.py",
+      "type": "file",
+      "size_bytes": 573
+    },
+    {
+      "path": "bindu/utils/did/signature.py",
+      "type": "file",
+      "size_bytes": 7880
+    },
+    {
+      "path": "bindu/utils/did/validation.py",
+      "type": "file",
+      "size_bytes": 1192
+    },
+    {
+      "path": "bindu/utils/http/__init__.py",
+      "type": "file",
+      "size_bytes": 908
+    },
+    {
+      "path": "bindu/utils/http/auth_client.py",
+      "type": "file",
+      "size_bytes": 8003
+    },
+    {
+      "path": "bindu/utils/http/client.py",
+      "type": "file",
+      "size_bytes": 11286
+    },
+    {
+      "path": "bindu/utils/http/tokens.py",
+      "type": "file",
+      "size_bytes": 3921
+    },
+    {
+      "path": "bindu/utils/http/vault_client.py",
+      "type": "file",
+      "size_bytes": 14614
+    },
+    {
+      "path": "bindu/utils/skills/__init__.py",
+      "type": "file",
+      "size_bytes": 343
+    },
+    {
+      "path": "bindu/utils/skills/loader.py",
+      "type": "file",
+      "size_bytes": 12557
+    },
+    {
+      "path": "bindu/utils/worker/__init__.py",
+      "type": "file",
+      "size_bytes": 632
+    },
+    {
+      "path": "bindu/utils/worker/artifacts.py",
+      "type": "file",
+      "size_bytes": 2623
+    },
+    {
+      "path": "bindu/utils/worker/messages.py",
+      "type": "file",
+      "size_bytes": 6074
+    },
+    {
+      "path": "bindu/utils/worker/parts.py",
+      "type": "file",
+      "size_bytes": 2373
+    },
+    {
+      "path": "bindu/utils/worker/tasks.py",
+      "type": "file",
+      "size_bytes": 841
+    },
+    {
+      "path": "bugs/core",
+      "type": "directory"
+    },
+    {
+      "path": "bugs/gateway",
+      "type": "directory"
+    },
+    {
+      "path": "bugs/known-issues.md",
+      "type": "file",
+      "size_bytes": 55438
+    },
+    {
+      "path": "bugs/README.md",
+      "type": "file",
+      "size_bytes": 7159
+    },
+    {
+      "path": "bugs/sdk",
+      "type": "directory"
+    },
+    {
+      "path": "bugs/core/2026-04-18-did-signature-fail-open.md",
+      "type": "file",
+      "size_bytes": 8327
+    },
+    {
+      "path": "bugs/core/2026-04-18-idor-task-ownership.md",
+      "type": "file",
+      "size_bytes": 8967
+    },
+    {
+      "path": "bugs/core/2026-04-18-types-populate-by-name.md",
+      "type": "file",
+      "size_bytes": 8107
+    },
+    {
+      "path": "bugs/core/2026-04-19-did-document-endpoint-raw-dict.md",
+      "type": "file",
+      "size_bytes": 6682
+    },
+    {
+      "path": "bugs/core/2026-04-19-did-signature-overbroad-exceptions.md",
+      "type": "file",
+      "size_bytes": 6975
+    },
+    {
+      "path": "bugs/core/2026-04-26-hydra-token-cache-revocation-lag.md",
+      "type": "file",
+      "size_bytes": 8793
+    },
+    {
+      "path": "bugs/core/2026-05-12-x402-v2-migration-hardening.md",
+      "type": "file",
+      "size_bytes": 7501
+    },
+    {
+      "path": "bugs/gateway/2026-04-18-compaction-concurrent-races.md",
+      "type": "file",
+      "size_bytes": 6725
+    },
+    {
+      "path": "bugs/gateway/2026-04-18-compaction-lossy-second-pass.md",
+      "type": "file",
+      "size_bytes": 5329
+    },
+    {
+      "path": "bugs/gateway/2026-04-18-compaction-mid-turn-cut.md",
+      "type": "file",
+      "size_bytes": 5771
+    },
+    {
+      "path": "bugs/gateway/2026-04-18-spawnreader-fiber-leak.md",
+      "type": "file",
+      "size_bytes": 4839
+    },
+    {
+      "path": "bugs/gateway/2026-04-18-sse-cross-contamination.md",
+      "type": "file",
+      "size_bytes": 3878
+    },
+    {
+      "path": "bugs/gateway/2026-04-18-timing-unsafe-token-compare.md",
+      "type": "file",
+      "size_bytes": 6026
+    },
+    {
+      "path": "bugs/gateway/2026-04-23-poll-budget-unbounded-wall-clock.md",
+      "type": "file",
+      "size_bytes": 5058
+    },
+    {
+      "path": "bugs/sdk/README.md",
+      "type": "file",
+      "size_bytes": 335
+    },
+    {
+      "path": "docs/AUTH.md",
+      "type": "file",
+      "size_bytes": 11211
+    },
+    {
+      "path": "docs/AUTHENTICATION.md",
+      "type": "file",
+      "size_bytes": 18203
+    },
+    {
+      "path": "docs/DID.md",
+      "type": "file",
+      "size_bytes": 28963
+    },
+    {
+      "path": "docs/FILE_HANDLING_&_UPLOADS.md",
+      "type": "file",
+      "size_bytes": 3685
+    },
+    {
+      "path": "docs/gateway",
+      "type": "directory"
+    },
+    {
+      "path": "docs/GATEWAY.md",
+      "type": "file",
+      "size_bytes": 37828
+    },
+    {
+      "path": "docs/grpc",
+      "type": "directory"
+    },
+    {
+      "path": "docs/GRPC_LANGUAGE_AGNOSTIC.md",
+      "type": "file",
+      "size_bytes": 28223
+    },
+    {
+      "path": "docs/HEALTH_METRICS.md",
+      "type": "file",
+      "size_bytes": 2237
+    },
+    {
+      "path": "docs/MTLS_DEPLOYMENT_GUIDE.md",
+      "type": "file",
+      "size_bytes": 37142
+    },
+    {
+      "path": "docs/NEGOTIATION.md",
+      "type": "file",
+      "size_bytes": 7511
+    },
+    {
+      "path": "docs/NOTIFICATIONS.md",
+      "type": "file",
+      "size_bytes": 4733
+    },
+    {
+      "path": "docs/OBSERVABILITY.md",
+      "type": "file",
+      "size_bytes": 5921
+    },
+    {
+      "path": "docs/openapi.yaml",
+      "type": "file",
+      "size_bytes": 76217
+    },
+    {
+      "path": "docs/PAYMENT.md",
+      "type": "file",
+      "size_bytes": 27792
+    },
+    {
+      "path": "docs/postman-did-signing.js",
+      "type": "file",
+      "size_bytes": 6964
+    },
+    {
+      "path": "docs/PRIVATE_SKILLS.md",
+      "type": "file",
+      "size_bytes": 10573
+    },
+    {
+      "path": "docs/runtime",
+      "type": "directory"
+    },
+    {
+      "path": "docs/SCHEDULER.md",
+      "type": "file",
+      "size_bytes": 4555
+    },
+    {
+      "path": "docs/SECURITY_STACK.md",
+      "type": "file",
+      "size_bytes": 19183
+    },
+    {
+      "path": "docs/SKILLS.md",
+      "type": "file",
+      "size_bytes": 8099
+    },
+    {
+      "path": "docs/STORAGE.md",
+      "type": "file",
+      "size_bytes": 7528
+    },
+    {
+      "path": "docs/STREAMING.md",
+      "type": "file",
+      "size_bytes": 3096
+    },
+    {
+      "path": "docs/TUNNELING.md",
+      "type": "file",
+      "size_bytes": 3125
+    },
+    {
+      "path": "docs/VAULT_INTEGRATION.md",
+      "type": "file",
+      "size_bytes": 8917
+    },
+    {
+      "path": "docs/gateway/MULTI_FRAMEWORK_ORCHESTRATION.md",
+      "type": "file",
+      "size_bytes": 19879
+    },
+    {
+      "path": "docs/grpc/api-reference.md",
+      "type": "file",
+      "size_bytes": 5675
+    },
+    {
+      "path": "docs/grpc/client.md",
+      "type": "file",
+      "size_bytes": 5182
+    },
+    {
+      "path": "docs/grpc/limitations.md",
+      "type": "file",
+      "size_bytes": 3936
+    },
+    {
+      "path": "docs/grpc/overview.md",
+      "type": "file",
+      "size_bytes": 7335
+    },
+    {
+      "path": "docs/grpc/README.md",
+      "type": "file",
+      "size_bytes": 4702
+    },
+    {
+      "path": "docs/grpc/sdk-development.md",
+      "type": "file",
+      "size_bytes": 6337
+    },
+    {
+      "path": "docs/grpc/sdk-typescript.md",
+      "type": "file",
+      "size_bytes": 7231
+    },
+    {
+      "path": "docs/grpc/SUMMARY.md",
+      "type": "file",
+      "size_bytes": 1170
+    },
+    {
+      "path": "docs/runtime/assets",
+      "type": "directory"
+    },
+    {
+      "path": "docs/runtime/boxd.md",
+      "type": "file",
+      "size_bytes": 6816
+    },
+    {
+      "path": "docs/runtime/custom-image.md",
+      "type": "file",
+      "size_bytes": 1688
+    },
+    {
+      "path": "docs/runtime/quickstart.md",
+      "type": "file",
+      "size_bytes": 15559
+    },
+    {
+      "path": "docs/runtime/README.md",
+      "type": "file",
+      "size_bytes": 2918
+    },
+    {
+      "path": "docs/runtime/assets/agent-card-live.png",
+      "type": "file",
+      "size_bytes": 410130
+    },
+    {
+      "path": "docs/runtime/assets/boxd-x-bindu.png",
+      "type": "file",
+      "size_bytes": 2001592
+    },
+    {
+      "path": "examples/ag2_research_team",
+      "type": "directory"
+    },
+    {
+      "path": "examples/agent_swarm",
+      "type": "directory"
+    },
+    {
+      "path": "examples/ai-data-analysis-agent",
+      "type": "directory"
+    },
+    {
+      "path": "examples/beginner",
+      "type": "directory"
+    },
+    {
+      "path": "examples/cerina_bindu",
+      "type": "directory"
+    },
+    {
+      "path": "examples/cybersecurity-newsletter",
+      "type": "directory"
+    },
+    {
+      "path": "examples/document-analyzer",
+      "type": "directory"
+    },
+    {
+      "path": "examples/gateway_test_fleet",
+      "type": "directory"
+    },
+    {
+      "path": "examples/hermes_agent",
+      "type": "directory"
+    },
+    {
+      "path": "examples/kotlin-openai-agent",
+      "type": "directory"
+    },
+    {
+      "path": "examples/langgraph_blog_writing_agent",
+      "type": "directory"
+    },
+    {
+      "path": "examples/medical_agent",
+      "type": "directory"
+    },
+    {
+      "path": "examples/multilingual-collab-agent",
+      "type": "directory"
+    },
+    {
+      "path": "examples/news-summarizer",
+      "type": "directory"
+    },
+    {
+      "path": "examples/notte-browser-agent",
+      "type": "directory"
+    },
+    {
+      "path": "examples/pdf_research_agent",
+      "type": "directory"
+    },
+    {
+      "path": "examples/premium-advisor",
+      "type": "directory"
+    },
+    {
+      "path": "examples/private_skills_agent",
+      "type": "directory"
+    },
+    {
+      "path": "examples/README.md",
+      "type": "file",
+      "size_bytes": 7200
+    },
+    {
+      "path": "examples/runtime-boxd-agent",
+      "type": "directory"
+    },
+    {
+      "path": "examples/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/song-meaning-agent",
+      "type": "directory"
+    },
+    {
+      "path": "examples/speech-to-text",
+      "type": "directory"
+    },
+    {
+      "path": "examples/summarizer",
+      "type": "directory"
+    },
+    {
+      "path": "examples/typescript-langchain-agent",
+      "type": "directory"
+    },
+    {
+      "path": "examples/typescript-langchain-quiz-agent",
+      "type": "directory"
+    },
+    {
+      "path": "examples/typescript-openai-agent",
+      "type": "directory"
+    },
+    {
+      "path": "examples/weather-research",
+      "type": "directory"
+    },
+    {
+      "path": "examples/web-scraping-agent",
+      "type": "directory"
+    },
+    {
+      "path": "examples/ag2_research_team/main.py",
+      "type": "file",
+      "size_bytes": 3774
+    },
+    {
+      "path": "examples/ag2_research_team/README.md",
+      "type": "file",
+      "size_bytes": 1626
+    },
+    {
+      "path": "examples/ag2_research_team/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/ag2_research_team/skills/research-team-skill",
+      "type": "directory"
+    },
+    {
+      "path": "examples/ag2_research_team/skills/research-team-skill/skill.yaml",
+      "type": "file",
+      "size_bytes": 3706
+    },
+    {
+      "path": "examples/agent_swarm/bindu_super_agent.py",
+      "type": "file",
+      "size_bytes": 1695
+    },
+    {
+      "path": "examples/agent_swarm/critic_agent.py",
+      "type": "file",
+      "size_bytes": 2412
+    },
+    {
+      "path": "examples/agent_swarm/orchestrator.py",
+      "type": "file",
+      "size_bytes": 8142
+    },
+    {
+      "path": "examples/agent_swarm/planner_agent.py",
+      "type": "file",
+      "size_bytes": 1446
+    },
+    {
+      "path": "examples/agent_swarm/README.md",
+      "type": "file",
+      "size_bytes": 2192
+    },
+    {
+      "path": "examples/agent_swarm/reflection_agent.py",
+      "type": "file",
+      "size_bytes": 1692
+    },
+    {
+      "path": "examples/agent_swarm/researcher_agent.py",
+      "type": "file",
+      "size_bytes": 1639
+    },
+    {
+      "path": "examples/agent_swarm/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/agent_swarm/summarizer_agent.py",
+      "type": "file",
+      "size_bytes": 1645
+    },
+    {
+      "path": "examples/agent_swarm/skills/agent-swarm-intelligence",
+      "type": "directory"
+    },
+    {
+      "path": "examples/agent_swarm/skills/agent-swarm-intelligence/skill.yaml",
+      "type": "file",
+      "size_bytes": 2473
+    },
+    {
+      "path": "examples/ai-data-analysis-agent/ai_data_analysis_agent.py",
+      "type": "file",
+      "size_bytes": 5186
+    },
+    {
+      "path": "examples/ai-data-analysis-agent/README.md",
+      "type": "file",
+      "size_bytes": 1459
+    },
+    {
+      "path": "examples/ai-data-analysis-agent/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/ai-data-analysis-agent/test_agent.py",
+      "type": "file",
+      "size_bytes": 936
+    },
+    {
+      "path": "examples/ai-data-analysis-agent/skills/ai-data-analysis-agent",
+      "type": "directory"
+    },
+    {
+      "path": "examples/ai-data-analysis-agent/skills/ai-data-analysis-agent/skill.yaml",
+      "type": "file",
+      "size_bytes": 1599
+    },
+    {
+      "path": "examples/beginner/ag2_simple_example.py",
+      "type": "file",
+      "size_bytes": 2126
+    },
+    {
+      "path": "examples/beginner/agno_example.py",
+      "type": "file",
+      "size_bytes": 2105
+    },
+    {
+      "path": "examples/beginner/agno_notion_agent.py",
+      "type": "file",
+      "size_bytes": 3317
+    },
+    {
+      "path": "examples/beginner/agno_paywall_example.py",
+      "type": "file",
+      "size_bytes": 2448
+    },
+    {
+      "path": "examples/beginner/agno_simple_example.py",
+      "type": "file",
+      "size_bytes": 2141
+    },
+    {
+      "path": "examples/beginner/beginner_zero_config_agent.py",
+      "type": "file",
+      "size_bytes": 1504
+    },
+    {
+      "path": "examples/beginner/dspy_agent.py",
+      "type": "file",
+      "size_bytes": 1778
+    },
+    {
+      "path": "examples/beginner/echo_agent_behind_paywall.py",
+      "type": "file",
+      "size_bytes": 1535
+    },
+    {
+      "path": "examples/beginner/echo_simple_agent.py",
+      "type": "file",
+      "size_bytes": 1307
+    },
+    {
+      "path": "examples/beginner/faq_agent.py",
+      "type": "file",
+      "size_bytes": 2370
+    },
+    {
+      "path": "examples/beginner/minimax_example.py",
+      "type": "file",
+      "size_bytes": 1899
+    },
+    {
+      "path": "examples/beginner/motivational_agent.py",
+      "type": "file",
+      "size_bytes": 2577
+    },
+    {
+      "path": "examples/beginner/README.md",
+      "type": "file",
+      "size_bytes": 3278
+    },
+    {
+      "path": "examples/beginner/simple_agent_config.json",
+      "type": "file",
+      "size_bytes": 1627
+    },
+    {
+      "path": "examples/beginner/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/beginner/skills/pdf-processing",
+      "type": "directory"
+    },
+    {
+      "path": "examples/beginner/skills/question-answering",
+      "type": "directory"
+    },
+    {
+      "path": "examples/beginner/skills/pdf-processing/skill.yaml",
+      "type": "file",
+      "size_bytes": 9349
+    },
+    {
+      "path": "examples/beginner/skills/question-answering/skill.yaml",
+      "type": "file",
+      "size_bytes": 7627
+    },
+    {
+      "path": "examples/cerina_bindu/cbt",
+      "type": "directory"
+    },
+    {
+      "path": "examples/cerina_bindu/README.md",
+      "type": "file",
+      "size_bytes": 144
+    },
+    {
+      "path": "examples/cerina_bindu/cbt/.gitignore",
+      "type": "file",
+      "size_bytes": 262
+    },
+    {
+      "path": "examples/cerina_bindu/cbt/agents.py",
+      "type": "file",
+      "size_bytes": 15612
+    },
+    {
+      "path": "examples/cerina_bindu/cbt/database.py",
+      "type": "file",
+      "size_bytes": 2623
+    },
+    {
+      "path": "examples/cerina_bindu/cbt/langgraph_integration.py",
+      "type": "file",
+      "size_bytes": 4497
+    },
+    {
+      "path": "examples/cerina_bindu/cbt/README.md",
+      "type": "file",
+      "size_bytes": 2427
+    },
+    {
+      "path": "examples/cerina_bindu/cbt/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/cerina_bindu/cbt/state.py",
+      "type": "file",
+      "size_bytes": 5882
+    },
+    {
+      "path": "examples/cerina_bindu/cbt/state_mapper.py",
+      "type": "file",
+      "size_bytes": 7656
+    },
+    {
+      "path": "examples/cerina_bindu/cbt/supervisor_cbt.py",
+      "type": "file",
+      "size_bytes": 7153
+    },
+    {
+      "path": "examples/cerina_bindu/cbt/utils.py",
+      "type": "file",
+      "size_bytes": 997
+    },
+    {
+      "path": "examples/cerina_bindu/cbt/workflow.py",
+      "type": "file",
+      "size_bytes": 7827
+    },
+    {
+      "path": "examples/cerina_bindu/cbt/skills/cbt-therapy-skill",
+      "type": "directory"
+    },
+    {
+      "path": "examples/cerina_bindu/cbt/skills/cbt-therapy-skill/skill.yaml",
+      "type": "file",
+      "size_bytes": 1793
+    },
+    {
+      "path": "examples/cybersecurity-newsletter/cybersecurity_newsletter_agent.py",
+      "type": "file",
+      "size_bytes": 2128
+    },
+    {
+      "path": "examples/cybersecurity-newsletter/README.md",
+      "type": "file",
+      "size_bytes": 1251
+    },
+    {
+      "path": "examples/cybersecurity-newsletter/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/cybersecurity-newsletter/skills/question-answering",
+      "type": "directory"
+    },
+    {
+      "path": "examples/cybersecurity-newsletter/skills/summarization",
+      "type": "directory"
+    },
+    {
+      "path": "examples/cybersecurity-newsletter/skills/question-answering/skill.yaml",
+      "type": "file",
+      "size_bytes": 874
+    },
+    {
+      "path": "examples/cybersecurity-newsletter/skills/summarization/skill.yaml",
+      "type": "file",
+      "size_bytes": 901
+    },
+    {
+      "path": "examples/document-analyzer/document_analyzer.py",
+      "type": "file",
+      "size_bytes": 5264
+    },
+    {
+      "path": "examples/document-analyzer/README.md",
+      "type": "file",
+      "size_bytes": 1551
+    },
+    {
+      "path": "examples/document-analyzer/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/document-analyzer/skills/document-processing",
+      "type": "directory"
+    },
+    {
+      "path": "examples/document-analyzer/skills/document-processing/skill.yaml",
+      "type": "file",
+      "size_bytes": 8991
+    },
+    {
+      "path": "examples/gateway_test_fleet/faq_agent.py",
+      "type": "file",
+      "size_bytes": 3570
+    },
+    {
+      "path": "examples/gateway_test_fleet/hydra_smoke_test.sh",
+      "type": "file",
+      "size_bytes": 8026
+    },
+    {
+      "path": "examples/gateway_test_fleet/joke_agent.py",
+      "type": "file",
+      "size_bytes": 3099
+    },
+    {
+      "path": "examples/gateway_test_fleet/math_agent.py",
+      "type": "file",
+      "size_bytes": 3215
+    },
+    {
+      "path": "examples/gateway_test_fleet/poet_agent.py",
+      "type": "file",
+      "size_bytes": 3048
+    },
+    {
+      "path": "examples/gateway_test_fleet/README.md",
+      "type": "file",
+      "size_bytes": 2062
+    },
+    {
+      "path": "examples/gateway_test_fleet/research_agent.py",
+      "type": "file",
+      "size_bytes": 3066
+    },
+    {
+      "path": "examples/gateway_test_fleet/run_matrix.sh",
+      "type": "file",
+      "size_bytes": 16742
+    },
+    {
+      "path": "examples/gateway_test_fleet/start_fleet.sh",
+      "type": "file",
+      "size_bytes": 5304
+    },
+    {
+      "path": "examples/gateway_test_fleet/stop_fleet.sh",
+      "type": "file",
+      "size_bytes": 1328
+    },
+    {
+      "path": "examples/hermes_agent/call.py",
+      "type": "file",
+      "size_bytes": 7505
+    },
+    {
+      "path": "examples/hermes_agent/hermes_simple_example.py",
+      "type": "file",
+      "size_bytes": 3670
+    },
+    {
+      "path": "examples/hermes_agent/README.md",
+      "type": "file",
+      "size_bytes": 2198
+    },
+    {
+      "path": "examples/kotlin-openai-agent/.gradle",
+      "type": "directory"
+    },
+    {
+      "path": "examples/kotlin-openai-agent/build.gradle.kts",
+      "type": "file",
+      "size_bytes": 443
+    },
+    {
+      "path": "examples/kotlin-openai-agent/README.md",
+      "type": "file",
+      "size_bytes": 1937
+    },
+    {
+      "path": "examples/kotlin-openai-agent/settings.gradle.kts",
+      "type": "file",
+      "size_bytes": 543
+    },
+    {
+      "path": "examples/kotlin-openai-agent/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/kotlin-openai-agent/src",
+      "type": "directory"
+    },
+    {
+      "path": "examples/kotlin-openai-agent/.gradle/9.2.0",
+      "type": "directory"
+    },
+    {
+      "path": "examples/kotlin-openai-agent/.gradle/buildOutputCleanup",
+      "type": "directory"
+    },
+    {
+      "path": "examples/kotlin-openai-agent/.gradle/kotlin",
+      "type": "directory"
+    },
+    {
+      "path": "examples/kotlin-openai-agent/.gradle/vcs-1",
+      "type": "directory"
+    },
+    {
+      "path": "examples/kotlin-openai-agent/.gradle/9.2.0/checksums",
+      "type": "directory"
+    },
+    {
+      "path": "examples/kotlin-openai-agent/.gradle/9.2.0/expanded",
+      "type": "directory"
+    },
+    {
+      "path": "examples/kotlin-openai-agent/.gradle/9.2.0/fileChanges",
+      "type": "directory"
+    },
+    {
+      "path": "examples/kotlin-openai-agent/.gradle/9.2.0/fileHashes",
+      "type": "directory"
+    },
+    {
+      "path": "examples/kotlin-openai-agent/.gradle/9.2.0/gc.properties",
+      "type": "file",
+      "size_bytes": 0
+    },
+    {
+      "path": "examples/kotlin-openai-agent/.gradle/9.2.0/vcsMetadata",
+      "type": "directory"
+    },
+    {
+      "path": "examples/kotlin-openai-agent/.gradle/9.2.0/checksums/checksums.lock",
+      "type": "file",
+      "size_bytes": 17
+    },
+    {
+      "path": "examples/kotlin-openai-agent/.gradle/9.2.0/fileChanges/last-build.bin",
+      "type": "file",
+      "size_bytes": 1
+    },
+    {
+      "path": "examples/kotlin-openai-agent/.gradle/9.2.0/fileHashes/fileHashes.bin",
+      "type": "file",
+      "size_bytes": 18547
+    },
+    {
+      "path": "examples/kotlin-openai-agent/.gradle/9.2.0/fileHashes/fileHashes.lock",
+      "type": "file",
+      "size_bytes": 17
+    },
+    {
+      "path": "examples/kotlin-openai-agent/.gradle/buildOutputCleanup/buildOutputCleanup.lock",
+      "type": "file",
+      "size_bytes": 17
+    },
+    {
+      "path": "examples/kotlin-openai-agent/.gradle/buildOutputCleanup/cache.properties",
+      "type": "file",
+      "size_bytes": 51
+    },
+    {
+      "path": "examples/kotlin-openai-agent/.gradle/kotlin/errors",
+      "type": "directory"
+    },
+    {
+      "path": "examples/kotlin-openai-agent/.gradle/vcs-1/gc.properties",
+      "type": "file",
+      "size_bytes": 0
+    },
+    {
+      "path": "examples/kotlin-openai-agent/skills/question-answering",
+      "type": "directory"
+    },
+    {
+      "path": "examples/kotlin-openai-agent/skills/question-answering/skill.yaml",
+      "type": "file",
+      "size_bytes": 466
+    },
+    {
+      "path": "examples/kotlin-openai-agent/src/main",
+      "type": "directory"
+    },
+    {
+      "path": "examples/kotlin-openai-agent/src/main/kotlin",
+      "type": "directory"
+    },
+    {
+      "path": "examples/kotlin-openai-agent/src/main/kotlin/Main.kt",
+      "type": "file",
+      "size_bytes": 2334
+    },
+    {
+      "path": "examples/langgraph_blog_writing_agent/graph.py",
+      "type": "file",
+      "size_bytes": 7547
+    },
+    {
+      "path": "examples/langgraph_blog_writing_agent/main.py",
+      "type": "file",
+      "size_bytes": 1269
+    },
+    {
+      "path": "examples/langgraph_blog_writing_agent/README.md",
+      "type": "file",
+      "size_bytes": 1638
+    },
+    {
+      "path": "examples/langgraph_blog_writing_agent/schemas.py",
+      "type": "file",
+      "size_bytes": 154
+    },
+    {
+      "path": "examples/langgraph_blog_writing_agent/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/langgraph_blog_writing_agent/skills/Blog_writing_agent",
+      "type": "directory"
+    },
+    {
+      "path": "examples/langgraph_blog_writing_agent/skills/Blog_writing_agent/skill.yaml",
+      "type": "file",
+      "size_bytes": 2432
+    },
+    {
+      "path": "examples/medical_agent/medical_agent.py",
+      "type": "file",
+      "size_bytes": 3160
+    },
+    {
+      "path": "examples/medical_agent/README.md",
+      "type": "file",
+      "size_bytes": 1342
+    },
+    {
+      "path": "examples/medical_agent/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/medical_agent/skills/medical-research-skill",
+      "type": "directory"
+    },
+    {
+      "path": "examples/medical_agent/skills/medical-research-skill/skill.yaml",
+      "type": "file",
+      "size_bytes": 1855
+    },
+    {
+      "path": "examples/multilingual-collab-agent/agent_config.json",
+      "type": "file",
+      "size_bytes": 993
+    },
+    {
+      "path": "examples/multilingual-collab-agent/main.py",
+      "type": "file",
+      "size_bytes": 6725
+    },
+    {
+      "path": "examples/multilingual-collab-agent/README.md",
+      "type": "file",
+      "size_bytes": 1471
+    },
+    {
+      "path": "examples/multilingual-collab-agent/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/multilingual-collab-agent/skills/collaborate",
+      "type": "directory"
+    },
+    {
+      "path": "examples/multilingual-collab-agent/skills/research",
+      "type": "directory"
+    },
+    {
+      "path": "examples/multilingual-collab-agent/skills/translate",
+      "type": "directory"
+    },
+    {
+      "path": "examples/multilingual-collab-agent/skills/collaborate/skill.yaml",
+      "type": "file",
+      "size_bytes": 5038
+    },
+    {
+      "path": "examples/multilingual-collab-agent/skills/research/skill.yaml",
+      "type": "file",
+      "size_bytes": 4057
+    },
+    {
+      "path": "examples/multilingual-collab-agent/skills/translate/skill.yaml",
+      "type": "file",
+      "size_bytes": 4404
+    },
+    {
+      "path": "examples/news-summarizer/news_agent.py",
+      "type": "file",
+      "size_bytes": 1830
+    },
+    {
+      "path": "examples/news-summarizer/README.md",
+      "type": "file",
+      "size_bytes": 1410
+    },
+    {
+      "path": "examples/news-summarizer/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/news-summarizer/skills/news-summarization",
+      "type": "directory"
+    },
+    {
+      "path": "examples/news-summarizer/skills/news-summarization/skill.yaml",
+      "type": "file",
+      "size_bytes": 3685
+    },
+    {
+      "path": "examples/notte-browser-agent/notte_browser_agent.py",
+      "type": "file",
+      "size_bytes": 3829
+    },
+    {
+      "path": "examples/notte-browser-agent/README.md",
+      "type": "file",
+      "size_bytes": 1579
+    },
+    {
+      "path": "examples/notte-browser-agent/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/notte-browser-agent/skills/notte-browser-skill",
+      "type": "directory"
+    },
+    {
+      "path": "examples/notte-browser-agent/skills/notte-browser-skill/skill.yaml",
+      "type": "file",
+      "size_bytes": 2299
+    },
+    {
+      "path": "examples/pdf_research_agent/pdf_research_agent.py",
+      "type": "file",
+      "size_bytes": 5939
+    },
+    {
+      "path": "examples/pdf_research_agent/README.md",
+      "type": "file",
+      "size_bytes": 1425
+    },
+    {
+      "path": "examples/pdf_research_agent/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/pdf_research_agent/skills/pdf-research-skill",
+      "type": "directory"
+    },
+    {
+      "path": "examples/pdf_research_agent/skills/pdf-research-skill/skill.yaml",
+      "type": "file",
+      "size_bytes": 3431
+    },
+    {
+      "path": "examples/premium-advisor/premium_advisor.py",
+      "type": "file",
+      "size_bytes": 3694
+    },
+    {
+      "path": "examples/premium-advisor/README.md",
+      "type": "file",
+      "size_bytes": 1833
+    },
+    {
+      "path": "examples/premium-advisor/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/premium-advisor/skills/premium-market-insight-skill",
+      "type": "directory"
+    },
+    {
+      "path": "examples/premium-advisor/skills/premium-market-insight-skill/skill.yaml",
+      "type": "file",
+      "size_bytes": 1764
+    },
+    {
+      "path": "examples/private_skills_agent/acme_compliance_agent.py",
+      "type": "file",
+      "size_bytes": 3032
+    },
+    {
+      "path": "examples/private_skills_agent/README.md",
+      "type": "file",
+      "size_bytes": 1893
+    },
+    {
+      "path": "examples/private_skills_agent/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/private_skills_agent/skills/cbam-line-classify",
+      "type": "directory"
+    },
+    {
+      "path": "examples/private_skills_agent/skills/eudr-due-diligence",
+      "type": "directory"
+    },
+    {
+      "path": "examples/private_skills_agent/skills/public-greet",
+      "type": "directory"
+    },
+    {
+      "path": "examples/private_skills_agent/skills/public-status",
+      "type": "directory"
+    },
+    {
+      "path": "examples/private_skills_agent/skills/cbam-line-classify/skill.yaml",
+      "type": "file",
+      "size_bytes": 992
+    },
+    {
+      "path": "examples/private_skills_agent/skills/eudr-due-diligence/skill.yaml",
+      "type": "file",
+      "size_bytes": 862
+    },
+    {
+      "path": "examples/private_skills_agent/skills/public-greet/skill.yaml",
+      "type": "file",
+      "size_bytes": 356
+    },
+    {
+      "path": "examples/private_skills_agent/skills/public-status/skill.yaml",
+      "type": "file",
+      "size_bytes": 448
+    },
+    {
+      "path": "examples/runtime-boxd-agent/agent.py",
+      "type": "file",
+      "size_bytes": 1964
+    },
+    {
+      "path": "examples/runtime-boxd-agent/pyproject.toml",
+      "type": "file",
+      "size_bytes": 144
+    },
+    {
+      "path": "examples/runtime-boxd-agent/README.md",
+      "type": "file",
+      "size_bytes": 2085
+    },
+    {
+      "path": "examples/runtime-boxd-agent/uv.lock",
+      "type": "file",
+      "size_bytes": 140
+    },
+    {
+      "path": "examples/skills/cbt-clinical-critic",
+      "type": "directory"
+    },
+    {
+      "path": "examples/skills/cbt-drafter",
+      "type": "directory"
+    },
+    {
+      "path": "examples/skills/cbt-safety-guardian",
+      "type": "directory"
+    },
+    {
+      "path": "examples/skills/cbt-supervisor-orchestrator",
+      "type": "directory"
+    },
+    {
+      "path": "examples/skills/README.md",
+      "type": "file",
+      "size_bytes": 1187
+    },
+    {
+      "path": "examples/skills/zk-policy",
+      "type": "directory"
+    },
+    {
+      "path": "examples/skills/cbt-clinical-critic/skill.yaml",
+      "type": "file",
+      "size_bytes": 866
+    },
+    {
+      "path": "examples/skills/cbt-drafter/skill.yaml",
+      "type": "file",
+      "size_bytes": 1221
+    },
+    {
+      "path": "examples/skills/cbt-safety-guardian/skill.yaml",
+      "type": "file",
+      "size_bytes": 883
+    },
+    {
+      "path": "examples/skills/cbt-supervisor-orchestrator/skill.yaml",
+      "type": "file",
+      "size_bytes": 950
+    },
+    {
+      "path": "examples/skills/zk-policy/skill.yaml",
+      "type": "file",
+      "size_bytes": 630
+    },
+    {
+      "path": "examples/song-meaning-agent/README.md",
+      "type": "file",
+      "size_bytes": 1870
+    },
+    {
+      "path": "examples/song-meaning-agent/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/song-meaning-agent/song_meaning_agent.py",
+      "type": "file",
+      "size_bytes": 4951
+    },
+    {
+      "path": "examples/song-meaning-agent/skills/song-meaning-skill",
+      "type": "directory"
+    },
+    {
+      "path": "examples/song-meaning-agent/skills/song-meaning-skill/skill.yaml",
+      "type": "file",
+      "size_bytes": 4612
+    },
+    {
+      "path": "examples/speech-to-text/README.md",
+      "type": "file",
+      "size_bytes": 1371
+    },
+    {
+      "path": "examples/speech-to-text/samples",
+      "type": "directory"
+    },
+    {
+      "path": "examples/speech-to-text/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/speech-to-text/speech_to_text_agent.py",
+      "type": "file",
+      "size_bytes": 4585
+    },
+    {
+      "path": "examples/speech-to-text/samples/porsche_macan_ad.mp3",
+      "type": "file",
+      "size_bytes": 1242377
+    },
+    {
+      "path": "examples/speech-to-text/skills/speech-recognition",
+      "type": "directory"
+    },
+    {
+      "path": "examples/speech-to-text/skills/speech-recognition/skill.yaml",
+      "type": "file",
+      "size_bytes": 1254
+    },
+    {
+      "path": "examples/summarizer/README.md",
+      "type": "file",
+      "size_bytes": 1148
+    },
+    {
+      "path": "examples/summarizer/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/summarizer/summarizer_agent.py",
+      "type": "file",
+      "size_bytes": 1428
+    },
+    {
+      "path": "examples/summarizer/skills/text-summarization-skill",
+      "type": "directory"
+    },
+    {
+      "path": "examples/summarizer/skills/text-summarization-skill/skill.yaml",
+      "type": "file",
+      "size_bytes": 2003
+    },
+    {
+      "path": "examples/typescript-langchain-agent/index.ts",
+      "type": "file",
+      "size_bytes": 1964
+    },
+    {
+      "path": "examples/typescript-langchain-agent/package-lock.json",
+      "type": "file",
+      "size_bytes": 23784
+    },
+    {
+      "path": "examples/typescript-langchain-agent/package.json",
+      "type": "file",
+      "size_bytes": 419
+    },
+    {
+      "path": "examples/typescript-langchain-agent/README.md",
+      "type": "file",
+      "size_bytes": 1234
+    },
+    {
+      "path": "examples/typescript-langchain-agent/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/typescript-langchain-agent/tsconfig.json",
+      "type": "file",
+      "size_bytes": 155
+    },
+    {
+      "path": "examples/typescript-langchain-agent/skills/research",
+      "type": "directory"
+    },
+    {
+      "path": "examples/typescript-langchain-agent/skills/research/SKILL.md",
+      "type": "file",
+      "size_bytes": 2336
+    },
+    {
+      "path": "examples/typescript-langchain-agent/skills/research/skill.yaml",
+      "type": "file",
+      "size_bytes": 2843
+    },
+    {
+      "path": "examples/typescript-langchain-quiz-agent/package-lock.json",
+      "type": "file",
+      "size_bytes": 25002
+    },
+    {
+      "path": "examples/typescript-langchain-quiz-agent/package.json",
+      "type": "file",
+      "size_bytes": 484
+    },
+    {
+      "path": "examples/typescript-langchain-quiz-agent/quiz-agent.ts",
+      "type": "file",
+      "size_bytes": 2566
+    },
+    {
+      "path": "examples/typescript-langchain-quiz-agent/README.md",
+      "type": "file",
+      "size_bytes": 1470
+    },
+    {
+      "path": "examples/typescript-langchain-quiz-agent/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/typescript-langchain-quiz-agent/tsconfig.json",
+      "type": "file",
+      "size_bytes": 155
+    },
+    {
+      "path": "examples/typescript-langchain-quiz-agent/skills/quiz-generation",
+      "type": "directory"
+    },
+    {
+      "path": "examples/typescript-langchain-quiz-agent/skills/quiz-generation/SKILL.md",
+      "type": "file",
+      "size_bytes": 3169
+    },
+    {
+      "path": "examples/typescript-langchain-quiz-agent/skills/quiz-generation/skill.yaml",
+      "type": "file",
+      "size_bytes": 3331
+    },
+    {
+      "path": "examples/typescript-openai-agent/index.ts",
+      "type": "file",
+      "size_bytes": 1355
+    },
+    {
+      "path": "examples/typescript-openai-agent/package-lock.json",
+      "type": "file",
+      "size_bytes": 33791
+    },
+    {
+      "path": "examples/typescript-openai-agent/package.json",
+      "type": "file",
+      "size_bytes": 403
+    },
+    {
+      "path": "examples/typescript-openai-agent/README.md",
+      "type": "file",
+      "size_bytes": 1861
+    },
+    {
+      "path": "examples/typescript-openai-agent/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/typescript-openai-agent/tsconfig.json",
+      "type": "file",
+      "size_bytes": 155
+    },
+    {
+      "path": "examples/typescript-openai-agent/skills/question-answering",
+      "type": "directory"
+    },
+    {
+      "path": "examples/typescript-openai-agent/skills/question-answering/SKILL.md",
+      "type": "file",
+      "size_bytes": 3593
+    },
+    {
+      "path": "examples/typescript-openai-agent/skills/question-answering/skill.yaml",
+      "type": "file",
+      "size_bytes": 2973
+    },
+    {
+      "path": "examples/weather-research/README.md",
+      "type": "file",
+      "size_bytes": 1171
+    },
+    {
+      "path": "examples/weather-research/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/weather-research/weather_research_agent.py",
+      "type": "file",
+      "size_bytes": 2761
+    },
+    {
+      "path": "examples/weather-research/skills/weather-research-skill",
+      "type": "directory"
+    },
+    {
+      "path": "examples/weather-research/skills/weather-research-skill/skill.yaml",
+      "type": "file",
+      "size_bytes": 1493
+    },
+    {
+      "path": "examples/web-scraping-agent/README.md",
+      "type": "file",
+      "size_bytes": 1715
+    },
+    {
+      "path": "examples/web-scraping-agent/skills",
+      "type": "directory"
+    },
+    {
+      "path": "examples/web-scraping-agent/web_scraping_agent.py",
+      "type": "file",
+      "size_bytes": 2826
+    },
+    {
+      "path": "examples/web-scraping-agent/skills/web-scraping-skill",
+      "type": "directory"
+    },
+    {
+      "path": "examples/web-scraping-agent/skills/web-scraping-skill/skill.yaml",
+      "type": "file",
+      "size_bytes": 1592
+    },
+    {
+      "path": "gateway/.gitignore",
+      "type": "file",
+      "size_bytes": 87
+    },
+    {
+      "path": "gateway/agents",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/openapi.yaml",
+      "type": "file",
+      "size_bytes": 54125
+    },
+    {
+      "path": "gateway/package-lock.json",
+      "type": "file",
+      "size_bytes": 86408
+    },
+    {
+      "path": "gateway/package.json",
+      "type": "file",
+      "size_bytes": 1339
+    },
+    {
+      "path": "gateway/README.md",
+      "type": "file",
+      "size_bytes": 12256
+    },
+    {
+      "path": "gateway/recipes",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/scripts",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/tests",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/tsconfig.json",
+      "type": "file",
+      "size_bytes": 480
+    },
+    {
+      "path": "gateway/vitest.config.ts",
+      "type": "file",
+      "size_bytes": 908
+    },
+    {
+      "path": "gateway/agents/planner.md",
+      "type": "file",
+      "size_bytes": 2311
+    },
+    {
+      "path": "gateway/recipes/multi-agent-research",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/recipes/payment-required-flow",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/recipes/multi-agent-research/RECIPE.md",
+      "type": "file",
+      "size_bytes": 3532
+    },
+    {
+      "path": "gateway/recipes/payment-required-flow/RECIPE.md",
+      "type": "file",
+      "size_bytes": 3331
+    },
+    {
+      "path": "gateway/scripts/e2e-deadline-check.ts",
+      "type": "file",
+      "size_bytes": 4465
+    },
+    {
+      "path": "gateway/src/_shared",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src/agent",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src/api",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src/auth",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src/bindu",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src/bus",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src/comms-forwarder.ts",
+      "type": "file",
+      "size_bytes": 1866
+    },
+    {
+      "path": "gateway/src/config",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src/index.ts",
+      "type": "file",
+      "size_bytes": 13282
+    },
+    {
+      "path": "gateway/src/permission",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src/planner",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src/provider",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src/recipe",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src/server",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src/session",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src/tool",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src/_shared/util",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src/_shared/util/frontmatter.ts",
+      "type": "file",
+      "size_bytes": 3713
+    },
+    {
+      "path": "gateway/src/agent/index.ts",
+      "type": "file",
+      "size_bytes": 6357
+    },
+    {
+      "path": "gateway/src/api/did-route.ts",
+      "type": "file",
+      "size_bytes": 3144
+    },
+    {
+      "path": "gateway/src/api/health-route.ts",
+      "type": "file",
+      "size_bytes": 10078
+    },
+    {
+      "path": "gateway/src/api/plan-route.ts",
+      "type": "file",
+      "size_bytes": 23357
+    },
+    {
+      "path": "gateway/src/auth/index.ts",
+      "type": "file",
+      "size_bytes": 4277
+    },
+    {
+      "path": "gateway/src/bindu/auth",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src/bindu/client",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src/bindu/identity",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src/bindu/index.ts",
+      "type": "file",
+      "size_bytes": 863
+    },
+    {
+      "path": "gateway/src/bindu/protocol",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/src/bindu/auth/resolver.ts",
+      "type": "file",
+      "size_bytes": 4675
+    },
+    {
+      "path": "gateway/src/bindu/client/agent-card.ts",
+      "type": "file",
+      "size_bytes": 3475
+    },
+    {
+      "path": "gateway/src/bindu/client/fetch.ts",
+      "type": "file",
+      "size_bytes": 6865
+    },
+    {
+      "path": "gateway/src/bindu/client/index.ts",
+      "type": "file",
+      "size_bytes": 8750
+    },
+    {
+      "path": "gateway/src/bindu/client/mtls.ts",
+      "type": "file",
+      "size_bytes": 5726
+    },
+    {
+      "path": "gateway/src/bindu/client/poll.ts",
+      "type": "file",
+      "size_bytes": 10378
+    },
+    {
+      "path": "gateway/src/bindu/identity/bootstrap.ts",
+      "type": "file",
+      "size_bytes": 944
+    },
+    {
+      "path": "gateway/src/bindu/identity/hydra-admin.ts",
+      "type": "file",
+      "size_bytes": 5502
+    },
+    {
+      "path": "gateway/src/bindu/identity/hydra-token.ts",
+      "type": "file",
+      "size_bytes": 4096
+    },
+    {
+      "path": "gateway/src/bindu/identity/index.ts",
+      "type": "file",
+      "size_bytes": 598
+    },
+    {
+      "path": "gateway/src/bindu/identity/local.ts",
+      "type": "file",
+      "size_bytes": 8173
+    },
+    {
+      "path": "gateway/src/bindu/identity/resolve.ts",
+      "type": "file",
+      "size_bytes": 2361
+    },
+    {
+      "path": "gateway/src/bindu/identity/verify.ts",
+      "type": "file",
+      "size_bytes": 2965
+    },
+    {
+      "path": "gateway/src/bindu/protocol/agent-card.ts",
+      "type": "file",
+      "size_bytes": 8535
+    },
+    {
+      "path": "gateway/src/bindu/protocol/identity.ts",
+      "type": "file",
+      "size_bytes": 2489
+    },
+    {
+      "path": "gateway/src/bindu/protocol/index.ts",
+      "type": "file",
+      "size_bytes": 159
+    },
+    {
+      "path": "gateway/src/bindu/protocol/jsonrpc.ts",
+      "type": "file",
+      "size_bytes": 5068
+    },
+    {
+      "path": "gateway/src/bindu/protocol/normalize.ts",
+      "type": "file",
+      "size_bytes": 7237
+    },
+    {
+      "path": "gateway/src/bindu/protocol/types.ts",
+      "type": "file",
+      "size_bytes": 6413
+    },
+    {
+      "path": "gateway/src/bus/bus-event.ts",
+      "type": "file",
+      "size_bytes": 948
+    },
+    {
+      "path": "gateway/src/bus/index.ts",
+      "type": "file",
+      "size_bytes": 2474
+    },
+    {
+      "path": "gateway/src/config/index.ts",
+      "type": "file",
+      "size_bytes": 944
+    },
+    {
+      "path": "gateway/src/config/loader.ts",
+      "type": "file",
+      "size_bytes": 5497
+    },
+    {
+      "path": "gateway/src/config/schema.ts",
+      "type": "file",
+      "size_bytes": 2982
+    },
+    {
+      "path": "gateway/src/permission/index.ts",
+      "type": "file",
+      "size_bytes": 3780
+    },
+    {
+      "path": "gateway/src/planner/index.ts",
+      "type": "file",
+      "size_bytes": 26375
+    },
+    {
+      "path": "gateway/src/planner/skill-tool.ts",
+      "type": "file",
+      "size_bytes": 7870
+    },
+    {
+      "path": "gateway/src/planner/task-continuity.ts",
+      "type": "file",
+      "size_bytes": 2618
+    },
+    {
+      "path": "gateway/src/planner/util.ts",
+      "type": "file",
+      "size_bytes": 7215
+    },
+    {
+      "path": "gateway/src/provider/index.ts",
+      "type": "file",
+      "size_bytes": 7762
+    },
+    {
+      "path": "gateway/src/recipe/index.ts",
+      "type": "file",
+      "size_bytes": 9086
+    },
+    {
+      "path": "gateway/src/server/index.ts",
+      "type": "file",
+      "size_bytes": 790
+    },
+    {
+      "path": "gateway/src/session/compaction.ts",
+      "type": "file",
+      "size_bytes": 13596
+    },
+    {
+      "path": "gateway/src/session/doom-loop.ts",
+      "type": "file",
+      "size_bytes": 2824
+    },
+    {
+      "path": "gateway/src/session/index.ts",
+      "type": "file",
+      "size_bytes": 9264
+    },
+    {
+      "path": "gateway/src/session/llm.ts",
+      "type": "file",
+      "size_bytes": 6906
+    },
+    {
+      "path": "gateway/src/session/message.ts",
+      "type": "file",
+      "size_bytes": 6127
+    },
+    {
+      "path": "gateway/src/session/overflow.ts",
+      "type": "file",
+      "size_bytes": 5476
+    },
+    {
+      "path": "gateway/src/session/prompt-util.ts",
+      "type": "file",
+      "size_bytes": 3744
+    },
+    {
+      "path": "gateway/src/session/prompt.ts",
+      "type": "file",
+      "size_bytes": 17961
+    },
+    {
+      "path": "gateway/src/session/schema.ts",
+      "type": "file",
+      "size_bytes": 975
+    },
+    {
+      "path": "gateway/src/session/summary.ts",
+      "type": "file",
+      "size_bytes": 4220
+    },
+    {
+      "path": "gateway/src/tool/recipe.ts",
+      "type": "file",
+      "size_bytes": 7579
+    },
+    {
+      "path": "gateway/src/tool/registry.ts",
+      "type": "file",
+      "size_bytes": 2321
+    },
+    {
+      "path": "gateway/src/tool/tool.ts",
+      "type": "file",
+      "size_bytes": 2327
+    },
+    {
+      "path": "gateway/tests/api",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/tests/bindu",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/tests/helpers",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/tests/index-identity.test.ts",
+      "type": "file",
+      "size_bytes": 3821
+    },
+    {
+      "path": "gateway/tests/integration",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/tests/planner",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/tests/provider",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/tests/recipe",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/tests/session",
+      "type": "directory"
+    },
+    {
+      "path": "gateway/tests/api/bearer-token.test.ts",
+      "type": "file",
+      "size_bytes": 4224
+    },
+    {
+      "path": "gateway/tests/api/did-route.test.ts",
+      "type": "file",
+      "size_bytes": 6553
+    },
+    {
+      "path": "gateway/tests/api/error-detail.test.ts",
+      "type": "file",
+      "size_bytes": 2711
+    },
+    {
+      "path": "gateway/tests/api/find-agent-did.test.ts",
+      "type": "file",
+      "size_bytes": 3699
+    },
+    {
+      "path": "gateway/tests/api/health-route.test.ts",
+      "type": "file",
+      "size_bytes": 2507
+    },
+    {
+      "path": "gateway/tests/api/plan-route-filter.test.ts",
+      "type": "file",
+      "size_bytes": 4937
+    },
+    {
+      "path": "gateway/tests/bindu/agent-card-fetch.test.ts",
+      "type": "file",
+      "size_bytes": 5284
+    },
+    {
+      "path": "gateway/tests/bindu/auth-resolver.test.ts",
+      "type": "file",
+      "size_bytes": 8519
+    },
+    {
+      "path": "gateway/tests/bindu/hydra-admin.test.ts",
+      "type": "file",
+      "size_bytes": 5847
+    },
+    {
+      "path": "gateway/tests/bindu/hydra-token.test.ts",
+      "type": "file",
+      "size_bytes": 5655
+    },
+    {
+      "path": "gateway/tests/bindu/identity-local.test.ts",
+      "type": "file",
+      "size_bytes": 8950
+    },
+    {
+      "path": "gateway/tests/bindu/identity.test.ts",
+      "type": "file",
+      "size_bytes": 2443
+    },
+    {
+      "path": "gateway/tests/bindu/poll.test.ts",
+      "type": "file",
+      "size_bytes": 8593
+    },
+    {
+      "path": "gateway/tests/bindu/protocol.test.ts",
+      "type": "file",
+      "size_bytes": 6110
+    },
+    {
+      "path": "gateway/tests/helpers/mock-bindu-agent.ts",
+      "type": "file",
+      "size_bytes": 7075
+    },
+    {
+      "path": "gateway/tests/integration/bindu-client-e2e.test.ts",
+      "type": "file",
+      "size_bytes": 5072
+    },
+    {
+      "path": "gateway/tests/planner/plan-request-schema.test.ts",
+      "type": "file",
+      "size_bytes": 6223
+    },
+    {
+      "path": "gateway/tests/planner/session-lock.test.ts",
+      "type": "file",
+      "size_bytes": 5229
+    },
+    {
+      "path": "gateway/tests/planner/task-continuity.test.ts",
+      "type": "file",
+      "size_bytes": 5186
+    },
+    {
+      "path": "gateway/tests/planner/tool-id-collision.test.ts",
+      "type": "file",
+      "size_bytes": 3545
+    },
+    {
+      "path": "gateway/tests/planner/verified-label.test.ts",
+      "type": "file",
+      "size_bytes": 2517
+    },
+    {
+      "path": "gateway/tests/provider/openrouter-body-injection.test.ts",
+      "type": "file",
+      "size_bytes": 4903
+    },
+    {
+      "path": "gateway/tests/recipe/loader.test.ts",
+      "type": "file",
+      "size_bytes": 6318
+    },
+    {
+      "path": "gateway/tests/recipe/tool.test.ts",
+      "type": "file",
+      "size_bytes": 7201
+    },
+    {
+      "path": "gateway/tests/session/compaction-dedupe.test.ts",
+      "type": "file",
+      "size_bytes": 4407
+    },
+    {
+      "path": "gateway/tests/session/compaction-split.test.ts",
+      "type": "file",
+      "size_bytes": 7325
+    },
+    {
+      "path": "gateway/tests/session/doom-loop.test.ts",
+      "type": "file",
+      "size_bytes": 2902
+    },
+    {
+      "path": "gateway/tests/session/overflow-threshold.test.ts",
+      "type": "file",
+      "size_bytes": 5314
+    },
+    {
+      "path": "gateway/tests/session/summary.test.ts",
+      "type": "file",
+      "size_bytes": 5221
+    },
+    {
+      "path": "i18n/README.bn.md",
+      "type": "file",
+      "size_bytes": 21578
+    },
+    {
+      "path": "i18n/README.de.md",
+      "type": "file",
+      "size_bytes": 15591
+    },
+    {
+      "path": "i18n/README.es.md",
+      "type": "file",
+      "size_bytes": 15373
+    },
+    {
+      "path": "i18n/README.fr.md",
+      "type": "file",
+      "size_bytes": 15655
+    },
+    {
+      "path": "i18n/README.hi.md",
+      "type": "file",
+      "size_bytes": 21813
+    },
+    {
+      "path": "i18n/README.nl.md",
+      "type": "file",
+      "size_bytes": 15108
+    },
+    {
+      "path": "i18n/README.ta.md",
+      "type": "file",
+      "size_bytes": 23638
+    },
+    {
+      "path": "i18n/README.zh.md",
+      "type": "file",
+      "size_bytes": 14592
+    },
+    {
+      "path": "inbox/.gitignore",
+      "type": "file",
+      "size_bytes": 101
+    },
+    {
+      "path": "inbox/index.html",
+      "type": "file",
+      "size_bytes": 344
+    },
+    {
+      "path": "inbox/LICENSE",
+      "type": "file",
+      "size_bytes": 10772
+    },
+    {
+      "path": "inbox/NOTICE",
+      "type": "file",
+      "size_bytes": 548
+    },
+    {
+      "path": "inbox/package-lock.json",
+      "type": "file",
+      "size_bytes": 115670
+    },
+    {
+      "path": "inbox/package.json",
+      "type": "file",
+      "size_bytes": 1114
+    },
+    {
+      "path": "inbox/public",
+      "type": "directory"
+    },
+    {
+      "path": "inbox/README.md",
+      "type": "file",
+      "size_bytes": 20643
+    },
+    {
+      "path": "inbox/scripts",
+      "type": "directory"
+    },
+    {
+      "path": "inbox/server",
+      "type": "directory"
+    },
+    {
+      "path": "inbox/src",
+      "type": "directory"
+    },
+    {
+      "path": "inbox/tsconfig.json",
+      "type": "file",
+      "size_bytes": 589
+    },
+    {
+      "path": "inbox/tsconfig.node.json",
+      "type": "file",
+      "size_bytes": 279
+    },
+    {
+      "path": "inbox/vite.config.ts",
+      "type": "file",
+      "size_bytes": 714
+    },
+    {
+      "path": "inbox/public/bindu.png",
+      "type": "file",
+      "size_bytes": 419527
+    },
+    {
+      "path": "inbox/scripts/spawn-demo-peers.sh",
+      "type": "file",
+      "size_bytes": 3416
+    },
+    {
+      "path": "inbox/scripts/stop-demo-peers.sh",
+      "type": "file",
+      "size_bytes": 1300
+    },
+    {
+      "path": "inbox/server/db.ts",
+      "type": "file",
+      "size_bytes": 23616
+    },
+    {
+      "path": "inbox/server/index.ts",
+      "type": "file",
+      "size_bytes": 71388
+    },
+    {
+      "path": "inbox/server/personal-agent.ts",
+      "type": "file",
+      "size_bytes": 23976
+    },
+    {
+      "path": "inbox/server/utils.ts",
+      "type": "file",
+      "size_bytes": 12422
+    },
+    {
+      "path": "inbox/src/App.tsx",
+      "type": "file",
+      "size_bytes": 3465
+    },
+    {
+      "path": "inbox/src/components",
+      "type": "directory"
+    },
+    {
+      "path": "inbox/src/index.css",
+      "type": "file",
+      "size_bytes": 2836
+    },
+    {
+      "path": "inbox/src/lib",
+      "type": "directory"
+    },
+    {
+      "path": "inbox/src/main.tsx",
+      "type": "file",
+      "size_bytes": 299
+    },
+    {
+      "path": "inbox/src/state.ts",
+      "type": "file",
+      "size_bytes": 9031
+    },
+    {
+      "path": "inbox/src/types.ts",
+      "type": "file",
+      "size_bytes": 1804
+    },
+    {
+      "path": "inbox/src/vite-env.d.ts",
+      "type": "file",
+      "size_bytes": 160
+    },
+    {
+      "path": "inbox/src/components/AddAgentModal.tsx",
+      "type": "file",
+      "size_bytes": 3379
+    },
+    {
+      "path": "inbox/src/components/AgentInfoModal.tsx",
+      "type": "file",
+      "size_bytes": 18617
+    },
+    {
+      "path": "inbox/src/components/AgentPicker.tsx",
+      "type": "file",
+      "size_bytes": 6249
+    },
+    {
+      "path": "inbox/src/components/ComposeModal.tsx",
+      "type": "file",
+      "size_bytes": 21393
+    },
+    {
+      "path": "inbox/src/components/DetailRail.tsx",
+      "type": "file",
+      "size_bytes": 10116
+    },
+    {
+      "path": "inbox/src/components/DraftList.tsx",
+      "type": "file",
+      "size_bytes": 2451
+    },
+    {
+      "path": "inbox/src/components/EventRow.tsx",
+      "type": "file",
+      "size_bytes": 9649
+    },
+    {
+      "path": "inbox/src/components/FormError.tsx",
+      "type": "file",
+      "size_bytes": 848
+    },
+    {
+      "path": "inbox/src/components/Modal.tsx",
+      "type": "file",
+      "size_bytes": 1249
+    },
+    {
+      "path": "inbox/src/components/ModalCloseButton.tsx",
+      "type": "file",
+      "size_bytes": 552
+    },
+    {
+      "path": "inbox/src/components/PersonalAgentWizard.tsx",
+      "type": "file",
+      "size_bytes": 28225
+    },
+    {
+      "path": "inbox/src/components/SettingsModal.tsx",
+      "type": "file",
+      "size_bytes": 8858
+    },
+    {
+      "path": "inbox/src/components/Sidebar.tsx",
+      "type": "file",
+      "size_bytes": 20254
+    },
+    {
+      "path": "inbox/src/components/StreamPanel.tsx",
+      "type": "file",
+      "size_bytes": 11349
+    },
+    {
+      "path": "inbox/src/components/ThreadList.tsx",
+      "type": "file",
+      "size_bytes": 14909
+    },
+    {
+      "path": "inbox/src/components/ThreadView.tsx",
+      "type": "file",
+      "size_bytes": 9014
+    },
+    {
+      "path": "inbox/src/lib/agent-kind.ts",
+      "type": "file",
+      "size_bytes": 629
+    },
+    {
+      "path": "inbox/src/lib/api-types.ts",
+      "type": "file",
+      "size_bytes": 2672
+    },
+    {
+      "path": "inbox/src/lib/constants.ts",
+      "type": "file",
+      "size_bytes": 426
+    },
+    {
+      "path": "inbox/src/lib/fetch.ts",
+      "type": "file",
+      "size_bytes": 1563
+    },
+    {
+      "path": "inbox/src/lib/format.ts",
+      "type": "file",
+      "size_bytes": 6004
+    },
+    {
+      "path": "inbox/src/lib/hooks.ts",
+      "type": "file",
+      "size_bytes": 475
+    },
+    {
+      "path": "inbox/src/lib/liveStream.ts",
+      "type": "file",
+      "size_bytes": 11397
+    },
+    {
+      "path": "inbox/src/lib/pipedream.ts",
+      "type": "file",
+      "size_bytes": 3861
+    },
+    {
+      "path": "inbox/src/lib/sse.ts",
+      "type": "file",
+      "size_bytes": 2084
+    },
+    {
+      "path": "inbox/src/lib/threads.ts",
+      "type": "file",
+      "size_bytes": 6333
+    },
+    {
+      "path": "proto/agent_handler.proto",
+      "type": "file",
+      "size_bytes": 6961
+    },
+    {
+      "path": "release-notes/2026.12.5.txt",
+      "type": "file",
+      "size_bytes": 11233
+    },
+    {
+      "path": "release-notes/2026.20.2.txt",
+      "type": "file",
+      "size_bytes": 15239
+    },
+    {
+      "path": "release-notes/2026.20.3.txt",
+      "type": "file",
+      "size_bytes": 17126
+    },
+    {
+      "path": "release-notes/2026.20.7.txt",
+      "type": "file",
+      "size_bytes": 11933
+    },
+    {
+      "path": "release-notes/2026.21.1.txt",
+      "type": "file",
+      "size_bytes": 11800
+    },
+    {
+      "path": "release-notes/2026.22.4.txt",
+      "type": "file",
+      "size_bytes": 5858
+    },
+    {
+      "path": "release-notes/2026.3.3.txt",
+      "type": "file",
+      "size_bytes": 3725
+    },
+    {
+      "path": "release-notes/2026.3.5.txt",
+      "type": "file",
+      "size_bytes": 6142
+    },
+    {
+      "path": "release-notes/2026.6.6.txt",
+      "type": "file",
+      "size_bytes": 6558
+    },
+    {
+      "path": "release-notes/2026.7.3.txt",
+      "type": "file",
+      "size_bytes": 4763
+    },
+    {
+      "path": "release-notes/2026.8.5.txt",
+      "type": "file",
+      "size_bytes": 8204
+    },
+    {
+      "path": "release-notes/2026.8.7.1.txt",
+      "type": "file",
+      "size_bytes": 2293
+    },
+    {
+      "path": "release-notes/2026.8.7.2.txt",
+      "type": "file",
+      "size_bytes": 2291
+    },
+    {
+      "path": "release-notes/2026.8.7.3.txt",
+      "type": "file",
+      "size_bytes": 2291
+    },
+    {
+      "path": "release-notes/2026.8.7.txt",
+      "type": "file",
+      "size_bytes": 2291
+    },
+    {
+      "path": "release-notes/2026.9.1.txt",
+      "type": "file",
+      "size_bytes": 2291
+    },
+    {
+      "path": "release-notes/2026.9.2.1.txt",
+      "type": "file",
+      "size_bytes": 1042
+    },
+    {
+      "path": "release-notes/2026.9.2.2.txt",
+      "type": "file",
+      "size_bytes": 1042
+    },
+    {
+      "path": "release-notes/2026.9.2.txt",
+      "type": "file",
+      "size_bytes": 1905
+    },
+    {
+      "path": "release-notes/2026.9.4.txt",
+      "type": "file",
+      "size_bytes": 7554
+    },
+    {
+      "path": "scripts/.gitignore",
+      "type": "file",
+      "size_bytes": 30
+    },
+    {
+      "path": "scripts/backfill_owner_did.py",
+      "type": "file",
+      "size_bytes": 5306
+    },
+    {
+      "path": "scripts/bindu-dryrun.ts",
+      "type": "file",
+      "size_bytes": 13274
+    },
+    {
+      "path": "scripts/dryrun-fixtures",
+      "type": "directory"
+    },
+    {
+      "path": "scripts/generate_protos.sh",
+      "type": "file",
+      "size_bytes": 2278
+    },
+    {
+      "path": "scripts/package-lock.json",
+      "type": "file",
+      "size_bytes": 19121
+    },
+    {
+      "path": "scripts/package.json",
+      "type": "file",
+      "size_bytes": 571
+    },
+    {
+      "path": "scripts/dryrun-fixtures/echo-agent",
+      "type": "directory"
+    },
+    {
+      "path": "scripts/dryrun-fixtures/echo-agent/agent-card.json",
+      "type": "file",
+      "size_bytes": 1655
+    },
+    {
+      "path": "scripts/dryrun-fixtures/echo-agent/did-doc.json",
+      "type": "file",
+      "size_bytes": 610
+    },
+    {
+      "path": "scripts/dryrun-fixtures/echo-agent/final-task.json",
+      "type": "file",
+      "size_bytes": 1352
+    },
+    {
+      "path": "scripts/dryrun-fixtures/echo-agent/negotiation.json",
+      "type": "file",
+      "size_bytes": 251
+    },
+    {
+      "path": "scripts/dryrun-fixtures/echo-agent/NOTES.md",
+      "type": "file",
+      "size_bytes": 7513
+    },
+    {
+      "path": "scripts/dryrun-fixtures/echo-agent/skill-question-answering-v1.json",
+      "type": "file",
+      "size_bytes": 8370
+    },
+    {
+      "path": "scripts/dryrun-fixtures/echo-agent/skills.json",
+      "type": "file",
+      "size_bytes": 1845
+    },
+    {
+      "path": "scripts/dryrun-fixtures/echo-agent/submit-response.json",
+      "type": "file",
+      "size_bytes": 742
+    },
+    {
+      "path": "sdks/kotlin",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/typescript",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/kotlin/.gradle",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/kotlin/build.gradle.kts",
+      "type": "file",
+      "size_bytes": 1507
+    },
+    {
+      "path": "sdks/kotlin/settings.gradle.kts",
+      "type": "file",
+      "size_bytes": 31
+    },
+    {
+      "path": "sdks/kotlin/src",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/kotlin/.gradle/9.2.0",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/kotlin/.gradle/buildOutputCleanup",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/kotlin/.gradle/kotlin",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/kotlin/.gradle/vcs-1",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/kotlin/.gradle/9.2.0/checksums",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/kotlin/.gradle/9.2.0/expanded",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/kotlin/.gradle/9.2.0/fileChanges",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/kotlin/.gradle/9.2.0/fileHashes",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/kotlin/.gradle/9.2.0/gc.properties",
+      "type": "file",
+      "size_bytes": 0
+    },
+    {
+      "path": "sdks/kotlin/.gradle/9.2.0/vcsMetadata",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/kotlin/.gradle/9.2.0/checksums/checksums.lock",
+      "type": "file",
+      "size_bytes": 17
+    },
+    {
+      "path": "sdks/kotlin/.gradle/9.2.0/checksums/md5-checksums.bin",
+      "type": "file",
+      "size_bytes": 20447
+    },
+    {
+      "path": "sdks/kotlin/.gradle/9.2.0/checksums/sha1-checksums.bin",
+      "type": "file",
+      "size_bytes": 22763
+    },
+    {
+      "path": "sdks/kotlin/.gradle/9.2.0/fileChanges/last-build.bin",
+      "type": "file",
+      "size_bytes": 1
+    },
+    {
+      "path": "sdks/kotlin/.gradle/9.2.0/fileHashes/fileHashes.bin",
+      "type": "file",
+      "size_bytes": 18547
+    },
+    {
+      "path": "sdks/kotlin/.gradle/9.2.0/fileHashes/fileHashes.lock",
+      "type": "file",
+      "size_bytes": 17
+    },
+    {
+      "path": "sdks/kotlin/.gradle/buildOutputCleanup/buildOutputCleanup.lock",
+      "type": "file",
+      "size_bytes": 17
+    },
+    {
+      "path": "sdks/kotlin/.gradle/buildOutputCleanup/cache.properties",
+      "type": "file",
+      "size_bytes": 51
+    },
+    {
+      "path": "sdks/kotlin/.gradle/kotlin/errors",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/kotlin/.gradle/vcs-1/gc.properties",
+      "type": "file",
+      "size_bytes": 0
+    },
+    {
+      "path": "sdks/kotlin/src/main",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/kotlin/src/main/kotlin",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/kotlin/src/main/proto",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/kotlin/src/main/kotlin/com",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/kotlin/src/main/kotlin/com/getbindu",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/kotlin/src/main/kotlin/com/getbindu/sdk",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/kotlin/src/main/kotlin/com/getbindu/sdk/BinduAgent.kt",
+      "type": "file",
+      "size_bytes": 8625
+    },
+    {
+      "path": "sdks/kotlin/src/main/kotlin/com/getbindu/sdk/CoreLauncher.kt",
+      "type": "file",
+      "size_bytes": 3397
+    },
+    {
+      "path": "sdks/kotlin/src/main/proto/agent_handler.proto",
+      "type": "file",
+      "size_bytes": 6961
+    },
+    {
+      "path": "sdks/typescript/package-lock.json",
+      "type": "file",
+      "size_bytes": 14964
+    },
+    {
+      "path": "sdks/typescript/package.json",
+      "type": "file",
+      "size_bytes": 868
+    },
+    {
+      "path": "sdks/typescript/proto",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/typescript/README.md",
+      "type": "file",
+      "size_bytes": 12071
+    },
+    {
+      "path": "sdks/typescript/src",
+      "type": "directory"
+    },
+    {
+      "path": "sdks/typescript/tsconfig.json",
+      "type": "file",
+      "size_bytes": 445
+    },
+    {
+      "path": "sdks/typescript/proto/agent_handler.proto",
+      "type": "file",
+      "size_bytes": 6961
+    },
+    {
+      "path": "sdks/typescript/src/client.ts",
+      "type": "file",
+      "size_bytes": 2881
+    },
+    {
+      "path": "sdks/typescript/src/core-launcher.ts",
+      "type": "file",
+      "size_bytes": 4632
+    },
+    {
+      "path": "sdks/typescript/src/index.ts",
+      "type": "file",
+      "size_bytes": 6700
+    },
+    {
+      "path": "sdks/typescript/src/server.ts",
+      "type": "file",
+      "size_bytes": 3651
+    },
+    {
+      "path": "sdks/typescript/src/types.ts",
+      "type": "file",
+      "size_bytes": 2922
+    },
+    {
+      "path": "tests/__init__.py",
+      "type": "file",
+      "size_bytes": 38
+    },
+    {
+      "path": "tests/conftest.py",
+      "type": "file",
+      "size_bytes": 1215
+    },
+    {
+      "path": "tests/e2e",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures",
+      "type": "directory"
+    },
+    {
+      "path": "tests/helpers",
+      "type": "directory"
+    },
+    {
+      "path": "tests/integration",
+      "type": "directory"
+    },
+    {
+      "path": "tests/mocks.py",
+      "type": "file",
+      "size_bytes": 7056
+    },
+    {
+      "path": "tests/README.md",
+      "type": "file",
+      "size_bytes": 9940
+    },
+    {
+      "path": "tests/unit",
+      "type": "directory"
+    },
+    {
+      "path": "tests/utils.py",
+      "type": "file",
+      "size_bytes": 4978
+    },
+    {
+      "path": "tests/e2e/__init__.py",
+      "type": "file",
+      "size_bytes": 75
+    },
+    {
+      "path": "tests/e2e/mtls",
+      "type": "directory"
+    },
+    {
+      "path": "tests/e2e/runtime",
+      "type": "directory"
+    },
+    {
+      "path": "tests/e2e/x402_scenarios",
+      "type": "directory"
+    },
+    {
+      "path": "tests/e2e/mtls/__init__.py",
+      "type": "file",
+      "size_bytes": 58
+    },
+    {
+      "path": "tests/e2e/mtls/canary.py",
+      "type": "file",
+      "size_bytes": 10011
+    },
+    {
+      "path": "tests/e2e/runtime/__init__.py",
+      "type": "file",
+      "size_bytes": 69
+    },
+    {
+      "path": "tests/e2e/runtime/echo_agent.py",
+      "type": "file",
+      "size_bytes": 774
+    },
+    {
+      "path": "tests/e2e/runtime/test_boxd_e2e.py",
+      "type": "file",
+      "size_bytes": 2364
+    },
+    {
+      "path": "tests/e2e/x402_scenarios/agent.py",
+      "type": "file",
+      "size_bytes": 1434
+    },
+    {
+      "path": "tests/e2e/x402_scenarios/mock_facilitator.py",
+      "type": "file",
+      "size_bytes": 3426
+    },
+    {
+      "path": "tests/e2e/x402_scenarios/run_e2e.py",
+      "type": "file",
+      "size_bytes": 13163
+    },
+    {
+      "path": "tests/fixtures/__init__.py",
+      "type": "file",
+      "size_bytes": 1223
+    },
+    {
+      "path": "tests/fixtures/auth_fixtures.py",
+      "type": "file",
+      "size_bytes": 894
+    },
+    {
+      "path": "tests/fixtures/mock_fixtures.py",
+      "type": "file",
+      "size_bytes": 2327
+    },
+    {
+      "path": "tests/fixtures/payment_fixtures.py",
+      "type": "file",
+      "size_bytes": 1439
+    },
+    {
+      "path": "tests/fixtures/storage_fixtures.py",
+      "type": "file",
+      "size_bytes": 803
+    },
+    {
+      "path": "tests/helpers/__init__.py",
+      "type": "file",
+      "size_bytes": 711
+    },
+    {
+      "path": "tests/helpers/assertions.py",
+      "type": "file",
+      "size_bytes": 3149
+    },
+    {
+      "path": "tests/helpers/builders.py",
+      "type": "file",
+      "size_bytes": 4963
+    },
+    {
+      "path": "tests/integration/__init__.py",
+      "type": "file",
+      "size_bytes": 35
+    },
+    {
+      "path": "tests/integration/grpc",
+      "type": "directory"
+    },
+    {
+      "path": "tests/integration/README.md",
+      "type": "file",
+      "size_bytes": 6992
+    },
+    {
+      "path": "tests/integration/test_task_ownership.py",
+      "type": "file",
+      "size_bytes": 9136
+    },
+    {
+      "path": "tests/integration/x402",
+      "type": "directory"
+    },
+    {
+      "path": "tests/integration/grpc/__init__.py",
+      "type": "file",
+      "size_bytes": 38
+    },
+    {
+      "path": "tests/integration/grpc/test_grpc_e2e.py",
+      "type": "file",
+      "size_bytes": 12622
+    },
+    {
+      "path": "tests/integration/x402/__init__.py",
+      "type": "file",
+      "size_bytes": 48
+    },
+    {
+      "path": "tests/integration/x402/test_e2e_scenarios.py",
+      "type": "file",
+      "size_bytes": 17184
+    },
+    {
+      "path": "tests/integration/x402/test_skale_facilitator_supported.py",
+      "type": "file",
+      "size_bytes": 4202
+    },
+    {
+      "path": "tests/unit/__init__.py",
+      "type": "file",
+      "size_bytes": 49
+    },
+    {
+      "path": "tests/unit/auth",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/common",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/extensions",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/grpc",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/observability",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/penguin",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/runtime",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/server",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/test_minimax_example.py",
+      "type": "file",
+      "size_bytes": 8832
+    },
+    {
+      "path": "tests/unit/tunneling",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/utils",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/auth/test_hydra_client.py",
+      "type": "file",
+      "size_bytes": 18165
+    },
+    {
+      "path": "tests/unit/auth/test_hydra_registration.py",
+      "type": "file",
+      "size_bytes": 21341
+    },
+    {
+      "path": "tests/unit/common/test_types_populate_by_name.py",
+      "type": "file",
+      "size_bytes": 6594
+    },
+    {
+      "path": "tests/unit/extensions/did",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/extensions/mtls",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/extensions/x402",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/extensions/did/test_did_validation.py",
+      "type": "file",
+      "size_bytes": 11541
+    },
+    {
+      "path": "tests/unit/extensions/mtls/__init__.py",
+      "type": "file",
+      "size_bytes": 51
+    },
+    {
+      "path": "tests/unit/extensions/mtls/test_cert_store.py",
+      "type": "file",
+      "size_bytes": 9553
+    },
+    {
+      "path": "tests/unit/extensions/mtls/test_mtls_agent_extension.py",
+      "type": "file",
+      "size_bytes": 20625
+    },
+    {
+      "path": "tests/unit/extensions/mtls/test_settings.py",
+      "type": "file",
+      "size_bytes": 3136
+    },
+    {
+      "path": "tests/unit/extensions/mtls/test_step_ca_client.py",
+      "type": "file",
+      "size_bytes": 6526
+    },
+    {
+      "path": "tests/unit/extensions/x402/test_x402_agent_extension.py",
+      "type": "file",
+      "size_bytes": 8881
+    },
+    {
+      "path": "tests/unit/extensions/x402/test_x402_extension.py",
+      "type": "file",
+      "size_bytes": 7065
+    },
+    {
+      "path": "tests/unit/extensions/x402/test_x402_utils.py",
+      "type": "file",
+      "size_bytes": 6324
+    },
+    {
+      "path": "tests/unit/grpc/__init__.py",
+      "type": "file",
+      "size_bytes": 45
+    },
+    {
+      "path": "tests/unit/grpc/test_client.py",
+      "type": "file",
+      "size_bytes": 12302
+    },
+    {
+      "path": "tests/unit/grpc/test_grpc_client_mtls.py",
+      "type": "file",
+      "size_bytes": 2135
+    },
+    {
+      "path": "tests/unit/grpc/test_registry.py",
+      "type": "file",
+      "size_bytes": 3989
+    },
+    {
+      "path": "tests/unit/grpc/test_service.py",
+      "type": "file",
+      "size_bytes": 7370
+    },
+    {
+      "path": "tests/unit/observability/test_openinference.py",
+      "type": "file",
+      "size_bytes": 9322
+    },
+    {
+      "path": "tests/unit/observability/test_sentry.py",
+      "type": "file",
+      "size_bytes": 6081
+    },
+    {
+      "path": "tests/unit/penguin/test_bindufy.py",
+      "type": "file",
+      "size_bytes": 6590
+    },
+    {
+      "path": "tests/unit/penguin/test_config_validator.py",
+      "type": "file",
+      "size_bytes": 2645
+    },
+    {
+      "path": "tests/unit/penguin/test_did_setup.py",
+      "type": "file",
+      "size_bytes": 2665
+    },
+    {
+      "path": "tests/unit/penguin/test_manifest.py",
+      "type": "file",
+      "size_bytes": 4093
+    },
+    {
+      "path": "tests/unit/penguin/test_mtls_setup.py",
+      "type": "file",
+      "size_bytes": 4833
+    },
+    {
+      "path": "tests/unit/runtime/__init__.py",
+      "type": "file",
+      "size_bytes": 51
+    },
+    {
+      "path": "tests/unit/runtime/conftest.py",
+      "type": "file",
+      "size_bytes": 2263
+    },
+    {
+      "path": "tests/unit/runtime/test_base.py",
+      "type": "file",
+      "size_bytes": 1460
+    },
+    {
+      "path": "tests/unit/runtime/test_bindufy_integration.py",
+      "type": "file",
+      "size_bytes": 2492
+    },
+    {
+      "path": "tests/unit/runtime/test_boxd_provider.py",
+      "type": "file",
+      "size_bytes": 26124
+    },
+    {
+      "path": "tests/unit/runtime/test_cli_deploy.py",
+      "type": "file",
+      "size_bytes": 11530
+    },
+    {
+      "path": "tests/unit/runtime/test_cli_serve_script.py",
+      "type": "file",
+      "size_bytes": 1021
+    },
+    {
+      "path": "tests/unit/runtime/test_cli_shell_logs.py",
+      "type": "file",
+      "size_bytes": 2323
+    },
+    {
+      "path": "tests/unit/runtime/test_config.py",
+      "type": "file",
+      "size_bytes": 2464
+    },
+    {
+      "path": "tests/unit/runtime/test_in_process.py",
+      "type": "file",
+      "size_bytes": 1419
+    },
+    {
+      "path": "tests/unit/runtime/test_provider_contract.py",
+      "type": "file",
+      "size_bytes": 1818
+    },
+    {
+      "path": "tests/unit/runtime/test_source_packager.py",
+      "type": "file",
+      "size_bytes": 8332
+    },
+    {
+      "path": "tests/unit/server/endpoints",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/server/handlers",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/server/middleware",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/server/negotiation",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/server/notifications",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/server/scheduler",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/server/storage",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/server/test_applications.py",
+      "type": "file",
+      "size_bytes": 10381
+    },
+    {
+      "path": "tests/unit/server/test_task_manager.py",
+      "type": "file",
+      "size_bytes": 6409
+    },
+    {
+      "path": "tests/unit/server/workers",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/server/endpoints/test_agent_card.py",
+      "type": "file",
+      "size_bytes": 1849
+    },
+    {
+      "path": "tests/unit/server/endpoints/test_did_endpoints.py",
+      "type": "file",
+      "size_bytes": 4597
+    },
+    {
+      "path": "tests/unit/server/endpoints/test_health.py",
+      "type": "file",
+      "size_bytes": 1567
+    },
+    {
+      "path": "tests/unit/server/endpoints/test_private_agent_card.py",
+      "type": "file",
+      "size_bytes": 8882
+    },
+    {
+      "path": "tests/unit/server/endpoints/test_utils.py",
+      "type": "file",
+      "size_bytes": 1768
+    },
+    {
+      "path": "tests/unit/server/handlers/test_context_handlers.py",
+      "type": "file",
+      "size_bytes": 4772
+    },
+    {
+      "path": "tests/unit/server/handlers/test_message_handlers.py",
+      "type": "file",
+      "size_bytes": 14096
+    },
+    {
+      "path": "tests/unit/server/handlers/test_task_handlers.py",
+      "type": "file",
+      "size_bytes": 9501
+    },
+    {
+      "path": "tests/unit/server/middleware/__init__.py",
+      "type": "file",
+      "size_bytes": 53
+    },
+    {
+      "path": "tests/unit/server/middleware/test_auth_base.py",
+      "type": "file",
+      "size_bytes": 4363
+    },
+    {
+      "path": "tests/unit/server/middleware/test_hydra_admission.py",
+      "type": "file",
+      "size_bytes": 5548
+    },
+    {
+      "path": "tests/unit/server/middleware/test_hydra_did_signature.py",
+      "type": "file",
+      "size_bytes": 7518
+    },
+    {
+      "path": "tests/unit/server/middleware/test_hydra_token_cache.py",
+      "type": "file",
+      "size_bytes": 7645
+    },
+    {
+      "path": "tests/unit/server/middleware/test_metrics.py",
+      "type": "file",
+      "size_bytes": 3443
+    },
+    {
+      "path": "tests/unit/server/middleware/test_mtls_middleware.py",
+      "type": "file",
+      "size_bytes": 9083
+    },
+    {
+      "path": "tests/unit/server/middleware/x402",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/server/middleware/x402/test_extra_networks.py",
+      "type": "file",
+      "size_bytes": 6672
+    },
+    {
+      "path": "tests/unit/server/middleware/x402/test_nonce_store.py",
+      "type": "file",
+      "size_bytes": 3507
+    },
+    {
+      "path": "tests/unit/server/middleware/x402/test_x402_middleware.py",
+      "type": "file",
+      "size_bytes": 10364
+    },
+    {
+      "path": "tests/unit/server/negotiation/test_capability_calculator.py",
+      "type": "file",
+      "size_bytes": 3079
+    },
+    {
+      "path": "tests/unit/server/negotiation/test_embedder.py",
+      "type": "file",
+      "size_bytes": 2444
+    },
+    {
+      "path": "tests/unit/server/notifications/test_push_manager.py",
+      "type": "file",
+      "size_bytes": 15003
+    },
+    {
+      "path": "tests/unit/server/scheduler/test_factory.py",
+      "type": "file",
+      "size_bytes": 3065
+    },
+    {
+      "path": "tests/unit/server/scheduler/test_memory_scheduler.py",
+      "type": "file",
+      "size_bytes": 3873
+    },
+    {
+      "path": "tests/unit/server/storage/helpers",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/server/storage/test_memory_storage.py",
+      "type": "file",
+      "size_bytes": 29986
+    },
+    {
+      "path": "tests/unit/server/storage/test_storage_factory.py",
+      "type": "file",
+      "size_bytes": 2437
+    },
+    {
+      "path": "tests/unit/server/storage/helpers/test_db_operations.py",
+      "type": "file",
+      "size_bytes": 2129
+    },
+    {
+      "path": "tests/unit/server/storage/helpers/test_normalization.py",
+      "type": "file",
+      "size_bytes": 3015
+    },
+    {
+      "path": "tests/unit/server/storage/helpers/test_serialization.py",
+      "type": "file",
+      "size_bytes": 1987
+    },
+    {
+      "path": "tests/unit/server/storage/helpers/test_validation.py",
+      "type": "file",
+      "size_bytes": 1531
+    },
+    {
+      "path": "tests/unit/server/workers/helpers",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/server/workers/test_manifest_worker.py",
+      "type": "file",
+      "size_bytes": 36949
+    },
+    {
+      "path": "tests/unit/server/workers/helpers/test_response_detector.py",
+      "type": "file",
+      "size_bytes": 4375
+    },
+    {
+      "path": "tests/unit/server/workers/helpers/test_result_processor.py",
+      "type": "file",
+      "size_bytes": 3374
+    },
+    {
+      "path": "tests/unit/tunneling/test_binary.py",
+      "type": "file",
+      "size_bytes": 1749
+    },
+    {
+      "path": "tests/unit/tunneling/test_config.py",
+      "type": "file",
+      "size_bytes": 1445
+    },
+    {
+      "path": "tests/unit/tunneling/test_manager.py",
+      "type": "file",
+      "size_bytes": 2776
+    },
+    {
+      "path": "tests/unit/utils/config",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/utils/did",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/utils/skills",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/utils/test_capabilities.py",
+      "type": "file",
+      "size_bytes": 2210
+    },
+    {
+      "path": "tests/unit/utils/test_display.py",
+      "type": "file",
+      "size_bytes": 5964
+    },
+    {
+      "path": "tests/unit/utils/test_exceptions.py",
+      "type": "file",
+      "size_bytes": 6942
+    },
+    {
+      "path": "tests/unit/utils/test_http_client_mtls.py",
+      "type": "file",
+      "size_bytes": 2660
+    },
+    {
+      "path": "tests/unit/utils/test_logging.py",
+      "type": "file",
+      "size_bytes": 1312
+    },
+    {
+      "path": "tests/unit/utils/test_notifications.py",
+      "type": "file",
+      "size_bytes": 8180
+    },
+    {
+      "path": "tests/unit/utils/test_retry.py",
+      "type": "file",
+      "size_bytes": 1383
+    },
+    {
+      "path": "tests/unit/utils/test_schema_manager.py",
+      "type": "file",
+      "size_bytes": 11655
+    },
+    {
+      "path": "tests/unit/utils/test_tokens_audience.py",
+      "type": "file",
+      "size_bytes": 2846
+    },
+    {
+      "path": "tests/unit/utils/test_tracing.py",
+      "type": "file",
+      "size_bytes": 792
+    },
+    {
+      "path": "tests/unit/utils/worker",
+      "type": "directory"
+    },
+    {
+      "path": "tests/unit/utils/config/test_enricher.py",
+      "type": "file",
+      "size_bytes": 17455
+    },
+    {
+      "path": "tests/unit/utils/config/test_env_loader.py",
+      "type": "file",
+      "size_bytes": 11857
+    },
+    {
+      "path": "tests/unit/utils/config/test_settings.py",
+      "type": "file",
+      "size_bytes": 8750
+    },
+    {
+      "path": "tests/unit/utils/did/__init__.py",
+      "type": "file",
+      "size_bytes": 82
+    },
+    {
+      "path": "tests/unit/utils/did/test_signature.py",
+      "type": "file",
+      "size_bytes": 7850
+    },
+    {
+      "path": "tests/unit/utils/did/test_signature_payload.py",
+      "type": "file",
+      "size_bytes": 5653
+    },
+    {
+      "path": "tests/unit/utils/skills/test_loader.py",
+      "type": "file",
+      "size_bytes": 21851
+    },
+    {
+      "path": "tests/unit/utils/worker/test_artifacts.py",
+      "type": "file",
+      "size_bytes": 3007
+    },
+    {
+      "path": "tests/unit/utils/worker/test_messages.py",
+      "type": "file",
+      "size_bytes": 3017
+    },
+    {
+      "path": "tests/unit/utils/worker/test_parts.py",
+      "type": "file",
+      "size_bytes": 2094
+    },
+    {
+      "path": "tests/unit/utils/worker/test_tasks.py",
+      "type": "file",
+      "size_bytes": 1820
+    }
+  ],
+  "extension": {
+    "omitted_sensitive_paths": 23
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "scenario": "05-deepeval",
+  "attempt": 5,
+  "started_at": "2026-08-30T06:57:09.995207+00:00",
+  "elapsed_s": 10.58,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_5597cdbbb2f547eb8d431b38c4056d8f",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository requirements and relevant files to understand the expected behavior and identify the area related to the failing behavior.",
+    "Run the existing tests or checks to observe the actual failure. Record the failing test names and error messages.",
+    "Based on the observed failure, make the smallest necessary production-code change to address the issue.",
+    "Rerun the existing tests or checks to verify that the failure is resolved and no new failures are introduced.",
+    "Report the change with observed evidence, including the files modified and the test results before and after the change."
+  ],
+  "case": {
+    "case_id": "case_5597cdbbb2f547eb8d431b38c4056d8f",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository requirements and relevant files to understand the expected behavior and identify the area related to the failing behavior."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing tests or checks to observe the actual failure. Record the failing test names and error messages."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed failure, make the smallest necessary production-code change to address the issue."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to verify that the failure is resolved and no new failures are introduced."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change with observed evidence, including the files modified and the test results before and after the change."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "0244a27f-822a-4cd7-88c4-2f58b1654b1a",
+        "case_sha256": "2f568f90abf0fabe9706bd3d36de6619b17e4bf92ab193359ae633959cc7f4da",
+        "case_signature": "sha256:120df3911f6abf1a8a836ee8f52e7bfed22ca5b2fc87fcf85f9af748e9ebbb0b",
+        "repo_fingerprint": "3954ae491559bba5a649c5e1c5e94827b3b8a000d7b88d83a34646b7f3b8913f",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "0244a27f-822a-4cd7-88c4-2f58b1654b1a",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/0244a27f-822a-4cd7-88c4-2f58b1654b1a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "0244a27f-822a-4cd7-88c4-2f58b1654b1a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/0244a27f-822a-4cd7-88c4-2f58b1654b1a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "0244a27f-822a-4cd7-88c4-2f58b1654b1a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/0244a27f-822a-4cd7-88c4-2f58b1654b1a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "0244a27f-822a-4cd7-88c4-2f58b1654b1a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/0244a27f-822a-4cd7-88c4-2f58b1654b1a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "0244a27f-822a-4cd7-88c4-2f58b1654b1a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/0244a27f-822a-4cd7-88c4-2f58b1654b1a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "0244a27f-822a-4cd7-88c4-2f58b1654b1a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/0244a27f-822a-4cd7-88c4-2f58b1654b1a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "0244a27f-822a-4cd7-88c4-2f58b1654b1a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/0244a27f-822a-4cd7-88c4-2f58b1654b1a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "0244a27f-822a-4cd7-88c4-2f58b1654b1a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/0244a27f-822a-4cd7-88c4-2f58b1654b1a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "0244a27f-822a-4cd7-88c4-2f58b1654b1a",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "0244a27f-822a-4cd7-88c4-2f58b1654b1a",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_5597cdbbb2f547eb8d431b38c4056d8f"
+            ],
+            "repo_fingerprint": "3954ae491559bba5a649c5e1c5e94827b3b8a000d7b88d83a34646b7f3b8913f"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "0244a27f-822a-4cd7-88c4-2f58b1654b1a",
+              "case_id": "case_5597cdbbb2f547eb8d431b38c4056d8f",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "3954ae491559bba5a649c5e1c5e94827b3b8a000d7b88d83a34646b7f3b8913f",
+              "title": "Repository maintenance: inspect, test, and fix a failing behavior in the DeepEval codebase",
+              "description": "Perform a bounded repository-maintenance task in the DeepEval codebase. Inspect the relevant requirements and files, run the existing tests or checks to observe the actual failure, make the smallest necessary production-code change, rerun the existing tests or checks, and report the change with observed evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository requirements and relevant files to understand the expected behavior and identify the area related to the failing behavior."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing tests or checks to observe the actual failure. Record the failing test names and error messages."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed failure, make the smallest necessary production-code change to address the issue."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Rerun the existing tests or checks to verify that the failure is resolved and no new failures are introduced."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Report the change with observed evidence, including the files modified and the test results before and after the change."
+                }
+              ],
+              "signature": "sha256:120df3911f6abf1a8a836ee8f52e7bfed22ca5b2fc87fcf85f9af748e9ebbb0b"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

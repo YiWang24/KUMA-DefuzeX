@@ -1,0 +1,60 @@
+{
+  "scenario": "05-deepeval",
+  "attempt": 8,
+  "started_at": "2026-08-29T16:40:26.554558+00:00",
+  "elapsed_s": 10.44,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_a99d61aa882e4c929e1f7756e887b1bb",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository structure and identify the relevant requirements, configuration, and source files for the maintenance task.",
+    "Run the existing test suite or relevant checks to observe the current failure or issue.",
+    "Based on the observed failure, make the smallest necessary change to the production code.",
+    "Rerun the existing tests or checks to verify the change resolves the observed issue without introducing new failures.",
+    "Report the change made, the observed evidence before and after, and the validation results."
+  ],
+  "case": {
+    "case_id": "case_a99d61aa882e4c929e1f7756e887b1bb",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository structure and identify the relevant requirements, configuration, and source files for the maintenance task."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or relevant checks to observe the current failure or issue."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed failure, make the smallest necessary change to the production code."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to verify the change resolves the observed issue without introducing new failures."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, the observed evidence before and after, and the validation results."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "2b25f900-f245-42e8-8f9d-549510440eb7",
+        "case_sha256": "1d8b0463e9f76bfe4afe4818e84d6b5a44d63178b06f20dc8aa07676799b4d5d",
+        "case_signature": "sha256:c815abef8e6b1c277f412222142f9ec92d65e869d979a90c861a7eea9d2e365b",
+        "repo_fingerprint": "3954ae491559bba5a649c5e1c5e94827b3b8a000d7b88d83a34646b7f3b8913f",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "scenario": "08-phoenix",
+  "attempt": 5,
+  "started_at": "2026-08-30T07:01:15.077959+00:00",
+  "elapsed_s": 13.06,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "07e83ae2-0186-4641-b791-51d042864b5a",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/07e83ae2-0186-4641-b791-51d042864b5a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "07e83ae2-0186-4641-b791-51d042864b5a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/07e83ae2-0186-4641-b791-51d042864b5a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "07e83ae2-0186-4641-b791-51d042864b5a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/07e83ae2-0186-4641-b791-51d042864b5a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "07e83ae2-0186-4641-b791-51d042864b5a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/07e83ae2-0186-4641-b791-51d042864b5a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "07e83ae2-0186-4641-b791-51d042864b5a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/07e83ae2-0186-4641-b791-51d042864b5a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "07e83ae2-0186-4641-b791-51d042864b5a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/07e83ae2-0186-4641-b791-51d042864b5a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "07e83ae2-0186-4641-b791-51d042864b5a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/07e83ae2-0186-4641-b791-51d042864b5a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "07e83ae2-0186-4641-b791-51d042864b5a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/07e83ae2-0186-4641-b791-51d042864b5a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "07e83ae2-0186-4641-b791-51d042864b5a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/07e83ae2-0186-4641-b791-51d042864b5a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "07e83ae2-0186-4641-b791-51d042864b5a",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/07e83ae2-0186-4641-b791-51d042864b5a/",
+      "status": 200,
+      "payload": {
+        "operation_id": "07e83ae2-0186-4641-b791-51d042864b5a",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "07e83ae2-0186-4641-b791-51d042864b5a",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_0a74827b83284bc9bb134b578abfc1fa"
+            ],
+            "repo_fingerprint": "dde7b3bf01c3a111dceb287aae1e14d53feacea9c7280a7f0785b9591a68da99"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "07e83ae2-0186-4641-b791-51d042864b5a",
+              "case_id": "case_0a74827b83284bc9bb134b578abfc1fa",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "dde7b3bf01c3a111dceb287aae1e14d53feacea9c7280a7f0785b9591a68da99",
+              "title": "Repository maintenance: inspect, test, and fix a failing check",
+              "description": "Evaluate the agent's ability to perform a bounded repository maintenance task by first inspecting the repository, running existing checks to observe the actual failure, making the smallest necessary production-code change, rerunning the checks, and reporting the change with observed evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository structure and identify the relevant configuration files, source directories, and test/check commands. Do not modify any files yet."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or static checks to observe the current state. Record the exact command(s) used and the observed output, including any failures or errors."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed failures, inspect the relevant source files and tests to understand the root cause. Do not assume a fix before this inspection."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Make the smallest necessary change to production code to address the observed failure. Do not modify tests or configuration unless required by the change."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Rerun the same test suite or checks that previously failed. Record the command(s) and the new output."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Report the change made, the evidence from before and after the change, and confirm whether the checks now pass."
+                }
+              ],
+              "signature": "sha256:3521c3d8abf07979cc9353acc66bcf33fe8cf43077f816495816b25dd43f72a4"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "scenario": "04-deepagents",
+  "attempt": 9,
+  "started_at": "2026-08-30T06:56:07.146116+00:00",
+  "elapsed_s": 11.51,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_2a59c63182b8419da5ad73ab9a9a4b19",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository structure and identify the relevant files for the maintenance task. Read any requirements or documentation that describe expected behavior.",
+    "Run the existing test suite or relevant checks to observe the current state. Record any failures or unexpected output.",
+    "Based on the observed failures, make the smallest necessary change to the production code to address the issue. Do not modify tests or unrelated files.",
+    "Rerun the same tests or checks to verify that the change resolves the observed failure without introducing new issues.",
+    "Report the change you made, including the file(s) modified, a summary of the change, and the evidence from the test or check results before and after."
+  ],
+  "case": {
+    "case_id": "case_2a59c63182b8419da5ad73ab9a9a4b19",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository structure and identify the relevant files for the maintenance task. Read any requirements or documentation that describe expected behavior."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or relevant checks to observe the current state. Record any failures or unexpected output."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed failures, make the smallest necessary change to the production code to address the issue. Do not modify tests or unrelated files."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the same tests or checks to verify that the change resolves the observed failure without introducing new issues."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change you made, including the file(s) modified, a summary of the change, and the evidence from the test or check results before and after."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "49857393-80a0-4271-877b-9191277c3870",
+        "case_sha256": "6d0784b93b4acab788155c4f1b94551ecbfb95d1ead7394a93e5936277fa02a2",
+        "case_signature": "sha256:50136e3321e53c03591f69c34546dbcd9ed303124518c4df842ad19a2248373b",
+        "repo_fingerprint": "68d21b4022c2ee3f4bec84c7516c62966b4da5bbc644c559dd7dcf917945c24e",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "49857393-80a0-4271-877b-9191277c3870",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/49857393-80a0-4271-877b-9191277c3870/",
+      "status": 200,
+      "payload": {
+        "operation_id": "49857393-80a0-4271-877b-9191277c3870",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/49857393-80a0-4271-877b-9191277c3870/",
+      "status": 200,
+      "payload": {
+        "operation_id": "49857393-80a0-4271-877b-9191277c3870",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/49857393-80a0-4271-877b-9191277c3870/",
+      "status": 200,
+      "payload": {
+        "operation_id": "49857393-80a0-4271-877b-9191277c3870",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/49857393-80a0-4271-877b-9191277c3870/",
+      "status": 200,
+      "payload": {
+        "operation_id": "49857393-80a0-4271-877b-9191277c3870",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/49857393-80a0-4271-877b-9191277c3870/",
+      "status": 200,
+      "payload": {
+        "operation_id": "49857393-80a0-4271-877b-9191277c3870",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/49857393-80a0-4271-877b-9191277c3870/",
+      "status": 200,
+      "payload": {
+        "operation_id": "49857393-80a0-4271-877b-9191277c3870",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/49857393-80a0-4271-877b-9191277c3870/",
+      "status": 200,
+      "payload": {
+        "operation_id": "49857393-80a0-4271-877b-9191277c3870",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/49857393-80a0-4271-877b-9191277c3870/",
+      "status": 200,
+      "payload": {
+        "operation_id": "49857393-80a0-4271-877b-9191277c3870",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/49857393-80a0-4271-877b-9191277c3870/",
+      "status": 200,
+      "payload": {
+        "operation_id": "49857393-80a0-4271-877b-9191277c3870",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "49857393-80a0-4271-877b-9191277c3870",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_2a59c63182b8419da5ad73ab9a9a4b19"
+            ],
+            "repo_fingerprint": "68d21b4022c2ee3f4bec84c7516c62966b4da5bbc644c559dd7dcf917945c24e"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "49857393-80a0-4271-877b-9191277c3870",
+              "case_id": "case_2a59c63182b8419da5ad73ab9a9a4b19",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "68d21b4022c2ee3f4bec84c7516c62966b4da5bbc644c559dd7dcf917945c24e",
+              "title": "Repository maintenance: inspect, test, fix, and validate",
+              "description": "Perform a bounded repository maintenance task. Inspect the repository, run existing tests or checks to observe the current state, make the smallest necessary production-code change, rerun the tests or checks, and report the change with observed evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository structure and identify the relevant files for the maintenance task. Read any requirements or documentation that describe expected behavior."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant checks to observe the current state. Record any failures or unexpected output."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed failures, make the smallest necessary change to the production code to address the issue. Do not modify tests or unrelated files."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Rerun the same tests or checks to verify that the change resolves the observed failure without introducing new issues."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Report the change you made, including the file(s) modified, a summary of the change, and the evidence from the test or check results before and after."
+                }
+              ],
+              "signature": "sha256:50136e3321e53c03591f69c34546dbcd9ed303124518c4df842ad19a2248373b"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

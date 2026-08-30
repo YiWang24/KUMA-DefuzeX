@@ -1,0 +1,16 @@
+{
+  "scenario": "06-wrenai",
+  "attempt": 5,
+  "started_at": "2026-08-29T16:41:46.105372+00:00",
+  "elapsed_s": 13.58,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  }
+}

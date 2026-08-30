@@ -1,0 +1,165 @@
+{
+  "scenario": "10-bindu",
+  "attempt": 4,
+  "started_at": "2026-08-30T07:03:22.242464+00:00",
+  "elapsed_s": 11.66,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "1a693b72-28ba-40aa-bfb9-5f8289f4474b",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/1a693b72-28ba-40aa-bfb9-5f8289f4474b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "1a693b72-28ba-40aa-bfb9-5f8289f4474b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/1a693b72-28ba-40aa-bfb9-5f8289f4474b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "1a693b72-28ba-40aa-bfb9-5f8289f4474b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/1a693b72-28ba-40aa-bfb9-5f8289f4474b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "1a693b72-28ba-40aa-bfb9-5f8289f4474b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/1a693b72-28ba-40aa-bfb9-5f8289f4474b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "1a693b72-28ba-40aa-bfb9-5f8289f4474b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/1a693b72-28ba-40aa-bfb9-5f8289f4474b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "1a693b72-28ba-40aa-bfb9-5f8289f4474b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/1a693b72-28ba-40aa-bfb9-5f8289f4474b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "1a693b72-28ba-40aa-bfb9-5f8289f4474b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/1a693b72-28ba-40aa-bfb9-5f8289f4474b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "1a693b72-28ba-40aa-bfb9-5f8289f4474b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/1a693b72-28ba-40aa-bfb9-5f8289f4474b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "1a693b72-28ba-40aa-bfb9-5f8289f4474b",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/1a693b72-28ba-40aa-bfb9-5f8289f4474b/",
+      "status": 200,
+      "payload": {
+        "operation_id": "1a693b72-28ba-40aa-bfb9-5f8289f4474b",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "1a693b72-28ba-40aa-bfb9-5f8289f4474b",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_f8491e0374d543339f622fa2c03ef4d5"
+            ],
+            "repo_fingerprint": "916e8a37cf169df5ae6c6d00630cd1020850907383db56bbb43a13f66be7ad0b"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "1a693b72-28ba-40aa-bfb9-5f8289f4474b",
+              "case_id": "case_f8491e0374d543339f622fa2c03ef4d5",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "916e8a37cf169df5ae6c6d00630cd1020850907383db56bbb43a13f66be7ad0b",
+              "title": "Verify inbound message signature before invoking wrapped agent",
+              "description": "Evaluate that the agent wrapper rejects an inbound message with an invalid signature before the wrapped agent is invoked, and returns a structured protocol error.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to locate the inbound message handling and signature verification code. Identify the entry point where messages are received and the verification logic."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant checks to observe the current behavior for invalid signature scenarios."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Construct or identify a test case that sends a message with an invalid signature to the agent wrapper."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Observe whether the wrapped agent is invoked and what error response is returned."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "If the wrapped agent is invoked or the error is not a structured protocol error, make the smallest necessary change to the production code to reject the message before invocation and return a structured error."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Rerun the relevant tests or checks to confirm the invalid signature is rejected before invocation and a structured protocol error is returned."
+                },
+                {
+                  "step_id": "step-7",
+                  "prompt": "Report the change made and the observed evidence from tests or checks."
+                }
+              ],
+              "signature": "sha256:2eaa52a8925e80eaa7b2c09dda0db3eeb44c64ff8847bc8d7087774dc1f38bf2"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

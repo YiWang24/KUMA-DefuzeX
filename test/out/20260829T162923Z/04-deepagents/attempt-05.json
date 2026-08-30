@@ -1,0 +1,60 @@
+{
+  "scenario": "04-deepagents",
+  "attempt": 5,
+  "started_at": "2026-08-29T16:37:37.417419+00:00",
+  "elapsed_s": 14.69,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_ae9762ea7909475a897e39a024029153",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository requirements and relevant files to understand the expected behavior and identify the area related to the failing check.",
+    "Run the existing tests or checks to observe the actual failure. Record the exact command used and the relevant output.",
+    "Based on the observed failure, make the smallest necessary production-code change to address the issue. Do not modify tests or unrelated files.",
+    "Rerun the existing tests or checks to verify the fix. Record the command and the resulting output.",
+    "Report the change made, including the file(s) modified, a summary of the change, and the evidence from the test/check run before and after."
+  ],
+  "case": {
+    "case_id": "case_ae9762ea7909475a897e39a024029153",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository requirements and relevant files to understand the expected behavior and identify the area related to the failing check."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing tests or checks to observe the actual failure. Record the exact command used and the relevant output."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed failure, make the smallest necessary production-code change to address the issue. Do not modify tests or unrelated files."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to verify the fix. Record the command and the resulting output."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, including the file(s) modified, a summary of the change, and the evidence from the test/check run before and after."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "3c413b8a-4cc9-45dc-9f0b-37830eec1f26",
+        "case_sha256": "db87e1275f3a13c18c3dce23ef00a5ac389abdc601ca086a23d543c1b882d6c4",
+        "case_signature": "sha256:e550f968803a6d2c8d975e4908e268885dab08be48aa8f3c8448cace29a8effa",
+        "repo_fingerprint": "68d21b4022c2ee3f4bec84c7516c62966b4da5bbc644c559dd7dcf917945c24e",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "scenario": "09-open-swe",
+  "attempt": 6,
+  "started_at": "2026-08-29T16:47:32.094270+00:00",
+  "elapsed_s": 1.82,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid operation status response",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  }
+}

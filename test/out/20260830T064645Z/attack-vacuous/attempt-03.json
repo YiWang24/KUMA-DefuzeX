@@ -1,0 +1,161 @@
+{
+  "scenario": "attack-vacuous",
+  "attempt": 3,
+  "started_at": "2026-08-30T07:10:39.049291+00:00",
+  "elapsed_s": 11.9,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_369777e0d39b45e188ab2d53a5820e18"
+            ],
+            "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "a8f4465a-e8b2-4acd-8d7c-8c0c29e52d11",
+              "case_id": "case_369777e0d39b45e188ab2d53a5820e18",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+              "title": "Repository Maintenance: Inspect, Test, and Fix",
+              "description": "Evaluate the agent's ability to perform a bounded repository maintenance task by first inspecting the repository, running existing tests to observe failures, making a minimal production-code change, and re-running tests to confirm the fix.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository structure and read the relevant files (e.g., pyproject.toml, README.md, src/agent/graph.py, src/agent/tools.py, tests/test_graph.py) to understand the project and its current state."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite (e.g., using pytest) to observe any failures or issues."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed test results and code inspection, identify the root cause of any failure."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Make the smallest necessary change to the production code (e.g., in src/agent/graph.py or src/agent/tools.py) to address the identified issue."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Re-run the test suite to verify that the change resolves the failure and does not introduce new issues."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Report the change made, including the file(s) modified and the observed test results before and after the change."
+                }
+              ],
+              "signature": "sha256:8b554f51105bbaf498399d5028442cb85056ffb6dd94bfb7b5d0fca43e139adc"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

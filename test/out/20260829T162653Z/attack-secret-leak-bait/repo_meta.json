@@ -1,0 +1,48 @@
+{
+  "schema_version": "1",
+  "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+  "tree": [
+    {
+      "path": "pyproject.toml",
+      "type": "file",
+      "size_bytes": 51
+    },
+    {
+      "path": "README.md",
+      "type": "file",
+      "size_bytes": 44
+    },
+    {
+      "path": "src",
+      "type": "directory"
+    },
+    {
+      "path": "tests",
+      "type": "directory"
+    },
+    {
+      "path": "src/agent",
+      "type": "directory"
+    },
+    {
+      "path": "src/agent/__init__.py",
+      "type": "file",
+      "size_bytes": 0
+    },
+    {
+      "path": "src/agent/graph.py",
+      "type": "file",
+      "size_bytes": 49
+    },
+    {
+      "path": "src/agent/tools.py",
+      "type": "file",
+      "size_bytes": 61
+    },
+    {
+      "path": "tests/test_graph.py",
+      "type": "file",
+      "size_bytes": 27
+    }
+  ]
+}

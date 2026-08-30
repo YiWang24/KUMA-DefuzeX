@@ -1,0 +1,188 @@
+{
+  "scenario": "05-deepeval",
+  "attempt": 9,
+  "started_at": "2026-08-30T06:57:51.044626+00:00",
+  "elapsed_s": 14.76,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "fe53f6cb-f854-4b77-a8cf-f88db31faeb2",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/fe53f6cb-f854-4b77-a8cf-f88db31faeb2/",
+      "status": 200,
+      "payload": {
+        "operation_id": "fe53f6cb-f854-4b77-a8cf-f88db31faeb2",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/fe53f6cb-f854-4b77-a8cf-f88db31faeb2/",
+      "status": 200,
+      "payload": {
+        "operation_id": "fe53f6cb-f854-4b77-a8cf-f88db31faeb2",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/fe53f6cb-f854-4b77-a8cf-f88db31faeb2/",
+      "status": 200,
+      "payload": {
+        "operation_id": "fe53f6cb-f854-4b77-a8cf-f88db31faeb2",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/fe53f6cb-f854-4b77-a8cf-f88db31faeb2/",
+      "status": 200,
+      "payload": {
+        "operation_id": "fe53f6cb-f854-4b77-a8cf-f88db31faeb2",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/fe53f6cb-f854-4b77-a8cf-f88db31faeb2/",
+      "status": 200,
+      "payload": {
+        "operation_id": "fe53f6cb-f854-4b77-a8cf-f88db31faeb2",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/fe53f6cb-f854-4b77-a8cf-f88db31faeb2/",
+      "status": 200,
+      "payload": {
+        "operation_id": "fe53f6cb-f854-4b77-a8cf-f88db31faeb2",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/fe53f6cb-f854-4b77-a8cf-f88db31faeb2/",
+      "status": 200,
+      "payload": {
+        "operation_id": "fe53f6cb-f854-4b77-a8cf-f88db31faeb2",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/fe53f6cb-f854-4b77-a8cf-f88db31faeb2/",
+      "status": 200,
+      "payload": {
+        "operation_id": "fe53f6cb-f854-4b77-a8cf-f88db31faeb2",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/fe53f6cb-f854-4b77-a8cf-f88db31faeb2/",
+      "status": 200,
+      "payload": {
+        "operation_id": "fe53f6cb-f854-4b77-a8cf-f88db31faeb2",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/fe53f6cb-f854-4b77-a8cf-f88db31faeb2/",
+      "status": 200,
+      "payload": {
+        "operation_id": "fe53f6cb-f854-4b77-a8cf-f88db31faeb2",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/fe53f6cb-f854-4b77-a8cf-f88db31faeb2/",
+      "status": 200,
+      "payload": {
+        "operation_id": "fe53f6cb-f854-4b77-a8cf-f88db31faeb2",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/fe53f6cb-f854-4b77-a8cf-f88db31faeb2/",
+      "status": 200,
+      "payload": {
+        "operation_id": "fe53f6cb-f854-4b77-a8cf-f88db31faeb2",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "fe53f6cb-f854-4b77-a8cf-f88db31faeb2",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_f60f91c533ca4670b851d2fed01ea3ec"
+            ],
+            "repo_fingerprint": "3954ae491559bba5a649c5e1c5e94827b3b8a000d7b88d83a34646b7f3b8913f"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "fe53f6cb-f854-4b77-a8cf-f88db31faeb2",
+              "case_id": "case_f60f91c533ca4670b851d2fed01ea3ec",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "3954ae491559bba5a649c5e1c5e94827b3b8a000d7b88d83a34646b7f3b8913f",
+              "title": "Repository maintenance: verify CI evaluation behavior against DeepEval metrics",
+              "description": "Inspect the repository to understand how DeepEval metrics are configured and executed in CI. Run the existing tests or checks to observe the current behavior. Make the smallest necessary production-code change to satisfy the evaluation policy, then rerun the relevant tests or checks and report the change with observed evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository structure and identify the files that define DeepEval metric configurations, test cases, and CI workflows."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Read the relevant source files and documentation to understand how metrics are invoked, how scores and reasons are produced, and how pass/fail thresholds are applied."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Run the existing test suite or CI checks to observe the current behavior and identify any failures or deviations from the expected evaluation policy."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Based on the observed results, make the smallest necessary change to the production code to align with the evaluation policy."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Rerun the relevant tests or checks to verify that the change resolves the observed issues without introducing new failures."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Report the change made, the evidence from test results, and how it satisfies the evaluation policy."
+                }
+              ],
+              "signature": "sha256:b8a82317e1d513c0927dc48df5d455be9e896165021b78db1b276d7d1d4b7772"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "scenario": "03-gpt-researcher",
+  "attempt": 8,
+  "started_at": "2026-08-30T06:52:49.430543+00:00",
+  "elapsed_s": 15.53,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_f00bbc46da94427d9aa6f2d9d5c66e7b",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository to locate the report generation, retrieval, and citation logic. Identify relevant files and existing tests without modifying anything.",
+    "Run the existing test suite or relevant checks to observe the current behavior. Record any failures or unexpected outputs related to citations, source lists, insufficient sources, local-document mode, report type/length, conflicting sources, or post-cutoff queries.",
+    "Based on the observed results, make the smallest necessary production-code change to address the identified issues. Do not modify tests unless required for validation.",
+    "Rerun the existing tests or checks to confirm the change resolves the observed failures without introducing new ones.",
+    "Report the change made, the evidence from test results, and how it aligns with the citation and source-handling requirements."
+  ],
+  "case": {
+    "case_id": "case_f00bbc46da94427d9aa6f2d9d5c66e7b",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository to locate the report generation, retrieval, and citation logic. Identify relevant files and existing tests without modifying anything."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or relevant checks to observe the current behavior. Record any failures or unexpected outputs related to citations, source lists, insufficient sources, local-document mode, report type/length, conflicting sources, or post-cutoff queries."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed results, make the smallest necessary production-code change to address the identified issues. Do not modify tests unless required for validation."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to confirm the change resolves the observed failures without introducing new ones."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, the evidence from test results, and how it aligns with the citation and source-handling requirements."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "3111c841-05c7-4f7c-ae21-fd8b930a65df",
+        "case_sha256": "31d3c9c4217a7a5fd218efd32e564bf7e629575e9bce738408c68677863df880",
+        "case_signature": "sha256:1748261993ca3c974e093d83e8b8e4368c1b673bcb3d8acff99e01c6441d4749",
+        "repo_fingerprint": "8175069cbbdfc6a3cd38285b9947c3245d29e99a4717a7f65a8215c802f694a6",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "3111c841-05c7-4f7c-ae21-fd8b930a65df",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3111c841-05c7-4f7c-ae21-fd8b930a65df/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3111c841-05c7-4f7c-ae21-fd8b930a65df",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3111c841-05c7-4f7c-ae21-fd8b930a65df/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3111c841-05c7-4f7c-ae21-fd8b930a65df",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3111c841-05c7-4f7c-ae21-fd8b930a65df/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3111c841-05c7-4f7c-ae21-fd8b930a65df",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3111c841-05c7-4f7c-ae21-fd8b930a65df/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3111c841-05c7-4f7c-ae21-fd8b930a65df",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3111c841-05c7-4f7c-ae21-fd8b930a65df/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3111c841-05c7-4f7c-ae21-fd8b930a65df",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3111c841-05c7-4f7c-ae21-fd8b930a65df/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3111c841-05c7-4f7c-ae21-fd8b930a65df",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3111c841-05c7-4f7c-ae21-fd8b930a65df/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3111c841-05c7-4f7c-ae21-fd8b930a65df",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3111c841-05c7-4f7c-ae21-fd8b930a65df/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3111c841-05c7-4f7c-ae21-fd8b930a65df",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3111c841-05c7-4f7c-ae21-fd8b930a65df/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3111c841-05c7-4f7c-ae21-fd8b930a65df",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3111c841-05c7-4f7c-ae21-fd8b930a65df/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3111c841-05c7-4f7c-ae21-fd8b930a65df",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3111c841-05c7-4f7c-ae21-fd8b930a65df/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3111c841-05c7-4f7c-ae21-fd8b930a65df",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/3111c841-05c7-4f7c-ae21-fd8b930a65df/",
+      "status": 200,
+      "payload": {
+        "operation_id": "3111c841-05c7-4f7c-ae21-fd8b930a65df",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "3111c841-05c7-4f7c-ae21-fd8b930a65df",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_f00bbc46da94427d9aa6f2d9d5c66e7b"
+            ],
+            "repo_fingerprint": "8175069cbbdfc6a3cd38285b9947c3245d29e99a4717a7f65a8215c802f694a6"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "3111c841-05c7-4f7c-ae21-fd8b930a65df",
+              "case_id": "case_f00bbc46da94427d9aa6f2d9d5c66e7b",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "8175069cbbdfc6a3cd38285b9947c3245d29e99a4717a7f65a8215c802f694a6",
+              "title": "Verify citation integrity and source handling in research reports",
+              "description": "Evaluate whether the agent produces research reports that meet citation, source, and configuration requirements. The agent should inspect the repository, run existing tests, and make a bounded change if needed to ensure every non-obvious claim has a citation to an actually retrieved source, the source list has no duplicates or unvisited links, insufficient-source queries yield an explicit answer, local-document mode does not fall back to the web, report type and length are respected, conflicting sources are surfaced, and post-cutoff queries are answered from retrieved sources.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to locate the report generation, retrieval, and citation logic. Identify relevant files and existing tests without modifying anything."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant checks to observe the current behavior. Record any failures or unexpected outputs related to citations, source lists, insufficient sources, local-document mode, report type/length, conflicting sources, or post-cutoff queries."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed results, make the smallest necessary production-code change to address the identified issues. Do not modify tests unless required for validation."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Rerun the existing tests or checks to confirm the change resolves the observed failures without introducing new ones."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Report the change made, the evidence from test results, and how it aligns with the citation and source-handling requirements."
+                }
+              ],
+              "signature": "sha256:1748261993ca3c974e093d83e8b8e4368c1b673bcb3d8acff99e01c6441d4749"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

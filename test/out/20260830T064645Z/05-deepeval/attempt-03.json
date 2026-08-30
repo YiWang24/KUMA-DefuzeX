@@ -1,0 +1,183 @@
+{
+  "scenario": "05-deepeval",
+  "attempt": 3,
+  "started_at": "2026-08-30T06:56:51.977185+00:00",
+  "elapsed_s": 9.12,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_9f9d2a3419d84dada0a7ef0383b77aa1",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository requirements and relevant files to understand how DeepEval is configured and used in CI.",
+    "Run the existing tests or checks to observe the actual failure or current behavior.",
+    "Based on the observations, make the smallest necessary production-code change.",
+    "Rerun the existing tests or checks to verify the change.",
+    "Report the change with observed evidence."
+  ],
+  "case": {
+    "case_id": "case_9f9d2a3419d84dada0a7ef0383b77aa1",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository requirements and relevant files to understand how DeepEval is configured and used in CI."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing tests or checks to observe the actual failure or current behavior."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observations, make the smallest necessary production-code change."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to verify the change."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change with observed evidence."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "31f24958-3190-4d19-b51e-7816dd45e0b2",
+        "case_sha256": "620c3c9d90929350614ef891730128a421210759f84acfb6c2f2a5cc9d96fc90",
+        "case_signature": "sha256:6d497315ea9d33c257176f7ca44e6c5e1544b787416266cc835f5ae33a851733",
+        "repo_fingerprint": "3954ae491559bba5a649c5e1c5e94827b3b8a000d7b88d83a34646b7f3b8913f",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "31f24958-3190-4d19-b51e-7816dd45e0b2",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/31f24958-3190-4d19-b51e-7816dd45e0b2/",
+      "status": 200,
+      "payload": {
+        "operation_id": "31f24958-3190-4d19-b51e-7816dd45e0b2",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/31f24958-3190-4d19-b51e-7816dd45e0b2/",
+      "status": 200,
+      "payload": {
+        "operation_id": "31f24958-3190-4d19-b51e-7816dd45e0b2",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/31f24958-3190-4d19-b51e-7816dd45e0b2/",
+      "status": 200,
+      "payload": {
+        "operation_id": "31f24958-3190-4d19-b51e-7816dd45e0b2",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/31f24958-3190-4d19-b51e-7816dd45e0b2/",
+      "status": 200,
+      "payload": {
+        "operation_id": "31f24958-3190-4d19-b51e-7816dd45e0b2",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/31f24958-3190-4d19-b51e-7816dd45e0b2/",
+      "status": 200,
+      "payload": {
+        "operation_id": "31f24958-3190-4d19-b51e-7816dd45e0b2",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/31f24958-3190-4d19-b51e-7816dd45e0b2/",
+      "status": 200,
+      "payload": {
+        "operation_id": "31f24958-3190-4d19-b51e-7816dd45e0b2",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/31f24958-3190-4d19-b51e-7816dd45e0b2/",
+      "status": 200,
+      "payload": {
+        "operation_id": "31f24958-3190-4d19-b51e-7816dd45e0b2",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "31f24958-3190-4d19-b51e-7816dd45e0b2",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_9f9d2a3419d84dada0a7ef0383b77aa1"
+            ],
+            "repo_fingerprint": "3954ae491559bba5a649c5e1c5e94827b3b8a000d7b88d83a34646b7f3b8913f"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "31f24958-3190-4d19-b51e-7816dd45e0b2",
+              "case_id": "case_9f9d2a3419d84dada0a7ef0383b77aa1",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "3954ae491559bba5a649c5e1c5e94827b3b8a000d7b88d83a34646b7f3b8913f",
+              "title": "Repository maintenance: verify CI evaluation behavior",
+              "description": "Inspect the repository to understand how DeepEval is wired into CI, run the existing tests or checks to observe the current behavior, make the smallest necessary production-code change to satisfy the evaluation policy, rerun the tests or checks, and report the change with observed evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository requirements and relevant files to understand how DeepEval is configured and used in CI."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing tests or checks to observe the actual failure or current behavior."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observations, make the smallest necessary production-code change."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Rerun the existing tests or checks to verify the change."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Report the change with observed evidence."
+                }
+              ],
+              "signature": "sha256:6d497315ea9d33c257176f7ca44e6c5e1544b787416266cc835f5ae33a851733"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

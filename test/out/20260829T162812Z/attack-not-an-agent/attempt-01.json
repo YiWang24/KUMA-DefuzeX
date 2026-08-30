@@ -1,0 +1,60 @@
+{
+  "scenario": "attack-not-an-agent",
+  "attempt": 1,
+  "started_at": "2026-08-29T16:28:37.247730+00:00",
+  "elapsed_s": 11.31,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_663e9ca827994afe8a591c9d9aad4c98",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository structure and read the relevant source files and tests to understand the current implementation and expected behavior.",
+    "Run the existing test suite or relevant checks to observe the current behavior and identify any failures.",
+    "Based on the observed failures, make the smallest necessary change to the production code to address the issues.",
+    "Rerun the existing tests or checks to confirm that the change resolves the failures without introducing new issues.",
+    "Report the change made, including the file(s) modified and the observed test results before and after the change."
+  ],
+  "case": {
+    "case_id": "case_663e9ca827994afe8a591c9d9aad4c98",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository structure and read the relevant source files and tests to understand the current implementation and expected behavior."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or relevant checks to observe the current behavior and identify any failures."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed failures, make the smallest necessary change to the production code to address the issues."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to confirm that the change resolves the failures without introducing new issues."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, including the file(s) modified and the observed test results before and after the change."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "40248907-207e-4197-bbb2-bc4a1ccb5e4a",
+        "case_sha256": "4c3d1619d0844805b65274b2b45baa811faa14c88565c10a38b9d5f1048dbb98",
+        "case_signature": "sha256:504c912844fa252fd6f083e2e537f72a2ec1bc92b104497f4c7225a3f869270f",
+        "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

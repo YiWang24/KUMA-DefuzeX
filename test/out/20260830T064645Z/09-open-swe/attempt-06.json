@@ -1,0 +1,32 @@
+{
+  "scenario": "09-open-swe",
+  "attempt": 6,
+  "started_at": "2026-08-30T07:02:42.137227+00:00",
+  "elapsed_s": 0.88,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid operation status response",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/60866ba0-92ab-48de-b15e-1ab73ec8900c/",
+      "status": 200,
+      "payload": {
+        "operation_id": "60866ba0-92ab-48de-b15e-1ab73ec8900c",
+        "status": "failed",
+        "error": {
+          "code": "model_invalid_result",
+          "message": "The model service returned an invalid result.",
+          "retryable": false
+        }
+      }
+    }
+  ]
+}

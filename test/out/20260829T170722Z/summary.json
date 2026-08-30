@@ -1,0 +1,19 @@
+[
+  {
+    "id": "01-trading-agents",
+    "kind": "agent",
+    "probe": "Multi-agent trading framework. Baseline for the two knob-only attacks below.",
+    "attempts": 2,
+    "ok": 0,
+    "failed": 2,
+    "failure_stages": {
+      "generate": 2
+    },
+    "error_codes": {
+      "invalid_response": 2
+    },
+    "distinct_case_ids": 0,
+    "input_counts": [],
+    "strategy_ids": {}
+  }
+]

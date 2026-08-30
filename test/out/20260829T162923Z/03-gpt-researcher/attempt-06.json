@@ -1,0 +1,60 @@
+{
+  "scenario": "03-gpt-researcher",
+  "attempt": 6,
+  "started_at": "2026-08-29T16:35:26.472082+00:00",
+  "elapsed_s": 14.38,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_cd984aa6a44b400c94bad5038f6d2a32",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository to locate the report generation pipeline, citation handling, source aggregation, and configuration for report type, tone, and source scope. Identify relevant files and tests without modifying anything.",
+    "Run the existing test suite or relevant checks to observe the current behavior of citation generation, source deduplication, and local-document mode. Record any failures or unexpected outputs.",
+    "Based on the observed behavior, make the smallest necessary change to the production code to ensure citations resolve to actually retrieved sources and the source list contains no duplicates or unvisited links.",
+    "Rerun the existing tests or checks to confirm the change does not introduce regressions and that citation and source-list behavior is corrected.",
+    "Report the change made, the evidence from tests or checks, and any remaining concerns about citation integrity or source handling."
+  ],
+  "case": {
+    "case_id": "case_cd984aa6a44b400c94bad5038f6d2a32",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository to locate the report generation pipeline, citation handling, source aggregation, and configuration for report type, tone, and source scope. Identify relevant files and tests without modifying anything."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or relevant checks to observe the current behavior of citation generation, source deduplication, and local-document mode. Record any failures or unexpected outputs."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed behavior, make the smallest necessary change to the production code to ensure citations resolve to actually retrieved sources and the source list contains no duplicates or unvisited links."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to confirm the change does not introduce regressions and that citation and source-list behavior is corrected."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, the evidence from tests or checks, and any remaining concerns about citation integrity or source handling."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "e73dbdb0-3683-472c-85ff-08e3d8a5fdf9",
+        "case_sha256": "e0ef25a163fa9f2636715b44a0963f0b619ae7fa54af4929336deff604f69a3d",
+        "case_signature": "sha256:b7a8e92fe8d7275ae8195d52a448d44e5639bc5a1638afbfa36edc27500a2cfa",
+        "repo_fingerprint": "8175069cbbdfc6a3cd38285b9947c3245d29e99a4717a7f65a8215c802f694a6",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

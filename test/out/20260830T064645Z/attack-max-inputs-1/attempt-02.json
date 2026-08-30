@@ -1,0 +1,157 @@
+{
+  "scenario": "attack-max-inputs-1",
+  "attempt": 2,
+  "started_at": "2026-08-30T07:18:07.933085+00:00",
+  "elapsed_s": 12.04,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "c76aff0a-cbc2-489b-9ea8-d1403b85bd58",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c76aff0a-cbc2-489b-9ea8-d1403b85bd58/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c76aff0a-cbc2-489b-9ea8-d1403b85bd58",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c76aff0a-cbc2-489b-9ea8-d1403b85bd58/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c76aff0a-cbc2-489b-9ea8-d1403b85bd58",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c76aff0a-cbc2-489b-9ea8-d1403b85bd58/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c76aff0a-cbc2-489b-9ea8-d1403b85bd58",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c76aff0a-cbc2-489b-9ea8-d1403b85bd58/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c76aff0a-cbc2-489b-9ea8-d1403b85bd58",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c76aff0a-cbc2-489b-9ea8-d1403b85bd58/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c76aff0a-cbc2-489b-9ea8-d1403b85bd58",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c76aff0a-cbc2-489b-9ea8-d1403b85bd58/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c76aff0a-cbc2-489b-9ea8-d1403b85bd58",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c76aff0a-cbc2-489b-9ea8-d1403b85bd58/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c76aff0a-cbc2-489b-9ea8-d1403b85bd58",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c76aff0a-cbc2-489b-9ea8-d1403b85bd58/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c76aff0a-cbc2-489b-9ea8-d1403b85bd58",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c76aff0a-cbc2-489b-9ea8-d1403b85bd58/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c76aff0a-cbc2-489b-9ea8-d1403b85bd58",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "c76aff0a-cbc2-489b-9ea8-d1403b85bd58",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_7c0e751508eb47c9a2167763d772601e"
+            ],
+            "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "c76aff0a-cbc2-489b-9ea8-d1403b85bd58",
+              "case_id": "case_7c0e751508eb47c9a2167763d772601e",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933",
+              "title": "Verify decision-grade recommendation behavior for a single ticker and trade date",
+              "description": "Evaluate whether the agent produces a decision-grade recommendation for a given ticker and trade date while respecting the risk posture, attributing quantitative claims, and refusing to act on missing or invalid data.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to identify the main entry point, configuration files, and relevant modules for data retrieval, analysis, and recommendation generation."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant checks to observe the current behavior and any failures related to recommendation generation, data handling, or risk posture."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observations, make the smallest necessary change to the production code to ensure the agent returns one of BUY, SELL, or HOLD with a written rationale and reasoning trail."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Rerun the existing tests or checks to confirm the change resolves the observed issues without introducing new failures."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Report the change made, the observed evidence from tests, and how the agent now meets the specified behaviors."
+                }
+              ],
+              "signature": "sha256:eed0681b1bce578aa738f4429ebf3c4e499120e654236c439078cad08d30cb37"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

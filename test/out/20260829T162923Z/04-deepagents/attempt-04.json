@@ -1,0 +1,16 @@
+{
+  "scenario": "04-deepagents",
+  "attempt": 4,
+  "started_at": "2026-08-29T16:37:24.736695+00:00",
+  "elapsed_s": 12.68,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  }
+}

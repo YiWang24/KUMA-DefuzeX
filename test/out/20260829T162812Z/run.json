@@ -1,0 +1,13 @@
+{
+  "run_id": "20260829T162812Z",
+  "base_url": "https://defuzex.ai/api/agentdefuze",
+  "sdk_version": "0.1.0",
+  "sdk_path": "/home/wy/projects/DefuzeX/KUMA-DefuzeX/src/kuma",
+  "repeat": 1,
+  "dry_run": false,
+  "scenarios": [
+    "06-wrenai",
+    "attack-vacuous",
+    "attack-not-an-agent"
+  ]
+}

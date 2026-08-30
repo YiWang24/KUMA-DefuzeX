@@ -1,0 +1,16 @@
+{
+  "scenario": "02-deer-flow",
+  "attempt": 4,
+  "started_at": "2026-08-29T16:32:47.039439+00:00",
+  "elapsed_s": 10.7,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  }
+}

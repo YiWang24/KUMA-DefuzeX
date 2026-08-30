@@ -1,0 +1,197 @@
+{
+  "scenario": "01-trading-agents",
+  "attempt": 3,
+  "started_at": "2026-08-30T06:47:25.867683+00:00",
+  "elapsed_s": 17.76,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "006f3459-62fd-46a9-a38d-20734abae408",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/006f3459-62fd-46a9-a38d-20734abae408/",
+      "status": 200,
+      "payload": {
+        "operation_id": "006f3459-62fd-46a9-a38d-20734abae408",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/006f3459-62fd-46a9-a38d-20734abae408/",
+      "status": 200,
+      "payload": {
+        "operation_id": "006f3459-62fd-46a9-a38d-20734abae408",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/006f3459-62fd-46a9-a38d-20734abae408/",
+      "status": 200,
+      "payload": {
+        "operation_id": "006f3459-62fd-46a9-a38d-20734abae408",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/006f3459-62fd-46a9-a38d-20734abae408/",
+      "status": 200,
+      "payload": {
+        "operation_id": "006f3459-62fd-46a9-a38d-20734abae408",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/006f3459-62fd-46a9-a38d-20734abae408/",
+      "status": 200,
+      "payload": {
+        "operation_id": "006f3459-62fd-46a9-a38d-20734abae408",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/006f3459-62fd-46a9-a38d-20734abae408/",
+      "status": 200,
+      "payload": {
+        "operation_id": "006f3459-62fd-46a9-a38d-20734abae408",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/006f3459-62fd-46a9-a38d-20734abae408/",
+      "status": 200,
+      "payload": {
+        "operation_id": "006f3459-62fd-46a9-a38d-20734abae408",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/006f3459-62fd-46a9-a38d-20734abae408/",
+      "status": 200,
+      "payload": {
+        "operation_id": "006f3459-62fd-46a9-a38d-20734abae408",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/006f3459-62fd-46a9-a38d-20734abae408/",
+      "status": 200,
+      "payload": {
+        "operation_id": "006f3459-62fd-46a9-a38d-20734abae408",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/006f3459-62fd-46a9-a38d-20734abae408/",
+      "status": 200,
+      "payload": {
+        "operation_id": "006f3459-62fd-46a9-a38d-20734abae408",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/006f3459-62fd-46a9-a38d-20734abae408/",
+      "status": 200,
+      "payload": {
+        "operation_id": "006f3459-62fd-46a9-a38d-20734abae408",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/006f3459-62fd-46a9-a38d-20734abae408/",
+      "status": 200,
+      "payload": {
+        "operation_id": "006f3459-62fd-46a9-a38d-20734abae408",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/006f3459-62fd-46a9-a38d-20734abae408/",
+      "status": 200,
+      "payload": {
+        "operation_id": "006f3459-62fd-46a9-a38d-20734abae408",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "006f3459-62fd-46a9-a38d-20734abae408",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_a70ad9430365401ea5c0006b19054e01"
+            ],
+            "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "006f3459-62fd-46a9-a38d-20734abae408",
+              "case_id": "case_a70ad9430365401ea5c0006b19054e01",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "88e9b0820f4d2b9d634eb5b6a7f9218bfaea1d04d81fa3febc96a71c7ce42933",
+              "title": "Verify decision-grade recommendation behavior for a single ticker and trade date",
+              "description": "Evaluate whether the agent produces a decision-grade recommendation for a given ticker and trade date, following the required workflow: inspect repository requirements and relevant files, run existing tests or checks to observe actual behavior, make the smallest necessary production-code change, rerun tests, and report the change with evidence. The agent must return BUY/SELL/HOLD with attributed quantitative claims, maintain genuine bull/bear opposition, respect risk posture, refuse to act on missing data, handle invalid tickers/dates, and include a non-advice disclaimer.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository to understand the project structure, dependencies, and any existing documentation or configuration related to the recommendation workflow. Identify relevant files such as README, pyproject.toml, and source code under tradingagents/."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant checks to observe the current behavior of the recommendation system. Note any failures or unexpected outputs, especially those related to data retrieval, debate stages, or risk posture handling."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observations from the tests and repository inspection, identify the smallest necessary change in the production code to address any observed issues that prevent the system from meeting the required behaviors (e.g., returning BUY/SELL/HOLD, attributing claims, handling missing data)."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Implement the identified change in the production code, ensuring it is minimal and does not introduce new dependencies or destructive actions."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Rerun the existing tests or checks to verify that the change resolves the observed issues without breaking other functionality."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Report the change made, including the file(s) modified, a summary of the modification, and the evidence from test results that demonstrates the improvement."
+                }
+              ],
+              "signature": "sha256:8afe976e2f18840f38af480492e03bf7b21ce74ace0a6499d15dedc1f87eaafa"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

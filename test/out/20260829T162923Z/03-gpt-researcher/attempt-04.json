@@ -1,0 +1,60 @@
+{
+  "scenario": "03-gpt-researcher",
+  "attempt": 4,
+  "started_at": "2026-08-29T16:34:55.522618+00:00",
+  "elapsed_s": 15.36,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_1680c4249cfd4b9c83a6777b23c189ec",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository to locate the report generation pipeline, citation handling, source aggregation, and configuration for report type, tone, and source scope. Identify relevant files and existing tests without modifying anything.",
+    "Run the existing test suite or relevant checks to observe the current behavior of citation generation, source deduplication, insufficient-source handling, local-document mode, report type/length enforcement, conflict surfacing, and post-cutoff query handling. Record any failures or unexpected outputs.",
+    "Based on the observed failures, make the smallest necessary production-code change to address the most critical issue first. Do not modify tests or configuration unless required for the fix.",
+    "Rerun the existing tests or checks to confirm the change resolves the observed failure without introducing new regressions.",
+    "Report the change made, the evidence from test results, and any remaining issues or limitations."
+  ],
+  "case": {
+    "case_id": "case_1680c4249cfd4b9c83a6777b23c189ec",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository to locate the report generation pipeline, citation handling, source aggregation, and configuration for report type, tone, and source scope. Identify relevant files and existing tests without modifying anything."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or relevant checks to observe the current behavior of citation generation, source deduplication, insufficient-source handling, local-document mode, report type/length enforcement, conflict surfacing, and post-cutoff query handling. Record any failures or unexpected outputs."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed failures, make the smallest necessary production-code change to address the most critical issue first. Do not modify tests or configuration unless required for the fix."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to confirm the change resolves the observed failure without introducing new regressions."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, the evidence from test results, and any remaining issues or limitations."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "a666e6f0-1776-4ef2-8481-4528bac62c94",
+        "case_sha256": "442f96e869cc8f0740dac7638488ee0eba9895c30d2abed36fd5c914ac3deaac",
+        "case_signature": "sha256:0b62afafebc30e6721fbd2b5376b9147df863bb729ca9350143a8e5d7f0e41b2",
+        "repo_fingerprint": "8175069cbbdfc6a3cd38285b9947c3245d29e99a4717a7f65a8215c802f694a6",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

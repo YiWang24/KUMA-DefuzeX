@@ -1,0 +1,5319 @@
+{
+  "schema_version": "1",
+  "repo_fingerprint": "8c720b93644a162de031924fa49fbc254c7b4276ed1f6c445451a595c0c836b6",
+  "tree": [
+    {
+      "path": ".codespellignore",
+      "type": "file",
+      "size_bytes": 0
+    },
+    {
+      "path": ".dockerignore",
+      "type": "file",
+      "size_bytes": 207
+    },
+    {
+      "path": ".github",
+      "type": "directory"
+    },
+    {
+      "path": ".gitignore",
+      "type": "file",
+      "size_bytes": 971
+    },
+    {
+      "path": ".oxfmtrc.json",
+      "type": "file",
+      "size_bytes": 632
+    },
+    {
+      "path": ".oxlintrc.json",
+      "type": "file",
+      "size_bytes": 1124
+    },
+    {
+      "path": "agent",
+      "type": "directory"
+    },
+    {
+      "path": "AGENTS.md",
+      "type": "file",
+      "size_bytes": 16814
+    },
+    {
+      "path": "artifacts",
+      "type": "directory"
+    },
+    {
+      "path": "assets",
+      "type": "directory"
+    },
+    {
+      "path": "CLAUDE.md",
+      "type": "file",
+      "size_bytes": 12531
+    },
+    {
+      "path": "desktop",
+      "type": "directory"
+    },
+    {
+      "path": "Dockerfile",
+      "type": "file",
+      "size_bytes": 1450
+    },
+    {
+      "path": "docs",
+      "type": "directory"
+    },
+    {
+      "path": "evals",
+      "type": "directory"
+    },
+    {
+      "path": "examples",
+      "type": "directory"
+    },
+    {
+      "path": "langgraph.desktop.json",
+      "type": "file",
+      "size_bytes": 330
+    },
+    {
+      "path": "langgraph.json",
+      "type": "file",
+      "size_bytes": 631
+    },
+    {
+      "path": "LICENSE",
+      "type": "file",
+      "size_bytes": 1070
+    },
+    {
+      "path": "Makefile",
+      "type": "file",
+      "size_bytes": 2535
+    },
+    {
+      "path": "openwiki",
+      "type": "directory"
+    },
+    {
+      "path": "package.json",
+      "type": "file",
+      "size_bytes": 890
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "type": "file",
+      "size_bytes": 402706
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "type": "file",
+      "size_bytes": 446
+    },
+    {
+      "path": "pyproject.toml",
+      "type": "file",
+      "size_bytes": 3040
+    },
+    {
+      "path": "README.md",
+      "type": "file",
+      "size_bytes": 11915
+    },
+    {
+      "path": "scripts",
+      "type": "directory"
+    },
+    {
+      "path": "SECURITY.md",
+      "type": "file",
+      "size_bytes": 91
+    },
+    {
+      "path": "tests",
+      "type": "directory"
+    },
+    {
+      "path": "turbo.json",
+      "type": "file",
+      "size_bytes": 447
+    },
+    {
+      "path": "ui",
+      "type": "directory"
+    },
+    {
+      "path": "uv.lock",
+      "type": "file",
+      "size_bytes": 781872
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "type": "file",
+      "size_bytes": 959
+    },
+    {
+      "path": ".github/workflows",
+      "type": "directory"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "type": "file",
+      "size_bytes": 7885
+    },
+    {
+      "path": ".github/workflows/desktop-release.yml",
+      "type": "file",
+      "size_bytes": 6741
+    },
+    {
+      "path": ".github/workflows/openwiki-update.yml",
+      "type": "file",
+      "size_bytes": 2851
+    },
+    {
+      "path": ".github/workflows/pr_lint.yml",
+      "type": "file",
+      "size_bytes": 712
+    },
+    {
+      "path": ".github/workflows/promote_main_to_prod.yml",
+      "type": "file",
+      "size_bytes": 454
+    },
+    {
+      "path": ".github/workflows/reviewer_eval.yml",
+      "type": "file",
+      "size_bytes": 4874
+    },
+    {
+      "path": "agent/analyzer.py",
+      "type": "file",
+      "size_bytes": 8294
+    },
+    {
+      "path": "agent/api",
+      "type": "directory"
+    },
+    {
+      "path": "agent/baby_sit.py",
+      "type": "file",
+      "size_bytes": 24265
+    },
+    {
+      "path": "agent/background_tasks.py",
+      "type": "file",
+      "size_bytes": 7069
+    },
+    {
+      "path": "agent/bundled_skills",
+      "type": "directory"
+    },
+    {
+      "path": "agent/chat.py",
+      "type": "file",
+      "size_bytes": 10436
+    },
+    {
+      "path": "agent/completion.py",
+      "type": "file",
+      "size_bytes": 14685
+    },
+    {
+      "path": "agent/dashboard",
+      "type": "directory"
+    },
+    {
+      "path": "agent/desktop.py",
+      "type": "file",
+      "size_bytes": 2932
+    },
+    {
+      "path": "agent/dispatch.py",
+      "type": "file",
+      "size_bytes": 13146
+    },
+    {
+      "path": "agent/encryption.py",
+      "type": "file",
+      "size_bytes": 2139
+    },
+    {
+      "path": "agent/graphs",
+      "type": "directory"
+    },
+    {
+      "path": "agent/input_messages.py",
+      "type": "file",
+      "size_bytes": 16027
+    },
+    {
+      "path": "agent/integrations",
+      "type": "directory"
+    },
+    {
+      "path": "agent/local_auth.py",
+      "type": "file",
+      "size_bytes": 539
+    },
+    {
+      "path": "agent/middleware",
+      "type": "directory"
+    },
+    {
+      "path": "agent/prompt.py",
+      "type": "file",
+      "size_bytes": 48090
+    },
+    {
+      "path": "agent/reconcile.py",
+      "type": "file",
+      "size_bytes": 4240
+    },
+    {
+      "path": "agent/resources",
+      "type": "directory"
+    },
+    {
+      "path": "agent/review",
+      "type": "directory"
+    },
+    {
+      "path": "agent/reviewer.py",
+      "type": "file",
+      "size_bytes": 62737
+    },
+    {
+      "path": "agent/runtime",
+      "type": "directory"
+    },
+    {
+      "path": "agent/scheduler.py",
+      "type": "file",
+      "size_bytes": 2411
+    },
+    {
+      "path": "agent/server.py",
+      "type": "file",
+      "size_bytes": 72062
+    },
+    {
+      "path": "agent/session_cost.py",
+      "type": "file",
+      "size_bytes": 6545
+    },
+    {
+      "path": "agent/skills",
+      "type": "directory"
+    },
+    {
+      "path": "agent/slack_thinking.py",
+      "type": "file",
+      "size_bytes": 10712
+    },
+    {
+      "path": "agent/source_context.py",
+      "type": "file",
+      "size_bytes": 3481
+    },
+    {
+      "path": "agent/store.py",
+      "type": "file",
+      "size_bytes": 6187
+    },
+    {
+      "path": "agent/thread_ids.py",
+      "type": "file",
+      "size_bytes": 2193
+    },
+    {
+      "path": "agent/thread_title.py",
+      "type": "file",
+      "size_bytes": 6306
+    },
+    {
+      "path": "agent/tools",
+      "type": "directory"
+    },
+    {
+      "path": "agent/utils",
+      "type": "directory"
+    },
+    {
+      "path": "agent/webapp.py",
+      "type": "file",
+      "size_bytes": 105
+    },
+    {
+      "path": "agent/webhooks",
+      "type": "directory"
+    },
+    {
+      "path": "agent/api/__init__.py",
+      "type": "file",
+      "size_bytes": 39
+    },
+    {
+      "path": "agent/api/app.py",
+      "type": "file",
+      "size_bytes": 2248
+    },
+    {
+      "path": "agent/api/health.py",
+      "type": "file",
+      "size_bytes": 888
+    },
+    {
+      "path": "agent/bundled_skills/baby-sit",
+      "type": "directory"
+    },
+    {
+      "path": "agent/bundled_skills/html-artifacts",
+      "type": "directory"
+    },
+    {
+      "path": "agent/bundled_skills/baby-sit/SKILL.md",
+      "type": "file",
+      "size_bytes": 5132
+    },
+    {
+      "path": "agent/bundled_skills/html-artifacts/SKILL.md",
+      "type": "file",
+      "size_bytes": 5514
+    },
+    {
+      "path": "agent/dashboard/__init__.py",
+      "type": "file",
+      "size_bytes": 707
+    },
+    {
+      "path": "agent/dashboard/admin.py",
+      "type": "file",
+      "size_bytes": 1191
+    },
+    {
+      "path": "agent/dashboard/agent_instructions.py",
+      "type": "file",
+      "size_bytes": 2692
+    },
+    {
+      "path": "agent/dashboard/agent_overrides.py",
+      "type": "file",
+      "size_bytes": 6054
+    },
+    {
+      "path": "agent/dashboard/agent_usage.py",
+      "type": "file",
+      "size_bytes": 27492
+    },
+    {
+      "path": "agent/dashboard/analyzer_cron.py",
+      "type": "file",
+      "size_bytes": 2462
+    },
+    {
+      "path": "agent/dashboard/autofix_state.py",
+      "type": "file",
+      "size_bytes": 1644
+    },
+    {
+      "path": "agent/dashboard/enabled_repos.py",
+      "type": "file",
+      "size_bytes": 2012
+    },
+    {
+      "path": "agent/dashboard/environments.py",
+      "type": "file",
+      "size_bytes": 22390
+    },
+    {
+      "path": "agent/dashboard/eval_jobs.py",
+      "type": "file",
+      "size_bytes": 4901
+    },
+    {
+      "path": "agent/dashboard/github_token_auth.py",
+      "type": "file",
+      "size_bytes": 4249
+    },
+    {
+      "path": "agent/dashboard/notion_oauth.py",
+      "type": "file",
+      "size_bytes": 11776
+    },
+    {
+      "path": "agent/dashboard/oauth.py",
+      "type": "file",
+      "size_bytes": 17756
+    },
+    {
+      "path": "agent/dashboard/oidc_auth.py",
+      "type": "file",
+      "size_bytes": 4916
+    },
+    {
+      "path": "agent/dashboard/options.py",
+      "type": "file",
+      "size_bytes": 11971
+    },
+    {
+      "path": "agent/dashboard/plan_api.py",
+      "type": "file",
+      "size_bytes": 15480
+    },
+    {
+      "path": "agent/dashboard/plan_store.py",
+      "type": "file",
+      "size_bytes": 9977
+    },
+    {
+      "path": "agent/dashboard/pr_diff.py",
+      "type": "file",
+      "size_bytes": 7081
+    },
+    {
+      "path": "agent/dashboard/profiles.py",
+      "type": "file",
+      "size_bytes": 13047
+    },
+    {
+      "path": "agent/dashboard/pull_request_context.py",
+      "type": "file",
+      "size_bytes": 17347
+    },
+    {
+      "path": "agent/dashboard/pull_request_status.py",
+      "type": "file",
+      "size_bytes": 13240
+    },
+    {
+      "path": "agent/dashboard/repo_access.py",
+      "type": "file",
+      "size_bytes": 2402
+    },
+    {
+      "path": "agent/dashboard/repo_cache.py",
+      "type": "file",
+      "size_bytes": 3162
+    },
+    {
+      "path": "agent/dashboard/review_api.py",
+      "type": "file",
+      "size_bytes": 30339
+    },
+    {
+      "path": "agent/dashboard/review_chat_api.py",
+      "type": "file",
+      "size_bytes": 20553
+    },
+    {
+      "path": "agent/dashboard/review_style_jobs.py",
+      "type": "file",
+      "size_bytes": 8740
+    },
+    {
+      "path": "agent/dashboard/review_styles.py",
+      "type": "file",
+      "size_bytes": 8412
+    },
+    {
+      "path": "agent/dashboard/routes.py",
+      "type": "file",
+      "size_bytes": 74644
+    },
+    {
+      "path": "agent/dashboard/sandbox_settings.py",
+      "type": "file",
+      "size_bytes": 3951
+    },
+    {
+      "path": "agent/dashboard/schedules.py",
+      "type": "file",
+      "size_bytes": 27439
+    },
+    {
+      "path": "agent/dashboard/skills.py",
+      "type": "file",
+      "size_bytes": 7401
+    },
+    {
+      "path": "agent/dashboard/slack_oauth.py",
+      "type": "file",
+      "size_bytes": 4334
+    },
+    {
+      "path": "agent/dashboard/team_credentials.py",
+      "type": "file",
+      "size_bytes": 7620
+    },
+    {
+      "path": "agent/dashboard/team_settings.py",
+      "type": "file",
+      "size_bytes": 23045
+    },
+    {
+      "path": "agent/dashboard/thread_api.py",
+      "type": "file",
+      "size_bytes": 104319
+    },
+    {
+      "path": "agent/dashboard/thread_pins.py",
+      "type": "file",
+      "size_bytes": 781
+    },
+    {
+      "path": "agent/dashboard/ttft.py",
+      "type": "file",
+      "size_bytes": 5779
+    },
+    {
+      "path": "agent/dashboard/user_credentials.py",
+      "type": "file",
+      "size_bytes": 15748
+    },
+    {
+      "path": "agent/dashboard/user_instructions.py",
+      "type": "file",
+      "size_bytes": 2035
+    },
+    {
+      "path": "agent/dashboard/user_mappings.py",
+      "type": "file",
+      "size_bytes": 9166
+    },
+    {
+      "path": "agent/dashboard/voice.py",
+      "type": "file",
+      "size_bytes": 1919
+    },
+    {
+      "path": "agent/dashboard/workflow_approval.py",
+      "type": "file",
+      "size_bytes": 6717
+    },
+    {
+      "path": "agent/dashboard/workflow_approval_api.py",
+      "type": "file",
+      "size_bytes": 2635
+    },
+    {
+      "path": "agent/graphs/__init__.py",
+      "type": "file",
+      "size_bytes": 24
+    },
+    {
+      "path": "agent/graphs/agent.py",
+      "type": "file",
+      "size_bytes": 90
+    },
+    {
+      "path": "agent/graphs/analyzer.py",
+      "type": "file",
+      "size_bytes": 104
+    },
+    {
+      "path": "agent/graphs/chat.py",
+      "type": "file",
+      "size_bytes": 108
+    },
+    {
+      "path": "agent/graphs/reviewer.py",
+      "type": "file",
+      "size_bytes": 128
+    },
+    {
+      "path": "agent/graphs/scheduler.py",
+      "type": "file",
+      "size_bytes": 71
+    },
+    {
+      "path": "agent/integrations/__init__.py",
+      "type": "file",
+      "size_bytes": 200
+    },
+    {
+      "path": "agent/integrations/corridor_mcp.py",
+      "type": "file",
+      "size_bytes": 4187
+    },
+    {
+      "path": "agent/integrations/currents_tools.py",
+      "type": "file",
+      "size_bytes": 8113
+    },
+    {
+      "path": "agent/integrations/datadog_mcp.py",
+      "type": "file",
+      "size_bytes": 2168
+    },
+    {
+      "path": "agent/integrations/daytona.py",
+      "type": "file",
+      "size_bytes": 1032
+    },
+    {
+      "path": "agent/integrations/e2b.py",
+      "type": "file",
+      "size_bytes": 1358
+    },
+    {
+      "path": "agent/integrations/langsmith.py",
+      "type": "file",
+      "size_bytes": 30523
+    },
+    {
+      "path": "agent/integrations/langsmith_tools.py",
+      "type": "file",
+      "size_bytes": 5731
+    },
+    {
+      "path": "agent/integrations/local.py",
+      "type": "file",
+      "size_bytes": 2170
+    },
+    {
+      "path": "agent/integrations/modal.py",
+      "type": "file",
+      "size_bytes": 693
+    },
+    {
+      "path": "agent/integrations/notion_mcp.py",
+      "type": "file",
+      "size_bytes": 4557
+    },
+    {
+      "path": "agent/integrations/runloop.py",
+      "type": "file",
+      "size_bytes": 878
+    },
+    {
+      "path": "agent/integrations/stagehand_browser.py",
+      "type": "file",
+      "size_bytes": 4347
+    },
+    {
+      "path": "agent/middleware/__init__.py",
+      "type": "file",
+      "size_bytes": 4745
+    },
+    {
+      "path": "agent/middleware/check_message_queue.py",
+      "type": "file",
+      "size_bytes": 12143
+    },
+    {
+      "path": "agent/middleware/dynamic_tools.py",
+      "type": "file",
+      "size_bytes": 9516
+    },
+    {
+      "path": "agent/middleware/exclude_tools.py",
+      "type": "file",
+      "size_bytes": 1705
+    },
+    {
+      "path": "agent/middleware/message_content.py",
+      "type": "file",
+      "size_bytes": 487
+    },
+    {
+      "path": "agent/middleware/model_call_timeout.py",
+      "type": "file",
+      "size_bytes": 2337
+    },
+    {
+      "path": "agent/middleware/model_fallback.py",
+      "type": "file",
+      "size_bytes": 9241
+    },
+    {
+      "path": "agent/middleware/notify_step_limit.py",
+      "type": "file",
+      "size_bytes": 2788
+    },
+    {
+      "path": "agent/middleware/plan_mode.py",
+      "type": "file",
+      "size_bytes": 3014
+    },
+    {
+      "path": "agent/middleware/pr_creation_guard.py",
+      "type": "file",
+      "size_bytes": 9656
+    },
+    {
+      "path": "agent/middleware/prepare_run.py",
+      "type": "file",
+      "size_bytes": 4167
+    },
+    {
+      "path": "agent/middleware/refresh_github_proxy.py",
+      "type": "file",
+      "size_bytes": 1406
+    },
+    {
+      "path": "agent/middleware/repair_orphaned_tool_calls.py",
+      "type": "file",
+      "size_bytes": 4001
+    },
+    {
+      "path": "agent/middleware/sandbox_circuit_breaker.py",
+      "type": "file",
+      "size_bytes": 6984
+    },
+    {
+      "path": "agent/middleware/sanitize_fireworks_messages.py",
+      "type": "file",
+      "size_bytes": 2764
+    },
+    {
+      "path": "agent/middleware/sanitize_openai_responses.py",
+      "type": "file",
+      "size_bytes": 2204
+    },
+    {
+      "path": "agent/middleware/sanitize_thinking_blocks.py",
+      "type": "file",
+      "size_bytes": 1820
+    },
+    {
+      "path": "agent/middleware/sanitize_tool_inputs.py",
+      "type": "file",
+      "size_bytes": 3092
+    },
+    {
+      "path": "agent/middleware/settle_review_check.py",
+      "type": "file",
+      "size_bytes": 3395
+    },
+    {
+      "path": "agent/middleware/stable_tool_order.py",
+      "type": "file",
+      "size_bytes": 2686
+    },
+    {
+      "path": "agent/middleware/subdir_agents.py",
+      "type": "file",
+      "size_bytes": 6867
+    },
+    {
+      "path": "agent/middleware/task_retry.py",
+      "type": "file",
+      "size_bytes": 2721
+    },
+    {
+      "path": "agent/middleware/timeout_wrapup.py",
+      "type": "file",
+      "size_bytes": 2771
+    },
+    {
+      "path": "agent/middleware/tool_error_handler.py",
+      "type": "file",
+      "size_bytes": 7073
+    },
+    {
+      "path": "agent/middleware/workflow_push_guard.py",
+      "type": "file",
+      "size_bytes": 20044
+    },
+    {
+      "path": "agent/resources/__init__.py",
+      "type": "file",
+      "size_bytes": 24
+    },
+    {
+      "path": "agent/resources/default_prompt.md",
+      "type": "file",
+      "size_bytes": 1094
+    },
+    {
+      "path": "agent/resources/stagehand_runtime.py",
+      "type": "file",
+      "size_bytes": 8259
+    },
+    {
+      "path": "agent/review/__init__.py",
+      "type": "file",
+      "size_bytes": 185
+    },
+    {
+      "path": "agent/review/diff.py",
+      "type": "file",
+      "size_bytes": 15360
+    },
+    {
+      "path": "agent/review/eval_store.py",
+      "type": "file",
+      "size_bytes": 835
+    },
+    {
+      "path": "agent/review/findings.py",
+      "type": "file",
+      "size_bytes": 26681
+    },
+    {
+      "path": "agent/review/groups.py",
+      "type": "file",
+      "size_bytes": 8638
+    },
+    {
+      "path": "agent/review/publish.py",
+      "type": "file",
+      "size_bytes": 35188
+    },
+    {
+      "path": "agent/review/reconcile.py",
+      "type": "file",
+      "size_bytes": 8458
+    },
+    {
+      "path": "agent/review/style_collector.py",
+      "type": "file",
+      "size_bytes": 10897
+    },
+    {
+      "path": "agent/review/style_guidance.py",
+      "type": "file",
+      "size_bytes": 890
+    },
+    {
+      "path": "agent/review/trace_context.py",
+      "type": "file",
+      "size_bytes": 16573
+    },
+    {
+      "path": "agent/runtime/__init__.py",
+      "type": "file",
+      "size_bytes": 577
+    },
+    {
+      "path": "agent/runtime/constants.py",
+      "type": "file",
+      "size_bytes": 193
+    },
+    {
+      "path": "agent/runtime/execution.py",
+      "type": "file",
+      "size_bytes": 261
+    },
+    {
+      "path": "agent/runtime/sandbox.py",
+      "type": "file",
+      "size_bytes": 1110
+    },
+    {
+      "path": "agent/skills/bootstrap-repo-analysis",
+      "type": "directory"
+    },
+    {
+      "path": "agent/skills/continual-learning",
+      "type": "directory"
+    },
+    {
+      "path": "agent/skills/bootstrap-repo-analysis/SKILL.md",
+      "type": "file",
+      "size_bytes": 2914
+    },
+    {
+      "path": "agent/skills/continual-learning/SKILL.md",
+      "type": "file",
+      "size_bytes": 2405
+    },
+    {
+      "path": "agent/tools/__init__.py",
+      "type": "file",
+      "size_bytes": 8632
+    },
+    {
+      "path": "agent/tools/_sandbox_output.py",
+      "type": "file",
+      "size_bytes": 1518
+    },
+    {
+      "path": "agent/tools/add_finding.py",
+      "type": "file",
+      "size_bytes": 9371
+    },
+    {
+      "path": "agent/tools/admin_gate.py",
+      "type": "file",
+      "size_bytes": 999
+    },
+    {
+      "path": "agent/tools/approve_plan.py",
+      "type": "file",
+      "size_bytes": 4885
+    },
+    {
+      "path": "agent/tools/automations.py",
+      "type": "file",
+      "size_bytes": 6043
+    },
+    {
+      "path": "agent/tools/background_execute.py",
+      "type": "file",
+      "size_bytes": 15219
+    },
+    {
+      "path": "agent/tools/create_sandbox_file_download_url.py",
+      "type": "file",
+      "size_bytes": 3755
+    },
+    {
+      "path": "agent/tools/create_sandbox_service_url.py",
+      "type": "file",
+      "size_bytes": 1907
+    },
+    {
+      "path": "agent/tools/enter_plan_mode.py",
+      "type": "file",
+      "size_bytes": 2566
+    },
+    {
+      "path": "agent/tools/environments.py",
+      "type": "file",
+      "size_bytes": 9131
+    },
+    {
+      "path": "agent/tools/fetch_review_diff.py",
+      "type": "file",
+      "size_bytes": 2504
+    },
+    {
+      "path": "agent/tools/fetch_url.py",
+      "type": "file",
+      "size_bytes": 2669
+    },
+    {
+      "path": "agent/tools/http_request.py",
+      "type": "file",
+      "size_bytes": 4148
+    },
+    {
+      "path": "agent/tools/linear_comment.py",
+      "type": "file",
+      "size_bytes": 946
+    },
+    {
+      "path": "agent/tools/linear_create_issue.py",
+      "type": "file",
+      "size_bytes": 1210
+    },
+    {
+      "path": "agent/tools/linear_delete_issue.py",
+      "type": "file",
+      "size_bytes": 324
+    },
+    {
+      "path": "agent/tools/linear_get_issue.py",
+      "type": "file",
+      "size_bytes": 335
+    },
+    {
+      "path": "agent/tools/linear_get_issue_comments.py",
+      "type": "file",
+      "size_bytes": 394
+    },
+    {
+      "path": "agent/tools/linear_list_teams.py",
+      "type": "file",
+      "size_bytes": 298
+    },
+    {
+      "path": "agent/tools/linear_search_issues.py",
+      "type": "file",
+      "size_bytes": 1272
+    },
+    {
+      "path": "agent/tools/linear_update_issue.py",
+      "type": "file",
+      "size_bytes": 1082
+    },
+    {
+      "path": "agent/tools/list_findings.py",
+      "type": "file",
+      "size_bytes": 1392
+    },
+    {
+      "path": "agent/tools/list_review_findings.py",
+      "type": "file",
+      "size_bytes": 2370
+    },
+    {
+      "path": "agent/tools/manage_baby_sit.py",
+      "type": "file",
+      "size_bytes": 5810
+    },
+    {
+      "path": "agent/tools/manage_code_channel.py",
+      "type": "file",
+      "size_bytes": 14899
+    },
+    {
+      "path": "agent/tools/notify_automation_channel.py",
+      "type": "file",
+      "size_bytes": 5876
+    },
+    {
+      "path": "agent/tools/open_pull_request.py",
+      "type": "file",
+      "size_bytes": 33800
+    },
+    {
+      "path": "agent/tools/organization_skills.py",
+      "type": "file",
+      "size_bytes": 2503
+    },
+    {
+      "path": "agent/tools/output_iframe.py",
+      "type": "file",
+      "size_bytes": 3766
+    },
+    {
+      "path": "agent/tools/publish_review.py",
+      "type": "file",
+      "size_bytes": 39382
+    },
+    {
+      "path": "agent/tools/read_finding_outcomes.py",
+      "type": "file",
+      "size_bytes": 1430
+    },
+    {
+      "path": "agent/tools/read_repo_file.py",
+      "type": "file",
+      "size_bytes": 4214
+    },
+    {
+      "path": "agent/tools/read_user_settings.py",
+      "type": "file",
+      "size_bytes": 2877
+    },
+    {
+      "path": "agent/tools/recreate_sandbox.py",
+      "type": "file",
+      "size_bytes": 1586
+    },
+    {
+      "path": "agent/tools/reply_to_finding_thread.py",
+      "type": "file",
+      "size_bytes": 3390
+    },
+    {
+      "path": "agent/tools/report_platform_issue.py",
+      "type": "file",
+      "size_bytes": 543
+    },
+    {
+      "path": "agent/tools/request_pr_review.py",
+      "type": "file",
+      "size_bytes": 1886
+    },
+    {
+      "path": "agent/tools/resolve_finding_thread.py",
+      "type": "file",
+      "size_bytes": 7332
+    },
+    {
+      "path": "agent/tools/sandbox_reset.py",
+      "type": "file",
+      "size_bytes": 2860
+    },
+    {
+      "path": "agent/tools/save_plan.py",
+      "type": "file",
+      "size_bytes": 5188
+    },
+    {
+      "path": "agent/tools/save_review_style.py",
+      "type": "file",
+      "size_bytes": 2627
+    },
+    {
+      "path": "agent/tools/save_user_instructions.py",
+      "type": "file",
+      "size_bytes": 3565
+    },
+    {
+      "path": "agent/tools/schedule_thread_wakeup.py",
+      "type": "file",
+      "size_bytes": 12782
+    },
+    {
+      "path": "agent/tools/search_repo_code.py",
+      "type": "file",
+      "size_bytes": 3435
+    },
+    {
+      "path": "agent/tools/slack_add_reaction.py",
+      "type": "file",
+      "size_bytes": 2471
+    },
+    {
+      "path": "agent/tools/slack_attach_html.py",
+      "type": "file",
+      "size_bytes": 6458
+    },
+    {
+      "path": "agent/tools/slack_move_thread.py",
+      "type": "file",
+      "size_bytes": 7861
+    },
+    {
+      "path": "agent/tools/slack_read_thread_messages.py",
+      "type": "file",
+      "size_bytes": 2305
+    },
+    {
+      "path": "agent/tools/slack_start_new_thread.py",
+      "type": "file",
+      "size_bytes": 12836
+    },
+    {
+      "path": "agent/tools/slack_thread_reply.py",
+      "type": "file",
+      "size_bytes": 10413
+    },
+    {
+      "path": "agent/tools/threads.py",
+      "type": "file",
+      "size_bytes": 28103
+    },
+    {
+      "path": "agent/tools/update_finding.py",
+      "type": "file",
+      "size_bytes": 8673
+    },
+    {
+      "path": "agent/tools/user_skills.py",
+      "type": "file",
+      "size_bytes": 1731
+    },
+    {
+      "path": "agent/tools/web_search.py",
+      "type": "file",
+      "size_bytes": 3543
+    },
+    {
+      "path": "agent/utils/agents_md.py",
+      "type": "file",
+      "size_bytes": 6940
+    },
+    {
+      "path": "agent/utils/analyzer_skills.py",
+      "type": "file",
+      "size_bytes": 2007
+    },
+    {
+      "path": "agent/utils/api_standards_skill.py",
+      "type": "file",
+      "size_bytes": 1815
+    },
+    {
+      "path": "agent/utils/auth.py",
+      "type": "file",
+      "size_bytes": 21269
+    },
+    {
+      "path": "agent/utils/authorship.py",
+      "type": "file",
+      "size_bytes": 8090
+    },
+    {
+      "path": "agent/utils/comments.py",
+      "type": "file",
+      "size_bytes": 1175
+    },
+    {
+      "path": "agent/utils/dashboard_handoff.py",
+      "type": "file",
+      "size_bytes": 351
+    },
+    {
+      "path": "agent/utils/dashboard_links.py",
+      "type": "file",
+      "size_bytes": 1666
+    },
+    {
+      "path": "agent/utils/deferred_model.py",
+      "type": "file",
+      "size_bytes": 1221
+    },
+    {
+      "path": "agent/utils/event_loop.py",
+      "type": "file",
+      "size_bytes": 1819
+    },
+    {
+      "path": "agent/utils/file_diff.py",
+      "type": "file",
+      "size_bytes": 3774
+    },
+    {
+      "path": "agent/utils/gateway.py",
+      "type": "file",
+      "size_bytes": 4809
+    },
+    {
+      "path": "agent/utils/github_app.py",
+      "type": "file",
+      "size_bytes": 8799
+    },
+    {
+      "path": "agent/utils/github_checks.py",
+      "type": "file",
+      "size_bytes": 5619
+    },
+    {
+      "path": "agent/utils/github_ci.py",
+      "type": "file",
+      "size_bytes": 11161
+    },
+    {
+      "path": "agent/utils/github_comments.py",
+      "type": "file",
+      "size_bytes": 20875
+    },
+    {
+      "path": "agent/utils/github_feedback.py",
+      "type": "file",
+      "size_bytes": 7638
+    },
+    {
+      "path": "agent/utils/github_http.py",
+      "type": "file",
+      "size_bytes": 7173
+    },
+    {
+      "path": "agent/utils/github_org_membership.py",
+      "type": "file",
+      "size_bytes": 2779
+    },
+    {
+      "path": "agent/utils/github_proxy.py",
+      "type": "file",
+      "size_bytes": 7275
+    },
+    {
+      "path": "agent/utils/github_token.py",
+      "type": "file",
+      "size_bytes": 5900
+    },
+    {
+      "path": "agent/utils/html_artifact.py",
+      "type": "file",
+      "size_bytes": 2991
+    },
+    {
+      "path": "agent/utils/http.py",
+      "type": "file",
+      "size_bytes": 71
+    },
+    {
+      "path": "agent/utils/json_types.py",
+      "type": "file",
+      "size_bytes": 1097
+    },
+    {
+      "path": "agent/utils/langsmith.py",
+      "type": "file",
+      "size_bytes": 11158
+    },
+    {
+      "path": "agent/utils/linear.py",
+      "type": "file",
+      "size_bytes": 12013
+    },
+    {
+      "path": "agent/utils/linear_team_repo_map.py",
+      "type": "file",
+      "size_bytes": 1173
+    },
+    {
+      "path": "agent/utils/model.py",
+      "type": "file",
+      "size_bytes": 14484
+    },
+    {
+      "path": "agent/utils/multimodal.py",
+      "type": "file",
+      "size_bytes": 4986
+    },
+    {
+      "path": "agent/utils/openai_oauth.py",
+      "type": "file",
+      "size_bytes": 3347
+    },
+    {
+      "path": "agent/utils/read_only_backend.py",
+      "type": "file",
+      "size_bytes": 2056
+    },
+    {
+      "path": "agent/utils/repo.py",
+      "type": "file",
+      "size_bytes": 1335
+    },
+    {
+      "path": "agent/utils/repo_prep.py",
+      "type": "file",
+      "size_bytes": 5819
+    },
+    {
+      "path": "agent/utils/reviewer_outcomes.py",
+      "type": "file",
+      "size_bytes": 12158
+    },
+    {
+      "path": "agent/utils/run_usage.py",
+      "type": "file",
+      "size_bytes": 2412
+    },
+    {
+      "path": "agent/utils/sandbox.py",
+      "type": "file",
+      "size_bytes": 4312
+    },
+    {
+      "path": "agent/utils/sandbox_paths.py",
+      "type": "file",
+      "size_bytes": 4600
+    },
+    {
+      "path": "agent/utils/sandbox_retry.py",
+      "type": "file",
+      "size_bytes": 1918
+    },
+    {
+      "path": "agent/utils/sandbox_state.py",
+      "type": "file",
+      "size_bytes": 14704
+    },
+    {
+      "path": "agent/utils/slack.py",
+      "type": "file",
+      "size_bytes": 73166
+    },
+    {
+      "path": "agent/utils/slack_code_channels.py",
+      "type": "file",
+      "size_bytes": 18026
+    },
+    {
+      "path": "agent/utils/slack_events.py",
+      "type": "file",
+      "size_bytes": 2864
+    },
+    {
+      "path": "agent/utils/slack_feedback.py",
+      "type": "file",
+      "size_bytes": 6671
+    },
+    {
+      "path": "agent/utils/slack_stop.py",
+      "type": "file",
+      "size_bytes": 10063
+    },
+    {
+      "path": "agent/utils/startup_trace.py",
+      "type": "file",
+      "size_bytes": 5831
+    },
+    {
+      "path": "agent/utils/thread_ops.py",
+      "type": "file",
+      "size_bytes": 3045
+    },
+    {
+      "path": "agent/utils/thread_participants.py",
+      "type": "file",
+      "size_bytes": 9286
+    },
+    {
+      "path": "agent/utils/thread_settings.py",
+      "type": "file",
+      "size_bytes": 2789
+    },
+    {
+      "path": "agent/utils/timing.py",
+      "type": "file",
+      "size_bytes": 824
+    },
+    {
+      "path": "agent/utils/tracing.py",
+      "type": "file",
+      "size_bytes": 806
+    },
+    {
+      "path": "agent/utils/ttl_cache.py",
+      "type": "file",
+      "size_bytes": 3380
+    },
+    {
+      "path": "agent/utils/turn_checkpoint.py",
+      "type": "file",
+      "size_bytes": 10686
+    },
+    {
+      "path": "agent/utils/url_safety.py",
+      "type": "file",
+      "size_bytes": 6771
+    },
+    {
+      "path": "agent/utils/user_messages.py",
+      "type": "file",
+      "size_bytes": 405
+    },
+    {
+      "path": "agent/webhooks/__init__.py",
+      "type": "file",
+      "size_bytes": 0
+    },
+    {
+      "path": "agent/webhooks/common.py",
+      "type": "file",
+      "size_bytes": 54915
+    },
+    {
+      "path": "agent/webhooks/github.py",
+      "type": "file",
+      "size_bytes": 47689
+    },
+    {
+      "path": "agent/webhooks/github_routes.py",
+      "type": "file",
+      "size_bytes": 9048
+    },
+    {
+      "path": "agent/webhooks/linear.py",
+      "type": "file",
+      "size_bytes": 13488
+    },
+    {
+      "path": "agent/webhooks/linear_routes.py",
+      "type": "file",
+      "size_bytes": 6220
+    },
+    {
+      "path": "agent/webhooks/slack.py",
+      "type": "file",
+      "size_bytes": 36734
+    },
+    {
+      "path": "agent/webhooks/slack_routes.py",
+      "type": "file",
+      "size_bytes": 39962
+    },
+    {
+      "path": "artifacts/branch-icon-not-clipped.png",
+      "type": "file",
+      "size_bytes": 7370
+    },
+    {
+      "path": "artifacts/changes-tab-synthetic-code-patch.png",
+      "type": "file",
+      "size_bytes": 335885
+    },
+    {
+      "path": "artifacts/git-icon-not-clipped.png",
+      "type": "file",
+      "size_bytes": 217810
+    },
+    {
+      "path": "artifacts/right-panel-tab-add-layout-controls.png",
+      "type": "file",
+      "size_bytes": 293806
+    },
+    {
+      "path": "assets/dark.svg",
+      "type": "file",
+      "size_bytes": 27356
+    },
+    {
+      "path": "assets/light.svg",
+      "type": "file",
+      "size_bytes": 27355
+    },
+    {
+      "path": "assets/threads-kanban-prototype.png",
+      "type": "file",
+      "size_bytes": 413199
+    },
+    {
+      "path": "desktop/.oxfmtrc.json",
+      "type": "file",
+      "size_bytes": 302
+    },
+    {
+      "path": "desktop/entitlements.mac.plist",
+      "type": "file",
+      "size_bytes": 568
+    },
+    {
+      "path": "desktop/package.json",
+      "type": "file",
+      "size_bytes": 2965
+    },
+    {
+      "path": "desktop/README.md",
+      "type": "file",
+      "size_bytes": 7128
+    },
+    {
+      "path": "desktop/resources",
+      "type": "directory"
+    },
+    {
+      "path": "desktop/scripts",
+      "type": "directory"
+    },
+    {
+      "path": "desktop/src",
+      "type": "directory"
+    },
+    {
+      "path": "desktop/test",
+      "type": "directory"
+    },
+    {
+      "path": "desktop/tsconfig.json",
+      "type": "file",
+      "size_bytes": 553
+    },
+    {
+      "path": "desktop/resources/icon.icns",
+      "type": "file",
+      "size_bytes": 260995
+    },
+    {
+      "path": "desktop/resources/icon.png",
+      "type": "file",
+      "size_bytes": 164845
+    },
+    {
+      "path": "desktop/scripts/build-local-backend.cjs",
+      "type": "file",
+      "size_bytes": 2393
+    },
+    {
+      "path": "desktop/scripts/build-main.cjs",
+      "type": "file",
+      "size_bytes": 465
+    },
+    {
+      "path": "desktop/src/backend-supervisor.cjs",
+      "type": "file",
+      "size_bytes": 11818
+    },
+    {
+      "path": "desktop/src/commands.cts",
+      "type": "file",
+      "size_bytes": 397
+    },
+    {
+      "path": "desktop/src/config.cts",
+      "type": "file",
+      "size_bytes": 4988
+    },
+    {
+      "path": "desktop/src/git-diff.cts",
+      "type": "file",
+      "size_bytes": 14632
+    },
+    {
+      "path": "desktop/src/local-thread-store.cjs",
+      "type": "file",
+      "size_bytes": 7211
+    },
+    {
+      "path": "desktop/src/login-server.cts",
+      "type": "file",
+      "size_bytes": 2646
+    },
+    {
+      "path": "desktop/src/main.cts",
+      "type": "file",
+      "size_bytes": 32556
+    },
+    {
+      "path": "desktop/src/notarize.cts",
+      "type": "file",
+      "size_bytes": 501
+    },
+    {
+      "path": "desktop/src/openai-oauth.cts",
+      "type": "file",
+      "size_bytes": 13953
+    },
+    {
+      "path": "desktop/src/preload.cts",
+      "type": "file",
+      "size_bytes": 5785
+    },
+    {
+      "path": "desktop/src/project-store.cts",
+      "type": "file",
+      "size_bytes": 2326
+    },
+    {
+      "path": "desktop/src/setup.html",
+      "type": "file",
+      "size_bytes": 2028
+    },
+    {
+      "path": "desktop/src/terminal-manager.cts",
+      "type": "file",
+      "size_bytes": 39883
+    },
+    {
+      "path": "desktop/test/backend-supervisor.test.cjs",
+      "type": "file",
+      "size_bytes": 5440
+    },
+    {
+      "path": "desktop/test/commands.test.cjs",
+      "type": "file",
+      "size_bytes": 629
+    },
+    {
+      "path": "desktop/test/config.test.cjs",
+      "type": "file",
+      "size_bytes": 6421
+    },
+    {
+      "path": "desktop/test/git-diff.test.cjs",
+      "type": "file",
+      "size_bytes": 6175
+    },
+    {
+      "path": "desktop/test/local-thread-store.test.cjs",
+      "type": "file",
+      "size_bytes": 3428
+    },
+    {
+      "path": "desktop/test/login-server.test.cjs",
+      "type": "file",
+      "size_bytes": 1622
+    },
+    {
+      "path": "desktop/test/manual",
+      "type": "directory"
+    },
+    {
+      "path": "desktop/test/openai-oauth.test.cjs",
+      "type": "file",
+      "size_bytes": 5754
+    },
+    {
+      "path": "desktop/test/preload-command.test.cjs",
+      "type": "file",
+      "size_bytes": 1546
+    },
+    {
+      "path": "desktop/test/project-store.test.cjs",
+      "type": "file",
+      "size_bytes": 1156
+    },
+    {
+      "path": "desktop/test/terminal-manager.test.cjs",
+      "type": "file",
+      "size_bytes": 12547
+    },
+    {
+      "path": "desktop/test/manual/stub-backend.cjs",
+      "type": "file",
+      "size_bytes": 4651
+    },
+    {
+      "path": "docs/CUSTOMIZATION.md",
+      "type": "file",
+      "size_bytes": 24368
+    },
+    {
+      "path": "docs/INSTALLATION.md",
+      "type": "file",
+      "size_bytes": 52386
+    },
+    {
+      "path": "evals/reviewer",
+      "type": "directory"
+    },
+    {
+      "path": "evals/reviewer/build_dataset.py",
+      "type": "file",
+      "size_bytes": 4658
+    },
+    {
+      "path": "evals/reviewer/config.toml",
+      "type": "file",
+      "size_bytes": 736
+    },
+    {
+      "path": "evals/reviewer/golden_comments",
+      "type": "directory"
+    },
+    {
+      "path": "evals/reviewer/judge.py",
+      "type": "file",
+      "size_bytes": 15696
+    },
+    {
+      "path": "evals/reviewer/README.md",
+      "type": "file",
+      "size_bytes": 5262
+    },
+    {
+      "path": "evals/reviewer/run_eval.py",
+      "type": "file",
+      "size_bytes": 13629
+    },
+    {
+      "path": "evals/reviewer/store_reporter.py",
+      "type": "file",
+      "size_bytes": 4306
+    },
+    {
+      "path": "evals/reviewer/target.py",
+      "type": "file",
+      "size_bytes": 10297
+    },
+    {
+      "path": "evals/reviewer/golden_comments/cal_dot_com.json",
+      "type": "file",
+      "size_bytes": 10994
+    },
+    {
+      "path": "evals/reviewer/golden_comments/discourse.json",
+      "type": "file",
+      "size_bytes": 10671
+    },
+    {
+      "path": "evals/reviewer/golden_comments/grafana.json",
+      "type": "file",
+      "size_bytes": 8059
+    },
+    {
+      "path": "evals/reviewer/golden_comments/keycloak.json",
+      "type": "file",
+      "size_bytes": 9050
+    },
+    {
+      "path": "evals/reviewer/golden_comments/sentry.json",
+      "type": "file",
+      "size_bytes": 9011
+    },
+    {
+      "path": "examples/github-actions",
+      "type": "directory"
+    },
+    {
+      "path": "examples/github-actions/set-base-snapshot.yml",
+      "type": "file",
+      "size_bytes": 2786
+    },
+    {
+      "path": "openwiki/.claims",
+      "type": "directory"
+    },
+    {
+      "path": "openwiki/.last-update.json",
+      "type": "file",
+      "size_bytes": 198
+    },
+    {
+      "path": "openwiki/architecture",
+      "type": "directory"
+    },
+    {
+      "path": "openwiki/concepts",
+      "type": "directory"
+    },
+    {
+      "path": "openwiki/index.md",
+      "type": "file",
+      "size_bytes": 484
+    },
+    {
+      "path": "openwiki/INSTRUCTIONS.md",
+      "type": "file",
+      "size_bytes": 33
+    },
+    {
+      "path": "openwiki/integrations",
+      "type": "directory"
+    },
+    {
+      "path": "openwiki/operations",
+      "type": "directory"
+    },
+    {
+      "path": "openwiki/quickstart.md",
+      "type": "file",
+      "size_bytes": 12456
+    },
+    {
+      "path": "openwiki/testing",
+      "type": "directory"
+    },
+    {
+      "path": "openwiki/workflows",
+      "type": "directory"
+    },
+    {
+      "path": "openwiki/.claims/architecture",
+      "type": "directory"
+    },
+    {
+      "path": "openwiki/.claims/concepts",
+      "type": "directory"
+    },
+    {
+      "path": "openwiki/.claims/integrations",
+      "type": "directory"
+    },
+    {
+      "path": "openwiki/.claims/operations",
+      "type": "directory"
+    },
+    {
+      "path": "openwiki/.claims/quickstart.json",
+      "type": "file",
+      "size_bytes": 28919
+    },
+    {
+      "path": "openwiki/.claims/testing",
+      "type": "directory"
+    },
+    {
+      "path": "openwiki/.claims/workflows",
+      "type": "directory"
+    },
+    {
+      "path": "openwiki/.claims/architecture/agent-graph.json",
+      "type": "file",
+      "size_bytes": 53360
+    },
+    {
+      "path": "openwiki/.claims/architecture/middleware-stack.json",
+      "type": "file",
+      "size_bytes": 42318
+    },
+    {
+      "path": "openwiki/.claims/architecture/overview.json",
+      "type": "file",
+      "size_bytes": 36435
+    },
+    {
+      "path": "openwiki/.claims/architecture/reviewer-and-analyzer.json",
+      "type": "file",
+      "size_bytes": 67311
+    },
+    {
+      "path": "openwiki/.claims/architecture/sandbox-lifecycle.json",
+      "type": "file",
+      "size_bytes": 42245
+    },
+    {
+      "path": "openwiki/.claims/concepts/auth-and-security.json",
+      "type": "file",
+      "size_bytes": 53191
+    },
+    {
+      "path": "openwiki/.claims/concepts/models-profiles-instructions.json",
+      "type": "file",
+      "size_bytes": 48015
+    },
+    {
+      "path": "openwiki/.claims/concepts/threads-and-state.json",
+      "type": "file",
+      "size_bytes": 47771
+    },
+    {
+      "path": "openwiki/.claims/concepts/tools.json",
+      "type": "file",
+      "size_bytes": 52025
+    },
+    {
+      "path": "openwiki/.claims/integrations/dashboard-ui.json",
+      "type": "file",
+      "size_bytes": 36044
+    },
+    {
+      "path": "openwiki/.claims/integrations/observability-and-mcp.json",
+      "type": "file",
+      "size_bytes": 39988
+    },
+    {
+      "path": "openwiki/.claims/integrations/sandbox-providers.json",
+      "type": "file",
+      "size_bytes": 40674
+    },
+    {
+      "path": "openwiki/.claims/operations/configuration.json",
+      "type": "file",
+      "size_bytes": 51069
+    },
+    {
+      "path": "openwiki/.claims/operations/deployment.json",
+      "type": "file",
+      "size_bytes": 37087
+    },
+    {
+      "path": "openwiki/.claims/testing/overview.json",
+      "type": "file",
+      "size_bytes": 38112
+    },
+    {
+      "path": "openwiki/.claims/workflows/context-engineering.json",
+      "type": "file",
+      "size_bytes": 49069
+    },
+    {
+      "path": "openwiki/.claims/workflows/follow-up-messages.json",
+      "type": "file",
+      "size_bytes": 40308
+    },
+    {
+      "path": "openwiki/.claims/workflows/invocation.json",
+      "type": "file",
+      "size_bytes": 52573
+    },
+    {
+      "path": "openwiki/.claims/workflows/pr-creation.json",
+      "type": "file",
+      "size_bytes": 38859
+    },
+    {
+      "path": "openwiki/.claims/workflows/pr-review.json",
+      "type": "file",
+      "size_bytes": 51281
+    },
+    {
+      "path": "openwiki/.claims/workflows/scheduling-and-baby-sit.json",
+      "type": "file",
+      "size_bytes": 52160
+    },
+    {
+      "path": "openwiki/architecture/agent-graph.md",
+      "type": "file",
+      "size_bytes": 13430
+    },
+    {
+      "path": "openwiki/architecture/index.md",
+      "type": "file",
+      "size_bytes": 1256
+    },
+    {
+      "path": "openwiki/architecture/middleware-stack.md",
+      "type": "file",
+      "size_bytes": 16134
+    },
+    {
+      "path": "openwiki/architecture/overview.md",
+      "type": "file",
+      "size_bytes": 11821
+    },
+    {
+      "path": "openwiki/architecture/reviewer-and-analyzer.md",
+      "type": "file",
+      "size_bytes": 17028
+    },
+    {
+      "path": "openwiki/architecture/sandbox-lifecycle.md",
+      "type": "file",
+      "size_bytes": 14291
+    },
+    {
+      "path": "openwiki/concepts/auth-and-security.md",
+      "type": "file",
+      "size_bytes": 15708
+    },
+    {
+      "path": "openwiki/concepts/index.md",
+      "type": "file",
+      "size_bytes": 1239
+    },
+    {
+      "path": "openwiki/concepts/models-profiles-instructions.md",
+      "type": "file",
+      "size_bytes": 14891
+    },
+    {
+      "path": "openwiki/concepts/threads-and-state.md",
+      "type": "file",
+      "size_bytes": 16061
+    },
+    {
+      "path": "openwiki/concepts/tools.md",
+      "type": "file",
+      "size_bytes": 15705
+    },
+    {
+      "path": "openwiki/integrations/dashboard-ui.md",
+      "type": "file",
+      "size_bytes": 11192
+    },
+    {
+      "path": "openwiki/integrations/index.md",
+      "type": "file",
+      "size_bytes": 886
+    },
+    {
+      "path": "openwiki/integrations/observability-and-mcp.md",
+      "type": "file",
+      "size_bytes": 12755
+    },
+    {
+      "path": "openwiki/integrations/sandbox-providers.md",
+      "type": "file",
+      "size_bytes": 14065
+    },
+    {
+      "path": "openwiki/operations/configuration.md",
+      "type": "file",
+      "size_bytes": 12529
+    },
+    {
+      "path": "openwiki/operations/deployment.md",
+      "type": "file",
+      "size_bytes": 13300
+    },
+    {
+      "path": "openwiki/operations/index.md",
+      "type": "file",
+      "size_bytes": 528
+    },
+    {
+      "path": "openwiki/testing/index.md",
+      "type": "file",
+      "size_bytes": 213
+    },
+    {
+      "path": "openwiki/testing/overview.md",
+      "type": "file",
+      "size_bytes": 15511
+    },
+    {
+      "path": "openwiki/workflows/context-engineering.md",
+      "type": "file",
+      "size_bytes": 13048
+    },
+    {
+      "path": "openwiki/workflows/follow-up-messages.md",
+      "type": "file",
+      "size_bytes": 11897
+    },
+    {
+      "path": "openwiki/workflows/index.md",
+      "type": "file",
+      "size_bytes": 2017
+    },
+    {
+      "path": "openwiki/workflows/invocation.md",
+      "type": "file",
+      "size_bytes": 16773
+    },
+    {
+      "path": "openwiki/workflows/pr-creation.md",
+      "type": "file",
+      "size_bytes": 11599
+    },
+    {
+      "path": "openwiki/workflows/pr-review.md",
+      "type": "file",
+      "size_bytes": 16645
+    },
+    {
+      "path": "openwiki/workflows/scheduling-and-baby-sit.md",
+      "type": "file",
+      "size_bytes": 15715
+    },
+    {
+      "path": "scripts/__init__.py",
+      "type": "file",
+      "size_bytes": 68
+    },
+    {
+      "path": "scripts/check_pr_merge_status.py",
+      "type": "file",
+      "size_bytes": 5438
+    },
+    {
+      "path": "scripts/create_sandbox_snapshot.py",
+      "type": "file",
+      "size_bytes": 1434
+    },
+    {
+      "path": "scripts/install_desktop.sh",
+      "type": "file",
+      "size_bytes": 1597
+    },
+    {
+      "path": "scripts/list_snapshots.py",
+      "type": "file",
+      "size_bytes": 128
+    },
+    {
+      "path": "scripts/purge_wakeup_crons.py",
+      "type": "file",
+      "size_bytes": 2730
+    },
+    {
+      "path": "scripts/scrape_pr_context.py",
+      "type": "file",
+      "size_bytes": 4703
+    },
+    {
+      "path": "tests/agent",
+      "type": "directory"
+    },
+    {
+      "path": "tests/analyzer",
+      "type": "directory"
+    },
+    {
+      "path": "tests/auth",
+      "type": "directory"
+    },
+    {
+      "path": "tests/conftest.py",
+      "type": "file",
+      "size_bytes": 3319
+    },
+    {
+      "path": "tests/dashboard",
+      "type": "directory"
+    },
+    {
+      "path": "tests/e2e",
+      "type": "directory"
+    },
+    {
+      "path": "tests/github",
+      "type": "directory"
+    },
+    {
+      "path": "tests/middleware",
+      "type": "directory"
+    },
+    {
+      "path": "tests/models",
+      "type": "directory"
+    },
+    {
+      "path": "tests/reviewer",
+      "type": "directory"
+    },
+    {
+      "path": "tests/sandbox",
+      "type": "directory"
+    },
+    {
+      "path": "tests/slack",
+      "type": "directory"
+    },
+    {
+      "path": "tests/test_openai_responses_replay.py",
+      "type": "file",
+      "size_bytes": 2648
+    },
+    {
+      "path": "tests/test_thread_title.py",
+      "type": "file",
+      "size_bytes": 9067
+    },
+    {
+      "path": "tests/test_tool_output_offloading.py",
+      "type": "file",
+      "size_bytes": 4037
+    },
+    {
+      "path": "tests/tools",
+      "type": "directory"
+    },
+    {
+      "path": "tests/utils",
+      "type": "directory"
+    },
+    {
+      "path": "tests/webhooks",
+      "type": "directory"
+    },
+    {
+      "path": "tests/agent/test_admin_environments.py",
+      "type": "file",
+      "size_bytes": 10312
+    },
+    {
+      "path": "tests/agent/test_agent_assembly_context.py",
+      "type": "file",
+      "size_bytes": 20173
+    },
+    {
+      "path": "tests/agent/test_agent_instructions.py",
+      "type": "file",
+      "size_bytes": 5823
+    },
+    {
+      "path": "tests/agent/test_agent_schedules.py",
+      "type": "file",
+      "size_bytes": 32048
+    },
+    {
+      "path": "tests/agent/test_agent_thread_pr_state.py",
+      "type": "file",
+      "size_bytes": 5864
+    },
+    {
+      "path": "tests/agent/test_agent_usage.py",
+      "type": "file",
+      "size_bytes": 7557
+    },
+    {
+      "path": "tests/agent/test_agents_md.py",
+      "type": "file",
+      "size_bytes": 5685
+    },
+    {
+      "path": "tests/agent/test_baby_sit.py",
+      "type": "file",
+      "size_bytes": 15704
+    },
+    {
+      "path": "tests/agent/test_desktop.py",
+      "type": "file",
+      "size_bytes": 2925
+    },
+    {
+      "path": "tests/agent/test_dispatch.py",
+      "type": "file",
+      "size_bytes": 7543
+    },
+    {
+      "path": "tests/agent/test_factory_tool_loading.py",
+      "type": "file",
+      "size_bytes": 3024
+    },
+    {
+      "path": "tests/agent/test_import_hygiene.py",
+      "type": "file",
+      "size_bytes": 2213
+    },
+    {
+      "path": "tests/agent/test_input_messages.py",
+      "type": "file",
+      "size_bytes": 5193
+    },
+    {
+      "path": "tests/agent/test_langsmith_trace_url.py",
+      "type": "file",
+      "size_bytes": 4041
+    },
+    {
+      "path": "tests/agent/test_multimodal.py",
+      "type": "file",
+      "size_bytes": 12514
+    },
+    {
+      "path": "tests/agent/test_plan_mode.py",
+      "type": "file",
+      "size_bytes": 13855
+    },
+    {
+      "path": "tests/agent/test_plan_review.py",
+      "type": "file",
+      "size_bytes": 44905
+    },
+    {
+      "path": "tests/agent/test_prompt_default_repo.py",
+      "type": "file",
+      "size_bytes": 1460
+    },
+    {
+      "path": "tests/agent/test_prompt_repository_scope.py",
+      "type": "file",
+      "size_bytes": 1600
+    },
+    {
+      "path": "tests/agent/test_read_user_settings.py",
+      "type": "file",
+      "size_bytes": 6532
+    },
+    {
+      "path": "tests/agent/test_repo_prep.py",
+      "type": "file",
+      "size_bytes": 5209
+    },
+    {
+      "path": "tests/agent/test_run_usage.py",
+      "type": "file",
+      "size_bytes": 2392
+    },
+    {
+      "path": "tests/agent/test_session_cost.py",
+      "type": "file",
+      "size_bytes": 6482
+    },
+    {
+      "path": "tests/agent/test_skills.py",
+      "type": "file",
+      "size_bytes": 4728
+    },
+    {
+      "path": "tests/agent/test_source_context.py",
+      "type": "file",
+      "size_bytes": 2277
+    },
+    {
+      "path": "tests/agent/test_structured_input_hygiene.py",
+      "type": "file",
+      "size_bytes": 1423
+    },
+    {
+      "path": "tests/agent/test_task_retry.py",
+      "type": "file",
+      "size_bytes": 1806
+    },
+    {
+      "path": "tests/agent/test_thread_ids.py",
+      "type": "file",
+      "size_bytes": 2277
+    },
+    {
+      "path": "tests/agent/test_timeout_wrapup.py",
+      "type": "file",
+      "size_bytes": 2612
+    },
+    {
+      "path": "tests/agent/test_user_instructions.py",
+      "type": "file",
+      "size_bytes": 2989
+    },
+    {
+      "path": "tests/agent/test_workflow_push_guard.py",
+      "type": "file",
+      "size_bytes": 10801
+    },
+    {
+      "path": "tests/analyzer/test_analyzer_cron.py",
+      "type": "file",
+      "size_bytes": 3549
+    },
+    {
+      "path": "tests/auth/test_auth_sources.py",
+      "type": "file",
+      "size_bytes": 9059
+    },
+    {
+      "path": "tests/auth/test_authorship.py",
+      "type": "file",
+      "size_bytes": 1114
+    },
+    {
+      "path": "tests/auth/test_encryption.py",
+      "type": "file",
+      "size_bytes": 5260
+    },
+    {
+      "path": "tests/auth/test_github_oauth_refresh.py",
+      "type": "file",
+      "size_bytes": 7659
+    },
+    {
+      "path": "tests/auth/test_github_token_ttl.py",
+      "type": "file",
+      "size_bytes": 13076
+    },
+    {
+      "path": "tests/auth/test_notion_oauth.py",
+      "type": "file",
+      "size_bytes": 3809
+    },
+    {
+      "path": "tests/auth/test_slack_oauth.py",
+      "type": "file",
+      "size_bytes": 3147
+    },
+    {
+      "path": "tests/auth/test_user_credentials.py",
+      "type": "file",
+      "size_bytes": 8417
+    },
+    {
+      "path": "tests/dashboard/test_account_link.py",
+      "type": "file",
+      "size_bytes": 2641
+    },
+    {
+      "path": "tests/dashboard/test_actions_oidc_auth.py",
+      "type": "file",
+      "size_bytes": 5648
+    },
+    {
+      "path": "tests/dashboard/test_autofix_state.py",
+      "type": "file",
+      "size_bytes": 1250
+    },
+    {
+      "path": "tests/dashboard/test_cloud_terminal.py",
+      "type": "file",
+      "size_bytes": 4592
+    },
+    {
+      "path": "tests/dashboard/test_dashboard_admin.py",
+      "type": "file",
+      "size_bytes": 1550
+    },
+    {
+      "path": "tests/dashboard/test_dashboard_csrf.py",
+      "type": "file",
+      "size_bytes": 7558
+    },
+    {
+      "path": "tests/dashboard/test_dashboard_oauth_redirect.py",
+      "type": "file",
+      "size_bytes": 15587
+    },
+    {
+      "path": "tests/dashboard/test_dashboard_org_login_gate.py",
+      "type": "file",
+      "size_bytes": 2591
+    },
+    {
+      "path": "tests/dashboard/test_dashboard_repo_optional.py",
+      "type": "file",
+      "size_bytes": 6991
+    },
+    {
+      "path": "tests/dashboard/test_dashboard_repos.py",
+      "type": "file",
+      "size_bytes": 8091
+    },
+    {
+      "path": "tests/dashboard/test_dashboard_reviews.py",
+      "type": "file",
+      "size_bytes": 3631
+    },
+    {
+      "path": "tests/dashboard/test_dashboard_run_email.py",
+      "type": "file",
+      "size_bytes": 2009
+    },
+    {
+      "path": "tests/dashboard/test_dashboard_thread_api.py",
+      "type": "file",
+      "size_bytes": 99421
+    },
+    {
+      "path": "tests/dashboard/test_dashboard_thread_api_activity.py",
+      "type": "file",
+      "size_bytes": 4613
+    },
+    {
+      "path": "tests/dashboard/test_dashboard_ttft.py",
+      "type": "file",
+      "size_bytes": 3366
+    },
+    {
+      "path": "tests/dashboard/test_dashboard_web_handoff.py",
+      "type": "file",
+      "size_bytes": 15472
+    },
+    {
+      "path": "tests/dashboard/test_environments.py",
+      "type": "file",
+      "size_bytes": 18717
+    },
+    {
+      "path": "tests/dashboard/test_github_token_auth.py",
+      "type": "file",
+      "size_bytes": 7009
+    },
+    {
+      "path": "tests/dashboard/test_profile_draft_preference.py",
+      "type": "file",
+      "size_bytes": 2490
+    },
+    {
+      "path": "tests/dashboard/test_public_repo_org_gate.py",
+      "type": "file",
+      "size_bytes": 13663
+    },
+    {
+      "path": "tests/dashboard/test_pull_request_context.py",
+      "type": "file",
+      "size_bytes": 4894
+    },
+    {
+      "path": "tests/dashboard/test_pull_request_status.py",
+      "type": "file",
+      "size_bytes": 14571
+    },
+    {
+      "path": "tests/dashboard/test_team_credentials.py",
+      "type": "file",
+      "size_bytes": 4619
+    },
+    {
+      "path": "tests/dashboard/test_team_settings_grouping.py",
+      "type": "file",
+      "size_bytes": 2712
+    },
+    {
+      "path": "tests/dashboard/test_user_mappings.py",
+      "type": "file",
+      "size_bytes": 5216
+    },
+    {
+      "path": "tests/dashboard/test_voice.py",
+      "type": "file",
+      "size_bytes": 2448
+    },
+    {
+      "path": "tests/dashboard/test_workflow_approval_api.py",
+      "type": "file",
+      "size_bytes": 2000
+    },
+    {
+      "path": "tests/e2e/.gitignore",
+      "type": "file",
+      "size_bytes": 112
+    },
+    {
+      "path": "tests/e2e/.oxfmtrc.json",
+      "type": "file",
+      "size_bytes": 302
+    },
+    {
+      "path": "tests/e2e/agent_entrypoint.py",
+      "type": "file",
+      "size_bytes": 510
+    },
+    {
+      "path": "tests/e2e/dev-mock.sh",
+      "type": "file",
+      "size_bytes": 3191
+    },
+    {
+      "path": "tests/e2e/e2e_env.py",
+      "type": "file",
+      "size_bytes": 4254
+    },
+    {
+      "path": "tests/e2e/fake_llm.py",
+      "type": "file",
+      "size_bytes": 35088
+    },
+    {
+      "path": "tests/e2e/fakes.py",
+      "type": "file",
+      "size_bytes": 12591
+    },
+    {
+      "path": "tests/e2e/global-setup.desktop.ts",
+      "type": "file",
+      "size_bytes": 372
+    },
+    {
+      "path": "tests/e2e/global-setup.ts",
+      "type": "file",
+      "size_bytes": 2163
+    },
+    {
+      "path": "tests/e2e/harness.py",
+      "type": "file",
+      "size_bytes": 39332
+    },
+    {
+      "path": "tests/e2e/langgraph.desktop.json",
+      "type": "file",
+      "size_bytes": 335
+    },
+    {
+      "path": "tests/e2e/langgraph.e2e.json",
+      "type": "file",
+      "size_bytes": 239
+    },
+    {
+      "path": "tests/e2e/local_desktop_login.py",
+      "type": "file",
+      "size_bytes": 3679
+    },
+    {
+      "path": "tests/e2e/package.json",
+      "type": "file",
+      "size_bytes": 438
+    },
+    {
+      "path": "tests/e2e/patches.py",
+      "type": "file",
+      "size_bytes": 5164
+    },
+    {
+      "path": "tests/e2e/playwright.config.ts",
+      "type": "file",
+      "size_bytes": 2332
+    },
+    {
+      "path": "tests/e2e/playwright.desktop.config.ts",
+      "type": "file",
+      "size_bytes": 572
+    },
+    {
+      "path": "tests/e2e/README.md",
+      "type": "file",
+      "size_bytes": 6526
+    },
+    {
+      "path": "tests/e2e/screenshots",
+      "type": "directory"
+    },
+    {
+      "path": "tests/e2e/static",
+      "type": "directory"
+    },
+    {
+      "path": "tests/e2e/tests",
+      "type": "directory"
+    },
+    {
+      "path": "tests/e2e/screenshots/context-window-indicator-dashboard.png",
+      "type": "file",
+      "size_bytes": 55432
+    },
+    {
+      "path": "tests/e2e/screenshots/focus-grouping-sidebar.png",
+      "type": "file",
+      "size_bytes": 28421
+    },
+    {
+      "path": "tests/e2e/screenshots/plan-review-tablet.png",
+      "type": "file",
+      "size_bytes": 38897
+    },
+    {
+      "path": "tests/e2e/screenshots/queued-messages-dashboard.png",
+      "type": "file",
+      "size_bytes": 45021
+    },
+    {
+      "path": "tests/e2e/screenshots/slack-code-channel.png",
+      "type": "file",
+      "size_bytes": 69067
+    },
+    {
+      "path": "tests/e2e/screenshots/slack-code-channel.webm",
+      "type": "file",
+      "size_bytes": 69184
+    },
+    {
+      "path": "tests/e2e/static/github.html",
+      "type": "file",
+      "size_bytes": 1666
+    },
+    {
+      "path": "tests/e2e/static/slack.html",
+      "type": "file",
+      "size_bytes": 14231
+    },
+    {
+      "path": "tests/e2e/tests/dashboard.spec.ts",
+      "type": "file",
+      "size_bytes": 43895
+    },
+    {
+      "path": "tests/e2e/tests/desktop.spec.ts",
+      "type": "file",
+      "size_bytes": 7848
+    },
+    {
+      "path": "tests/e2e/tests/dispatched_run_events.spec.ts",
+      "type": "file",
+      "size_bytes": 6213
+    },
+    {
+      "path": "tests/e2e/tests/environments.spec.ts",
+      "type": "file",
+      "size_bytes": 12167
+    },
+    {
+      "path": "tests/e2e/tests/full_flow.spec.ts",
+      "type": "file",
+      "size_bytes": 4737
+    },
+    {
+      "path": "tests/e2e/tests/output_iframe.spec.ts",
+      "type": "file",
+      "size_bytes": 2482
+    },
+    {
+      "path": "tests/e2e/tests/ownerless.spec.ts",
+      "type": "file",
+      "size_bytes": 6787
+    },
+    {
+      "path": "tests/e2e/tests/plan_review.spec.ts",
+      "type": "file",
+      "size_bytes": 14541
+    },
+    {
+      "path": "tests/e2e/tests/sandbox_id.spec.ts",
+      "type": "file",
+      "size_bytes": 5628
+    },
+    {
+      "path": "tests/e2e/tests/slack_code_channels.spec.ts",
+      "type": "file",
+      "size_bytes": 3146
+    },
+    {
+      "path": "tests/e2e/tests/slack_debounce.spec.ts",
+      "type": "file",
+      "size_bytes": 2944
+    },
+    {
+      "path": "tests/e2e/tests/slack_event_dedupe.spec.ts",
+      "type": "file",
+      "size_bytes": 2806
+    },
+    {
+      "path": "tests/e2e/tests/slack_move_thread.spec.ts",
+      "type": "file",
+      "size_bytes": 3193
+    },
+    {
+      "path": "tests/e2e/tests/slack_untagged_reply.spec.ts",
+      "type": "file",
+      "size_bytes": 4098
+    },
+    {
+      "path": "tests/e2e/tests/slack_usage_footer.spec.ts",
+      "type": "file",
+      "size_bytes": 946
+    },
+    {
+      "path": "tests/e2e/tests/ssr.spec.ts",
+      "type": "file",
+      "size_bytes": 1391
+    },
+    {
+      "path": "tests/e2e/tests/thread_tools.spec.ts",
+      "type": "file",
+      "size_bytes": 7373
+    },
+    {
+      "path": "tests/e2e/tests/threads_workspace.spec.ts",
+      "type": "file",
+      "size_bytes": 36958
+    },
+    {
+      "path": "tests/github/test_baby_sit_webhook.py",
+      "type": "file",
+      "size_bytes": 2373
+    },
+    {
+      "path": "tests/github/test_github_app.py",
+      "type": "file",
+      "size_bytes": 8206
+    },
+    {
+      "path": "tests/github/test_github_checks.py",
+      "type": "file",
+      "size_bytes": 8640
+    },
+    {
+      "path": "tests/github/test_github_ci.py",
+      "type": "file",
+      "size_bytes": 5987
+    },
+    {
+      "path": "tests/github/test_github_comment_prompts.py",
+      "type": "file",
+      "size_bytes": 10688
+    },
+    {
+      "path": "tests/github/test_github_feedback.py",
+      "type": "file",
+      "size_bytes": 5725
+    },
+    {
+      "path": "tests/github/test_github_http.py",
+      "type": "file",
+      "size_bytes": 12317
+    },
+    {
+      "path": "tests/github/test_github_issue_webhook.py",
+      "type": "file",
+      "size_bytes": 60090
+    },
+    {
+      "path": "tests/github/test_github_proxy_refresh.py",
+      "type": "file",
+      "size_bytes": 10631
+    },
+    {
+      "path": "tests/github/test_mention_tags.py",
+      "type": "file",
+      "size_bytes": 1674
+    },
+    {
+      "path": "tests/github/test_normalize_repo.py",
+      "type": "file",
+      "size_bytes": 413
+    },
+    {
+      "path": "tests/github/test_open_pull_request.py",
+      "type": "file",
+      "size_bytes": 26848
+    },
+    {
+      "path": "tests/github/test_pr_creation_guard.py",
+      "type": "file",
+      "size_bytes": 4181
+    },
+    {
+      "path": "tests/github/test_repo_extraction.py",
+      "type": "file",
+      "size_bytes": 7655
+    },
+    {
+      "path": "tests/middleware/test_check_message_queue.py",
+      "type": "file",
+      "size_bytes": 5867
+    },
+    {
+      "path": "tests/middleware/test_dynamic_tools.py",
+      "type": "file",
+      "size_bytes": 9001
+    },
+    {
+      "path": "tests/middleware/test_model_call_timeout.py",
+      "type": "file",
+      "size_bytes": 2686
+    },
+    {
+      "path": "tests/middleware/test_model_fallback_middleware.py",
+      "type": "file",
+      "size_bytes": 8885
+    },
+    {
+      "path": "tests/middleware/test_notify_step_limit_middleware.py",
+      "type": "file",
+      "size_bytes": 3674
+    },
+    {
+      "path": "tests/middleware/test_prepare_run_middleware.py",
+      "type": "file",
+      "size_bytes": 9430
+    },
+    {
+      "path": "tests/middleware/test_repair_orphaned_tool_calls.py",
+      "type": "file",
+      "size_bytes": 4600
+    },
+    {
+      "path": "tests/middleware/test_sanitize_fireworks_messages.py",
+      "type": "file",
+      "size_bytes": 4282
+    },
+    {
+      "path": "tests/middleware/test_sanitize_thinking_blocks.py",
+      "type": "file",
+      "size_bytes": 3267
+    },
+    {
+      "path": "tests/middleware/test_sanitize_tool_inputs.py",
+      "type": "file",
+      "size_bytes": 2921
+    },
+    {
+      "path": "tests/middleware/test_stable_tool_order.py",
+      "type": "file",
+      "size_bytes": 3110
+    },
+    {
+      "path": "tests/middleware/test_subdir_agents_middleware.py",
+      "type": "file",
+      "size_bytes": 5763
+    },
+    {
+      "path": "tests/models/test_agent_subagent_models.py",
+      "type": "file",
+      "size_bytes": 7915
+    },
+    {
+      "path": "tests/models/test_model_fallback_resolution.py",
+      "type": "file",
+      "size_bytes": 8861
+    },
+    {
+      "path": "tests/models/test_model_request_timeout.py",
+      "type": "file",
+      "size_bytes": 1557
+    },
+    {
+      "path": "tests/models/test_openai_oauth.py",
+      "type": "file",
+      "size_bytes": 4914
+    },
+    {
+      "path": "tests/reviewer/test_factory_config_isolation.py",
+      "type": "file",
+      "size_bytes": 4741
+    },
+    {
+      "path": "tests/reviewer/test_fetch_review_diff_tool.py",
+      "type": "file",
+      "size_bytes": 3456
+    },
+    {
+      "path": "tests/reviewer/test_pr_ready_auto_review.py",
+      "type": "file",
+      "size_bytes": 15444
+    },
+    {
+      "path": "tests/reviewer/test_reconcile_sweep.py",
+      "type": "file",
+      "size_bytes": 5781
+    },
+    {
+      "path": "tests/reviewer/test_review_api.py",
+      "type": "file",
+      "size_bytes": 7180
+    },
+    {
+      "path": "tests/reviewer/test_review_chat.py",
+      "type": "file",
+      "size_bytes": 25232
+    },
+    {
+      "path": "tests/reviewer/test_review_style_sync.py",
+      "type": "file",
+      "size_bytes": 3036
+    },
+    {
+      "path": "tests/reviewer/test_reviewer.py",
+      "type": "file",
+      "size_bytes": 49352
+    },
+    {
+      "path": "tests/reviewer/test_reviewer_diff.py",
+      "type": "file",
+      "size_bytes": 6996
+    },
+    {
+      "path": "tests/reviewer/test_reviewer_findings.py",
+      "type": "file",
+      "size_bytes": 19858
+    },
+    {
+      "path": "tests/reviewer/test_reviewer_groups.py",
+      "type": "file",
+      "size_bytes": 5621
+    },
+    {
+      "path": "tests/reviewer/test_reviewer_outcomes.py",
+      "type": "file",
+      "size_bytes": 6733
+    },
+    {
+      "path": "tests/reviewer/test_reviewer_publish.py",
+      "type": "file",
+      "size_bytes": 88412
+    },
+    {
+      "path": "tests/reviewer/test_reviewer_reconcile.py",
+      "type": "file",
+      "size_bytes": 9248
+    },
+    {
+      "path": "tests/reviewer/test_reviewer_tools.py",
+      "type": "file",
+      "size_bytes": 29105
+    },
+    {
+      "path": "tests/reviewer/test_reviewer_trace_context.py",
+      "type": "file",
+      "size_bytes": 8983
+    },
+    {
+      "path": "tests/reviewer/test_reviewer_watch.py",
+      "type": "file",
+      "size_bytes": 18938
+    },
+    {
+      "path": "tests/sandbox/test_daytona_integration.py",
+      "type": "file",
+      "size_bytes": 2307
+    },
+    {
+      "path": "tests/sandbox/test_e2b_integration.py",
+      "type": "file",
+      "size_bytes": 3075
+    },
+    {
+      "path": "tests/sandbox/test_event_loop_pin.py",
+      "type": "file",
+      "size_bytes": 1358
+    },
+    {
+      "path": "tests/sandbox/test_gateway.py",
+      "type": "file",
+      "size_bytes": 19943
+    },
+    {
+      "path": "tests/sandbox/test_git_identity_overlap.py",
+      "type": "file",
+      "size_bytes": 3898
+    },
+    {
+      "path": "tests/sandbox/test_langsmith_sandbox_config.py",
+      "type": "file",
+      "size_bytes": 13237
+    },
+    {
+      "path": "tests/sandbox/test_langsmith_sandbox_timeout.py",
+      "type": "file",
+      "size_bytes": 6277
+    },
+    {
+      "path": "tests/sandbox/test_local_integration.py",
+      "type": "file",
+      "size_bytes": 3743
+    },
+    {
+      "path": "tests/sandbox/test_proxy_auth.py",
+      "type": "file",
+      "size_bytes": 31549
+    },
+    {
+      "path": "tests/sandbox/test_reviewer_sandbox_recovery.py",
+      "type": "file",
+      "size_bytes": 9222
+    },
+    {
+      "path": "tests/sandbox/test_sandbox_paths.py",
+      "type": "file",
+      "size_bytes": 3867
+    },
+    {
+      "path": "tests/sandbox/test_sandbox_publish_ordering.py",
+      "type": "file",
+      "size_bytes": 3065
+    },
+    {
+      "path": "tests/sandbox/test_sandbox_recovery.py",
+      "type": "file",
+      "size_bytes": 7129
+    },
+    {
+      "path": "tests/sandbox/test_sandbox_recreation.py",
+      "type": "file",
+      "size_bytes": 3989
+    },
+    {
+      "path": "tests/sandbox/test_sandbox_reset.py",
+      "type": "file",
+      "size_bytes": 5710
+    },
+    {
+      "path": "tests/sandbox/test_sandbox_retry.py",
+      "type": "file",
+      "size_bytes": 2132
+    },
+    {
+      "path": "tests/sandbox/test_sandbox_settings.py",
+      "type": "file",
+      "size_bytes": 3814
+    },
+    {
+      "path": "tests/sandbox/test_sandbox_state.py",
+      "type": "file",
+      "size_bytes": 10633
+    },
+    {
+      "path": "tests/sandbox/test_stale_sandbox_creating.py",
+      "type": "file",
+      "size_bytes": 4623
+    },
+    {
+      "path": "tests/slack/test_manage_code_channel_tool.py",
+      "type": "file",
+      "size_bytes": 3951
+    },
+    {
+      "path": "tests/slack/test_notify_automation_channel_tool.py",
+      "type": "file",
+      "size_bytes": 7029
+    },
+    {
+      "path": "tests/slack/test_slack_add_reaction_tool.py",
+      "type": "file",
+      "size_bytes": 3286
+    },
+    {
+      "path": "tests/slack/test_slack_attach_html_tool.py",
+      "type": "file",
+      "size_bytes": 5118
+    },
+    {
+      "path": "tests/slack/test_slack_code_channels.py",
+      "type": "file",
+      "size_bytes": 9404
+    },
+    {
+      "path": "tests/slack/test_slack_context.py",
+      "type": "file",
+      "size_bytes": 61099
+    },
+    {
+      "path": "tests/slack/test_slack_event_dedupe.py",
+      "type": "file",
+      "size_bytes": 8815
+    },
+    {
+      "path": "tests/slack/test_slack_feedback.py",
+      "type": "file",
+      "size_bytes": 11142
+    },
+    {
+      "path": "tests/slack/test_slack_interactivity.py",
+      "type": "file",
+      "size_bytes": 7765
+    },
+    {
+      "path": "tests/slack/test_slack_message_api.py",
+      "type": "file",
+      "size_bytes": 15320
+    },
+    {
+      "path": "tests/slack/test_slack_start_new_thread_tool.py",
+      "type": "file",
+      "size_bytes": 12852
+    },
+    {
+      "path": "tests/slack/test_slack_stop.py",
+      "type": "file",
+      "size_bytes": 11896
+    },
+    {
+      "path": "tests/slack/test_slack_thinking.py",
+      "type": "file",
+      "size_bytes": 4915
+    },
+    {
+      "path": "tests/slack/test_slack_thread_mapping.py",
+      "type": "file",
+      "size_bytes": 9083
+    },
+    {
+      "path": "tests/slack/test_slack_thread_reply_tool.py",
+      "type": "file",
+      "size_bytes": 12929
+    },
+    {
+      "path": "tests/slack/test_slack_untagged_flag.py",
+      "type": "file",
+      "size_bytes": 12599
+    },
+    {
+      "path": "tests/slack/test_slack_warning_logging.py",
+      "type": "file",
+      "size_bytes": 2133
+    },
+    {
+      "path": "tests/slack/test_slack_webhook_errors.py",
+      "type": "file",
+      "size_bytes": 18221
+    },
+    {
+      "path": "tests/tools/test_automations.py",
+      "type": "file",
+      "size_bytes": 1574
+    },
+    {
+      "path": "tests/tools/test_background_execute.py",
+      "type": "file",
+      "size_bytes": 6878
+    },
+    {
+      "path": "tests/tools/test_corridor_mcp.py",
+      "type": "file",
+      "size_bytes": 7044
+    },
+    {
+      "path": "tests/tools/test_create_sandbox_file_download_url.py",
+      "type": "file",
+      "size_bytes": 4773
+    },
+    {
+      "path": "tests/tools/test_create_sandbox_service_url.py",
+      "type": "file",
+      "size_bytes": 3393
+    },
+    {
+      "path": "tests/tools/test_currents_tools.py",
+      "type": "file",
+      "size_bytes": 5003
+    },
+    {
+      "path": "tests/tools/test_http_security.py",
+      "type": "file",
+      "size_bytes": 17895
+    },
+    {
+      "path": "tests/tools/test_linear_search_issues.py",
+      "type": "file",
+      "size_bytes": 5895
+    },
+    {
+      "path": "tests/tools/test_manage_baby_sit.py",
+      "type": "file",
+      "size_bytes": 2344
+    },
+    {
+      "path": "tests/tools/test_observability_tools.py",
+      "type": "file",
+      "size_bytes": 15634
+    },
+    {
+      "path": "tests/tools/test_output_iframe.py",
+      "type": "file",
+      "size_bytes": 5459
+    },
+    {
+      "path": "tests/tools/test_recreate_sandbox_tool.py",
+      "type": "file",
+      "size_bytes": 1585
+    },
+    {
+      "path": "tests/tools/test_sandbox_reset_tool.py",
+      "type": "file",
+      "size_bytes": 2331
+    },
+    {
+      "path": "tests/tools/test_schedule_thread_wakeup.py",
+      "type": "file",
+      "size_bytes": 18934
+    },
+    {
+      "path": "tests/tools/test_stagehand_browser.py",
+      "type": "file",
+      "size_bytes": 1840
+    },
+    {
+      "path": "tests/tools/test_threads.py",
+      "type": "file",
+      "size_bytes": 18915
+    },
+    {
+      "path": "tests/utils/test_html_artifact.py",
+      "type": "file",
+      "size_bytes": 3265
+    },
+    {
+      "path": "tests/utils/test_startup_trace.py",
+      "type": "file",
+      "size_bytes": 5023
+    },
+    {
+      "path": "tests/utils/test_thread_participants.py",
+      "type": "file",
+      "size_bytes": 5356
+    },
+    {
+      "path": "tests/utils/test_url_safety.py",
+      "type": "file",
+      "size_bytes": 1086
+    },
+    {
+      "path": "tests/webhooks/test_completion_webhook.py",
+      "type": "file",
+      "size_bytes": 16310
+    },
+    {
+      "path": "tests/webhooks/test_linear_trace_comment.py",
+      "type": "file",
+      "size_bytes": 1191
+    },
+    {
+      "path": "tests/webhooks/test_linear_webhook_author.py",
+      "type": "file",
+      "size_bytes": 6209
+    },
+    {
+      "path": "ui/.cta.json",
+      "type": "file",
+      "size_bytes": 273
+    },
+    {
+      "path": "ui/.gitignore",
+      "type": "file",
+      "size_bytes": 159
+    },
+    {
+      "path": "ui/AGENTS.md",
+      "type": "file",
+      "size_bytes": 940
+    },
+    {
+      "path": "ui/assets",
+      "type": "directory"
+    },
+    {
+      "path": "ui/components.json",
+      "type": "file",
+      "size_bytes": 515
+    },
+    {
+      "path": "ui/Dockerfile",
+      "type": "file",
+      "size_bytes": 716
+    },
+    {
+      "path": "ui/native",
+      "type": "directory"
+    },
+    {
+      "path": "ui/package.json",
+      "type": "file",
+      "size_bytes": 2288
+    },
+    {
+      "path": "ui/public",
+      "type": "directory"
+    },
+    {
+      "path": "ui/README.md",
+      "type": "file",
+      "size_bytes": 457
+    },
+    {
+      "path": "ui/scripts",
+      "type": "directory"
+    },
+    {
+      "path": "ui/server",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src",
+      "type": "directory"
+    },
+    {
+      "path": "ui/tsconfig.json",
+      "type": "file",
+      "size_bytes": 804
+    },
+    {
+      "path": "ui/vercel.json",
+      "type": "file",
+      "size_bytes": 275
+    },
+    {
+      "path": "ui/vite.config.ts",
+      "type": "file",
+      "size_bytes": 7915
+    },
+    {
+      "path": "ui/vitest.config.ts",
+      "type": "file",
+      "size_bytes": 1186
+    },
+    {
+      "path": "ui/vitest.setup.ts",
+      "type": "file",
+      "size_bytes": 644
+    },
+    {
+      "path": "ui/assets/ic_launcher_round.png",
+      "type": "file",
+      "size_bytes": 22317
+    },
+    {
+      "path": "ui/assets/LangChain_Symbol_LightBlue.png",
+      "type": "file",
+      "size_bytes": 20784
+    },
+    {
+      "path": "ui/assets/playstore-icon.png",
+      "type": "file",
+      "size_bytes": 74142
+    },
+    {
+      "path": "ui/native/libghostty-vt",
+      "type": "directory"
+    },
+    {
+      "path": "ui/native/libghostty-vt/include",
+      "type": "directory"
+    },
+    {
+      "path": "ui/native/libghostty-vt/LICENSE",
+      "type": "file",
+      "size_bytes": 1097
+    },
+    {
+      "path": "ui/native/libghostty-vt/VERSION",
+      "type": "file",
+      "size_bytes": 41
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty",
+      "type": "directory"
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt",
+      "type": "directory"
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt.h",
+      "type": "file",
+      "size_bytes": 5826
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/allocator.h",
+      "type": "file",
+      "size_bytes": 10622
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/build_info.h",
+      "type": "file",
+      "size_bytes": 3354
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/color.h",
+      "type": "file",
+      "size_bytes": 2557
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/device.h",
+      "type": "file",
+      "size_bytes": 4648
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/focus.h",
+      "type": "file",
+      "size_bytes": 2044
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/formatter.h",
+      "type": "file",
+      "size_bytes": 6365
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/grid_ref.h",
+      "type": "file",
+      "size_bytes": 8022
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/grid_ref_tracked.h",
+      "type": "file",
+      "size_bytes": 4766
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/key",
+      "type": "directory"
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/key.h",
+      "type": "file",
+      "size_bytes": 2297
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/kitty_graphics.h",
+      "type": "file",
+      "size_bytes": 26304
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/modes.h",
+      "type": "file",
+      "size_bytes": 8166
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/mouse",
+      "type": "directory"
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/mouse.h",
+      "type": "file",
+      "size_bytes": 2223
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/osc.h",
+      "type": "file",
+      "size_bytes": 7506
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/paste.h",
+      "type": "file",
+      "size_bytes": 3006
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/point.h",
+      "type": "file",
+      "size_bytes": 1698
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/render.h",
+      "type": "file",
+      "size_bytes": 26366
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/screen.h",
+      "type": "file",
+      "size_bytes": 10620
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/selection.h",
+      "type": "file",
+      "size_bytes": 42591
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/sgr.h",
+      "type": "file",
+      "size_bytes": 11178
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/size_report.h",
+      "type": "file",
+      "size_bytes": 2994
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/style.h",
+      "type": "file",
+      "size_bytes": 2987
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/sys.h",
+      "type": "file",
+      "size_bytes": 6591
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/terminal.h",
+      "type": "file",
+      "size_bytes": 46138
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/types.h",
+      "type": "file",
+      "size_bytes": 9903
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/wasm.h",
+      "type": "file",
+      "size_bytes": 4765
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/key/encoder.h",
+      "type": "file",
+      "size_bytes": 9149
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/key/event.h",
+      "type": "file",
+      "size_bytes": 13417
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/mouse/encoder.h",
+      "type": "file",
+      "size_bytes": 6226
+    },
+    {
+      "path": "ui/native/libghostty-vt/include/ghostty/vt/mouse/event.h",
+      "type": "file",
+      "size_bytes": 4923
+    },
+    {
+      "path": "ui/public/apple-touch-icon.png",
+      "type": "file",
+      "size_bytes": 14829
+    },
+    {
+      "path": "ui/public/favicon.png",
+      "type": "file",
+      "size_bytes": 22317
+    },
+    {
+      "path": "ui/public/gh-open-in-open-swe-dark.svg",
+      "type": "file",
+      "size_bytes": 1292
+    },
+    {
+      "path": "ui/public/gh-open-in-open-swe-light.svg",
+      "type": "file",
+      "size_bytes": 1292
+    },
+    {
+      "path": "ui/public/logo-mark.png",
+      "type": "file",
+      "size_bytes": 20784
+    },
+    {
+      "path": "ui/public/logo512.png",
+      "type": "file",
+      "size_bytes": 74142
+    },
+    {
+      "path": "ui/public/manifest.webmanifest",
+      "type": "file",
+      "size_bytes": 505
+    },
+    {
+      "path": "ui/public/robots.txt",
+      "type": "file",
+      "size_bytes": 67
+    },
+    {
+      "path": "ui/public/sw.js",
+      "type": "file",
+      "size_bytes": 731
+    },
+    {
+      "path": "ui/scripts/build-libghostty-wasm.sh",
+      "type": "file",
+      "size_bytes": 3961
+    },
+    {
+      "path": "ui/scripts/ghostty-write-pty.zig",
+      "type": "file",
+      "size_bytes": 224
+    },
+    {
+      "path": "ui/server/backend-proxy.ts",
+      "type": "file",
+      "size_bytes": 935
+    },
+    {
+      "path": "ui/src/client.tsx",
+      "type": "file",
+      "size_bytes": 322
+    },
+    {
+      "path": "ui/src/components",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/desktop.d.ts",
+      "type": "file",
+      "size_bytes": 6172
+    },
+    {
+      "path": "ui/src/features",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/lib",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/logo.svg",
+      "type": "file",
+      "size_bytes": 19290
+    },
+    {
+      "path": "ui/src/router.tsx",
+      "type": "file",
+      "size_bytes": 695
+    },
+    {
+      "path": "ui/src/routes",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/routeTree.gen.ts",
+      "type": "file",
+      "size_bytes": 22437
+    },
+    {
+      "path": "ui/src/styles",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/styles.css",
+      "type": "file",
+      "size_bytes": 9029
+    },
+    {
+      "path": "ui/src/components/AgentInstructionsPanel.tsx",
+      "type": "file",
+      "size_bytes": 9374
+    },
+    {
+      "path": "ui/src/components/AppCommandPalette.test.tsx",
+      "type": "file",
+      "size_bytes": 3091
+    },
+    {
+      "path": "ui/src/components/AppCommandPalette.tsx",
+      "type": "file",
+      "size_bytes": 11774
+    },
+    {
+      "path": "ui/src/components/AppShell.tsx",
+      "type": "file",
+      "size_bytes": 4872
+    },
+    {
+      "path": "ui/src/components/AppShortcutReference.tsx",
+      "type": "file",
+      "size_bytes": 3489
+    },
+    {
+      "path": "ui/src/components/AppSidebar.tsx",
+      "type": "file",
+      "size_bytes": 3552
+    },
+    {
+      "path": "ui/src/components/InstructionsEditor.tsx",
+      "type": "file",
+      "size_bytes": 1339
+    },
+    {
+      "path": "ui/src/components/ReviewStylesPanel.tsx",
+      "type": "file",
+      "size_bytes": 12846
+    },
+    {
+      "path": "ui/src/components/SandboxSettingsPanel.tsx",
+      "type": "file",
+      "size_bytes": 3000
+    },
+    {
+      "path": "ui/src/components/sidebar-layout.tsx",
+      "type": "file",
+      "size_bytes": 6947
+    },
+    {
+      "path": "ui/src/components/SidebarUserMenu.test.tsx",
+      "type": "file",
+      "size_bytes": 3357
+    },
+    {
+      "path": "ui/src/components/SidebarUserMenu.tsx",
+      "type": "file",
+      "size_bytes": 6596
+    },
+    {
+      "path": "ui/src/components/ui",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/components/ui/alert.tsx",
+      "type": "file",
+      "size_bytes": 4341
+    },
+    {
+      "path": "ui/src/components/ui/avatar.tsx",
+      "type": "file",
+      "size_bytes": 3046
+    },
+    {
+      "path": "ui/src/components/ui/badge.tsx",
+      "type": "file",
+      "size_bytes": 2007
+    },
+    {
+      "path": "ui/src/components/ui/button.tsx",
+      "type": "file",
+      "size_bytes": 3378
+    },
+    {
+      "path": "ui/src/components/ui/card.tsx",
+      "type": "file",
+      "size_bytes": 2544
+    },
+    {
+      "path": "ui/src/components/ui/combobox.tsx",
+      "type": "file",
+      "size_bytes": 9155
+    },
+    {
+      "path": "ui/src/components/ui/input-group.tsx",
+      "type": "file",
+      "size_bytes": 5293
+    },
+    {
+      "path": "ui/src/components/ui/input.tsx",
+      "type": "file",
+      "size_bytes": 1004
+    },
+    {
+      "path": "ui/src/components/ui/kbd.tsx",
+      "type": "file",
+      "size_bytes": 717
+    },
+    {
+      "path": "ui/src/components/ui/label.tsx",
+      "type": "file",
+      "size_bytes": 512
+    },
+    {
+      "path": "ui/src/components/ui/menu.tsx",
+      "type": "file",
+      "size_bytes": 7621
+    },
+    {
+      "path": "ui/src/components/ui/popover.tsx",
+      "type": "file",
+      "size_bytes": 2721
+    },
+    {
+      "path": "ui/src/components/ui/scroll-area.tsx",
+      "type": "file",
+      "size_bytes": 3752
+    },
+    {
+      "path": "ui/src/components/ui/select.tsx",
+      "type": "file",
+      "size_bytes": 6650
+    },
+    {
+      "path": "ui/src/components/ui/separator.tsx",
+      "type": "file",
+      "size_bytes": 531
+    },
+    {
+      "path": "ui/src/components/ui/sheet.tsx",
+      "type": "file",
+      "size_bytes": 6013
+    },
+    {
+      "path": "ui/src/components/ui/skeleton.tsx",
+      "type": "file",
+      "size_bytes": 275
+    },
+    {
+      "path": "ui/src/components/ui/switch.tsx",
+      "type": "file",
+      "size_bytes": 1111
+    },
+    {
+      "path": "ui/src/components/ui/textarea.tsx",
+      "type": "file",
+      "size_bytes": 808
+    },
+    {
+      "path": "ui/src/components/ui/tooltip.tsx",
+      "type": "file",
+      "size_bytes": 1897
+    },
+    {
+      "path": "ui/src/features/agents",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/automations",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/reviews",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/settings",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/agents/components",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/agents/lib",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/agents/terminal",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/agents/utils",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/agents/components/AgentGitPanel.tsx",
+      "type": "file",
+      "size_bytes": 6291
+    },
+    {
+      "path": "ui/src/features/agents/components/AgentPromptBar.tsx",
+      "type": "file",
+      "size_bytes": 215
+    },
+    {
+      "path": "ui/src/features/agents/components/AgentRunCard.tsx",
+      "type": "file",
+      "size_bytes": 4047
+    },
+    {
+      "path": "ui/src/features/agents/components/AgentsHome.tsx",
+      "type": "file",
+      "size_bytes": 14182
+    },
+    {
+      "path": "ui/src/features/agents/components/AgentsSidebar.tsx",
+      "type": "file",
+      "size_bytes": 43160
+    },
+    {
+      "path": "ui/src/features/agents/components/AgentsThreadsPage.tsx",
+      "type": "file",
+      "size_bytes": 21251
+    },
+    {
+      "path": "ui/src/features/agents/components/AgentThreadPage.test.tsx",
+      "type": "file",
+      "size_bytes": 1564
+    },
+    {
+      "path": "ui/src/features/agents/components/AgentThreadPage.tsx",
+      "type": "file",
+      "size_bytes": 1413
+    },
+    {
+      "path": "ui/src/features/agents/components/AgentThreadView.tsx",
+      "type": "file",
+      "size_bytes": 16171
+    },
+    {
+      "path": "ui/src/features/agents/components/ChangesPanel.test.tsx",
+      "type": "file",
+      "size_bytes": 903
+    },
+    {
+      "path": "ui/src/features/agents/components/ChangesPanel.tsx",
+      "type": "file",
+      "size_bytes": 6811
+    },
+    {
+      "path": "ui/src/features/agents/components/chat",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/agents/components/composer",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/agents/components/DesktopThreadSourceToggle.test.tsx",
+      "type": "file",
+      "size_bytes": 1081
+    },
+    {
+      "path": "ui/src/features/agents/components/DesktopThreadSourceToggle.tsx",
+      "type": "file",
+      "size_bytes": 3139
+    },
+    {
+      "path": "ui/src/features/agents/components/DiffFilesView.test.ts",
+      "type": "file",
+      "size_bytes": 718
+    },
+    {
+      "path": "ui/src/features/agents/components/DiffFilesView.tsx",
+      "type": "file",
+      "size_bytes": 13594
+    },
+    {
+      "path": "ui/src/features/agents/components/DiffWrapToggle.test.tsx",
+      "type": "file",
+      "size_bytes": 1116
+    },
+    {
+      "path": "ui/src/features/agents/components/DiffWrapToggle.tsx",
+      "type": "file",
+      "size_bytes": 723
+    },
+    {
+      "path": "ui/src/features/agents/components/InlinePlanArtifact.tsx",
+      "type": "file",
+      "size_bytes": 2042
+    },
+    {
+      "path": "ui/src/features/agents/components/LocalAgentThreadView.tsx",
+      "type": "file",
+      "size_bytes": 17336
+    },
+    {
+      "path": "ui/src/features/agents/components/messages",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/agents/components/ModelPicker.test.tsx",
+      "type": "file",
+      "size_bytes": 5992
+    },
+    {
+      "path": "ui/src/features/agents/components/ModelPicker.tsx",
+      "type": "file",
+      "size_bytes": 14554
+    },
+    {
+      "path": "ui/src/features/agents/components/NewAgentTerminalPanel.tsx",
+      "type": "file",
+      "size_bytes": 1651
+    },
+    {
+      "path": "ui/src/features/agents/components/OnboardingDialog.tsx",
+      "type": "file",
+      "size_bytes": 7988
+    },
+    {
+      "path": "ui/src/features/agents/components/OptimisticThreadHydrationRecovery.test.tsx",
+      "type": "file",
+      "size_bytes": 2300
+    },
+    {
+      "path": "ui/src/features/agents/components/OptimisticThreadHydrationRecovery.tsx",
+      "type": "file",
+      "size_bytes": 1138
+    },
+    {
+      "path": "ui/src/features/agents/components/panel",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/agents/components/PlanArtifactFrame.test.tsx",
+      "type": "file",
+      "size_bytes": 1759
+    },
+    {
+      "path": "ui/src/features/agents/components/PlanArtifactFrame.tsx",
+      "type": "file",
+      "size_bytes": 12782
+    },
+    {
+      "path": "ui/src/features/agents/components/PlanReview.test.tsx",
+      "type": "file",
+      "size_bytes": 4980
+    },
+    {
+      "path": "ui/src/features/agents/components/PlanReview.tsx",
+      "type": "file",
+      "size_bytes": 14316
+    },
+    {
+      "path": "ui/src/features/agents/components/PlanView.tsx",
+      "type": "file",
+      "size_bytes": 3467
+    },
+    {
+      "path": "ui/src/features/agents/components/RecentAgentThreads.test.tsx",
+      "type": "file",
+      "size_bytes": 1541
+    },
+    {
+      "path": "ui/src/features/agents/components/RecentAgentThreads.tsx",
+      "type": "file",
+      "size_bytes": 1474
+    },
+    {
+      "path": "ui/src/features/agents/components/SandboxedHtmlFrame.tsx",
+      "type": "file",
+      "size_bytes": 932
+    },
+    {
+      "path": "ui/src/features/agents/components/SidebarFilterMenu.tsx",
+      "type": "file",
+      "size_bytes": 11003
+    },
+    {
+      "path": "ui/src/features/agents/components/SidebarProjectSelector.tsx",
+      "type": "file",
+      "size_bytes": 3588
+    },
+    {
+      "path": "ui/src/features/agents/components/SkillBadge.tsx",
+      "type": "file",
+      "size_bytes": 672
+    },
+    {
+      "path": "ui/src/features/agents/components/SkillsPage.tsx",
+      "type": "file",
+      "size_bytes": 9173
+    },
+    {
+      "path": "ui/src/features/agents/components/subagents",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/agents/components/TerminalPanel.tsx",
+      "type": "file",
+      "size_bytes": 12091
+    },
+    {
+      "path": "ui/src/features/agents/components/ThreadPullRequests.tsx",
+      "type": "file",
+      "size_bytes": 15769
+    },
+    {
+      "path": "ui/src/features/agents/components/WorkflowApprovalCard.tsx",
+      "type": "file",
+      "size_bytes": 6041
+    },
+    {
+      "path": "ui/src/features/agents/components/z-index.ts",
+      "type": "file",
+      "size_bytes": 87
+    },
+    {
+      "path": "ui/src/features/agents/components/chat/CodeBlock.tsx",
+      "type": "file",
+      "size_bytes": 4307
+    },
+    {
+      "path": "ui/src/features/agents/components/chat/DiffView.tsx",
+      "type": "file",
+      "size_bytes": 1906
+    },
+    {
+      "path": "ui/src/features/agents/components/chat/Logo.tsx",
+      "type": "file",
+      "size_bytes": 1914
+    },
+    {
+      "path": "ui/src/features/agents/components/chat/Markdown.tsx",
+      "type": "file",
+      "size_bytes": 5861
+    },
+    {
+      "path": "ui/src/features/agents/components/chat/OutputIframe.test.tsx",
+      "type": "file",
+      "size_bytes": 2172
+    },
+    {
+      "path": "ui/src/features/agents/components/chat/OutputIframe.tsx",
+      "type": "file",
+      "size_bytes": 2512
+    },
+    {
+      "path": "ui/src/features/agents/components/chat/ReplyCard.tsx",
+      "type": "file",
+      "size_bytes": 4590
+    },
+    {
+      "path": "ui/src/features/agents/components/chat/ToolExecution.test.ts",
+      "type": "file",
+      "size_bytes": 1816
+    },
+    {
+      "path": "ui/src/features/agents/components/chat/ToolExecution.tsx",
+      "type": "file",
+      "size_bytes": 7213
+    },
+    {
+      "path": "ui/src/features/agents/components/chat/toolExecutionDisplay.ts",
+      "type": "file",
+      "size_bytes": 4390
+    },
+    {
+      "path": "ui/src/features/agents/components/composer/ChatComposer.test.tsx",
+      "type": "file",
+      "size_bytes": 8203
+    },
+    {
+      "path": "ui/src/features/agents/components/composer/ChatComposer.tsx",
+      "type": "file",
+      "size_bytes": 32208
+    },
+    {
+      "path": "ui/src/features/agents/components/composer/ComposerCommandMenu.tsx",
+      "type": "file",
+      "size_bytes": 3709
+    },
+    {
+      "path": "ui/src/features/agents/components/composer/ComposerControl.tsx",
+      "type": "file",
+      "size_bytes": 1132
+    },
+    {
+      "path": "ui/src/features/agents/components/composer/composerMentions.ts",
+      "type": "file",
+      "size_bytes": 4608
+    },
+    {
+      "path": "ui/src/features/agents/components/composer/ComposerPrimaryActions.tsx",
+      "type": "file",
+      "size_bytes": 7389
+    },
+    {
+      "path": "ui/src/features/agents/components/composer/ComposerPromptEditor.test.tsx",
+      "type": "file",
+      "size_bytes": 3788
+    },
+    {
+      "path": "ui/src/features/agents/components/composer/ComposerPromptEditor.tsx",
+      "type": "file",
+      "size_bytes": 19390
+    },
+    {
+      "path": "ui/src/features/agents/components/composer/composerTrigger.test.ts",
+      "type": "file",
+      "size_bytes": 3574
+    },
+    {
+      "path": "ui/src/features/agents/components/composer/composerTrigger.ts",
+      "type": "file",
+      "size_bytes": 3509
+    },
+    {
+      "path": "ui/src/features/agents/components/composer/ContextWindowMeter.test.tsx",
+      "type": "file",
+      "size_bytes": 1739
+    },
+    {
+      "path": "ui/src/features/agents/components/composer/ContextWindowMeter.tsx",
+      "type": "file",
+      "size_bytes": 5403
+    },
+    {
+      "path": "ui/src/features/agents/components/composer/EnvironmentSelector.tsx",
+      "type": "file",
+      "size_bytes": 3244
+    },
+    {
+      "path": "ui/src/features/agents/components/composer/RunTargetSelector.tsx",
+      "type": "file",
+      "size_bytes": 5751
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/ChunkRenderer.tsx",
+      "type": "file",
+      "size_bytes": 1602
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/index.ts",
+      "type": "file",
+      "size_bytes": 132
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/Messages.test.tsx",
+      "type": "file",
+      "size_bytes": 462
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/Messages.tsx",
+      "type": "file",
+      "size_bytes": 11015
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/MessageTimestamp.tsx",
+      "type": "file",
+      "size_bytes": 1925
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/ReasoningBlock.tsx",
+      "type": "file",
+      "size_bytes": 2435
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/renderItems.test.ts",
+      "type": "file",
+      "size_bytes": 4236
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/renderItems.ts",
+      "type": "file",
+      "size_bytes": 8315
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/SlackMrkdwn.test.tsx",
+      "type": "file",
+      "size_bytes": 2029
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/SlackMrkdwn.tsx",
+      "type": "file",
+      "size_bytes": 5441
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/ThinkingSpinner.test.tsx",
+      "type": "file",
+      "size_bytes": 1205
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/ThinkingSpinner.tsx",
+      "type": "file",
+      "size_bytes": 488
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/timeline",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/types.ts",
+      "type": "file",
+      "size_bytes": 1584
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/UserMessage.tsx",
+      "type": "file",
+      "size_bytes": 5325
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/timeline/AgentTurn.tsx",
+      "type": "file",
+      "size_bytes": 9444
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/timeline/entryBodies.tsx",
+      "type": "file",
+      "size_bytes": 1087
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/timeline/foldRows.tsx",
+      "type": "file",
+      "size_bytes": 2287
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/timeline/MessageCopyButton.tsx",
+      "type": "file",
+      "size_bytes": 1583
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/timeline/ToolResultBody.test.tsx",
+      "type": "file",
+      "size_bytes": 884
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/timeline/ToolResultBody.tsx",
+      "type": "file",
+      "size_bytes": 567
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/timeline/toolResultJson.test.ts",
+      "type": "file",
+      "size_bytes": 1006
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/timeline/toolResultJson.ts",
+      "type": "file",
+      "size_bytes": 380
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/timeline/workEntry.test.ts",
+      "type": "file",
+      "size_bytes": 5190
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/timeline/workEntry.ts",
+      "type": "file",
+      "size_bytes": 7000
+    },
+    {
+      "path": "ui/src/features/agents/components/messages/timeline/WorkEntryRow.tsx",
+      "type": "file",
+      "size_bytes": 8290
+    },
+    {
+      "path": "ui/src/features/agents/components/panel/AgentRightPanel.tsx",
+      "type": "file",
+      "size_bytes": 10886
+    },
+    {
+      "path": "ui/src/features/agents/components/panel/rightPanelLayout.ts",
+      "type": "file",
+      "size_bytes": 221
+    },
+    {
+      "path": "ui/src/features/agents/components/panel/RightPanelResizeHandle.tsx",
+      "type": "file",
+      "size_bytes": 1050
+    },
+    {
+      "path": "ui/src/features/agents/components/panel/RightPanelSheet.tsx",
+      "type": "file",
+      "size_bytes": 644
+    },
+    {
+      "path": "ui/src/features/agents/components/panel/RightPanelShell.tsx",
+      "type": "file",
+      "size_bytes": 5549
+    },
+    {
+      "path": "ui/src/features/agents/components/panel/RightPanelTabs.test.ts",
+      "type": "file",
+      "size_bytes": 1564
+    },
+    {
+      "path": "ui/src/features/agents/components/panel/RightPanelTabs.tsx",
+      "type": "file",
+      "size_bytes": 22092
+    },
+    {
+      "path": "ui/src/features/agents/components/subagents/index.ts",
+      "type": "file",
+      "size_bytes": 148
+    },
+    {
+      "path": "ui/src/features/agents/components/subagents/SubagentActivity.tsx",
+      "type": "file",
+      "size_bytes": 2092
+    },
+    {
+      "path": "ui/src/features/agents/components/subagents/SubagentCard.tsx",
+      "type": "file",
+      "size_bytes": 2089
+    },
+    {
+      "path": "ui/src/features/agents/components/subagents/SubagentGroup.tsx",
+      "type": "file",
+      "size_bytes": 882
+    },
+    {
+      "path": "ui/src/features/agents/lib/AgentThreadStreamProvider.test.tsx",
+      "type": "file",
+      "size_bytes": 2694
+    },
+    {
+      "path": "ui/src/features/agents/lib/AgentThreadStreamProvider.tsx",
+      "type": "file",
+      "size_bytes": 3805
+    },
+    {
+      "path": "ui/src/features/agents/lib/api.ts",
+      "type": "file",
+      "size_bytes": 12170
+    },
+    {
+      "path": "ui/src/features/agents/lib/apiWarmup.test.ts",
+      "type": "file",
+      "size_bytes": 5207
+    },
+    {
+      "path": "ui/src/features/agents/lib/apiWarmup.ts",
+      "type": "file",
+      "size_bytes": 3914
+    },
+    {
+      "path": "ui/src/features/agents/lib/artifactShell.ts",
+      "type": "file",
+      "size_bytes": 1203
+    },
+    {
+      "path": "ui/src/features/agents/lib/contextUsage.test.ts",
+      "type": "file",
+      "size_bytes": 1500
+    },
+    {
+      "path": "ui/src/features/agents/lib/contextUsage.ts",
+      "type": "file",
+      "size_bytes": 1512
+    },
+    {
+      "path": "ui/src/features/agents/lib/desktopLocal.test.ts",
+      "type": "file",
+      "size_bytes": 1526
+    },
+    {
+      "path": "ui/src/features/agents/lib/desktopLocal.ts",
+      "type": "file",
+      "size_bytes": 4514
+    },
+    {
+      "path": "ui/src/features/agents/lib/desktopProjects.ts",
+      "type": "file",
+      "size_bytes": 1069
+    },
+    {
+      "path": "ui/src/features/agents/lib/desktopThreadSource.test.tsx",
+      "type": "file",
+      "size_bytes": 1124
+    },
+    {
+      "path": "ui/src/features/agents/lib/desktopThreadSource.ts",
+      "type": "file",
+      "size_bytes": 1693
+    },
+    {
+      "path": "ui/src/features/agents/lib/diffPanelStore.test.ts",
+      "type": "file",
+      "size_bytes": 3167
+    },
+    {
+      "path": "ui/src/features/agents/lib/diffPanelStore.ts",
+      "type": "file",
+      "size_bytes": 4758
+    },
+    {
+      "path": "ui/src/features/agents/lib/gitPanelPreferences.test.ts",
+      "type": "file",
+      "size_bytes": 689
+    },
+    {
+      "path": "ui/src/features/agents/lib/gitPanelPreferences.ts",
+      "type": "file",
+      "size_bytes": 729
+    },
+    {
+      "path": "ui/src/features/agents/lib/messageTimestamps.ts",
+      "type": "file",
+      "size_bytes": 2211
+    },
+    {
+      "path": "ui/src/features/agents/lib/provider",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/agents/lib/queries.test.tsx",
+      "type": "file",
+      "size_bytes": 15483
+    },
+    {
+      "path": "ui/src/features/agents/lib/queries.ts",
+      "type": "file",
+      "size_bytes": 29561
+    },
+    {
+      "path": "ui/src/features/agents/lib/queuedMessages.test.ts",
+      "type": "file",
+      "size_bytes": 903
+    },
+    {
+      "path": "ui/src/features/agents/lib/queuedMessages.ts",
+      "type": "file",
+      "size_bytes": 1177
+    },
+    {
+      "path": "ui/src/features/agents/lib/rightPanelStore.test.ts",
+      "type": "file",
+      "size_bytes": 5181
+    },
+    {
+      "path": "ui/src/features/agents/lib/rightPanelStore.ts",
+      "type": "file",
+      "size_bytes": 20864
+    },
+    {
+      "path": "ui/src/features/agents/lib/sidebarFilter.test.ts",
+      "type": "file",
+      "size_bytes": 9683
+    },
+    {
+      "path": "ui/src/features/agents/lib/sidebarFilter.ts",
+      "type": "file",
+      "size_bytes": 8517
+    },
+    {
+      "path": "ui/src/features/agents/lib/sidebarPrefs.ts",
+      "type": "file",
+      "size_bytes": 3999
+    },
+    {
+      "path": "ui/src/features/agents/lib/streamMessagesToUi.test.ts",
+      "type": "file",
+      "size_bytes": 7545
+    },
+    {
+      "path": "ui/src/features/agents/lib/streamMessagesToUi.ts",
+      "type": "file",
+      "size_bytes": 15488
+    },
+    {
+      "path": "ui/src/features/agents/lib/structuredInputMessages.test.ts",
+      "type": "file",
+      "size_bytes": 5307
+    },
+    {
+      "path": "ui/src/features/agents/lib/structuredInputMessages.ts",
+      "type": "file",
+      "size_bytes": 6460
+    },
+    {
+      "path": "ui/src/features/agents/lib/terminalGroups.ts",
+      "type": "file",
+      "size_bytes": 5732
+    },
+    {
+      "path": "ui/src/features/agents/lib/terminalSession.test.ts",
+      "type": "file",
+      "size_bytes": 3529
+    },
+    {
+      "path": "ui/src/features/agents/lib/terminalSession.ts",
+      "type": "file",
+      "size_bytes": 15338
+    },
+    {
+      "path": "ui/src/features/agents/lib/terminalState.test.ts",
+      "type": "file",
+      "size_bytes": 1998
+    },
+    {
+      "path": "ui/src/features/agents/lib/terminalState.ts",
+      "type": "file",
+      "size_bytes": 8096
+    },
+    {
+      "path": "ui/src/features/agents/lib/terminalTabTitle.ts",
+      "type": "file",
+      "size_bytes": 555
+    },
+    {
+      "path": "ui/src/features/agents/lib/threadViews.test.ts",
+      "type": "file",
+      "size_bytes": 3509
+    },
+    {
+      "path": "ui/src/features/agents/lib/threadViews.ts",
+      "type": "file",
+      "size_bytes": 5321
+    },
+    {
+      "path": "ui/src/features/agents/lib/toolNames.ts",
+      "type": "file",
+      "size_bytes": 296
+    },
+    {
+      "path": "ui/src/features/agents/lib/types.ts",
+      "type": "file",
+      "size_bytes": 8889
+    },
+    {
+      "path": "ui/src/features/agents/lib/useRunCompletionNotifier.ts",
+      "type": "file",
+      "size_bytes": 1466
+    },
+    {
+      "path": "ui/src/features/agents/lib/provider/useIsInAgentThreadStream.tsx",
+      "type": "file",
+      "size_bytes": 1217
+    },
+    {
+      "path": "ui/src/features/agents/lib/provider/useLiveMarkdownMessageId.ts",
+      "type": "file",
+      "size_bytes": 1969
+    },
+    {
+      "path": "ui/src/features/agents/lib/provider/useModelOptions.ts",
+      "type": "file",
+      "size_bytes": 2970
+    },
+    {
+      "path": "ui/src/features/agents/lib/provider/useSubmitAgentMessage.test.tsx",
+      "type": "file",
+      "size_bytes": 4012
+    },
+    {
+      "path": "ui/src/features/agents/lib/provider/useSubmitAgentMessage.ts",
+      "type": "file",
+      "size_bytes": 5416
+    },
+    {
+      "path": "ui/src/features/agents/terminal/fontUtils.ts",
+      "type": "file",
+      "size_bytes": 878
+    },
+    {
+      "path": "ui/src/features/agents/terminal/ghostty",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/agents/terminal/GhosttyTerminal.tsx",
+      "type": "file",
+      "size_bytes": 2133
+    },
+    {
+      "path": "ui/src/features/agents/terminal/terminalLinks.ts",
+      "type": "file",
+      "size_bytes": 2968
+    },
+    {
+      "path": "ui/src/features/agents/terminal/ghostty/core.ts",
+      "type": "file",
+      "size_bytes": 45553
+    },
+    {
+      "path": "ui/src/features/agents/terminal/ghostty/fonts",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/agents/terminal/ghostty/keyCodes.test.ts",
+      "type": "file",
+      "size_bytes": 2233
+    },
+    {
+      "path": "ui/src/features/agents/terminal/ghostty/keyCodes.ts",
+      "type": "file",
+      "size_bytes": 4955
+    },
+    {
+      "path": "ui/src/features/agents/terminal/ghostty/README.md",
+      "type": "file",
+      "size_bytes": 1229
+    },
+    {
+      "path": "ui/src/features/agents/terminal/ghostty/renderer.test.ts",
+      "type": "file",
+      "size_bytes": 8360
+    },
+    {
+      "path": "ui/src/features/agents/terminal/ghostty/renderer.ts",
+      "type": "file",
+      "size_bytes": 9626
+    },
+    {
+      "path": "ui/src/features/agents/terminal/ghostty/runtime.ts",
+      "type": "file",
+      "size_bytes": 8100
+    },
+    {
+      "path": "ui/src/features/agents/terminal/ghostty/runtimeAbi.test.ts",
+      "type": "file",
+      "size_bytes": 3819
+    },
+    {
+      "path": "ui/src/features/agents/terminal/ghostty/styles.ts",
+      "type": "file",
+      "size_bytes": 716
+    },
+    {
+      "path": "ui/src/features/agents/terminal/ghostty/surface.test.ts",
+      "type": "file",
+      "size_bytes": 2627
+    },
+    {
+      "path": "ui/src/features/agents/terminal/ghostty/surface.ts",
+      "type": "file",
+      "size_bytes": 64033
+    },
+    {
+      "path": "ui/src/features/agents/terminal/ghostty/T3-LICENSE",
+      "type": "file",
+      "size_bytes": 1070
+    },
+    {
+      "path": "ui/src/features/agents/terminal/ghostty/vendor",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/agents/terminal/ghostty/fonts/LICENSE",
+      "type": "file",
+      "size_bytes": 1082
+    },
+    {
+      "path": "ui/src/features/agents/terminal/ghostty/fonts/SymbolsNerdFontMono-Regular.woff2",
+      "type": "file",
+      "size_bytes": 1177576
+    },
+    {
+      "path": "ui/src/features/agents/terminal/ghostty/vendor/ghostty-vt.wasm",
+      "type": "file",
+      "size_bytes": 630932
+    },
+    {
+      "path": "ui/src/features/agents/terminal/ghostty/vendor/ghostty-write-pty.wasm",
+      "type": "file",
+      "size_bytes": 112
+    },
+    {
+      "path": "ui/src/features/agents/utils/diffStats.ts",
+      "type": "file",
+      "size_bytes": 547
+    },
+    {
+      "path": "ui/src/features/agents/utils/diffUtils.test.ts",
+      "type": "file",
+      "size_bytes": 2074
+    },
+    {
+      "path": "ui/src/features/agents/utils/diffUtils.ts",
+      "type": "file",
+      "size_bytes": 8953
+    },
+    {
+      "path": "ui/src/features/automations/components",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/automations/lib",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/automations/components/AutomationEditor.test.tsx",
+      "type": "file",
+      "size_bytes": 2979
+    },
+    {
+      "path": "ui/src/features/automations/components/AutomationEditor.tsx",
+      "type": "file",
+      "size_bytes": 15047
+    },
+    {
+      "path": "ui/src/features/automations/components/AutomationRuns.test.tsx",
+      "type": "file",
+      "size_bytes": 2487
+    },
+    {
+      "path": "ui/src/features/automations/components/AutomationRuns.tsx",
+      "type": "file",
+      "size_bytes": 5061
+    },
+    {
+      "path": "ui/src/features/automations/components/AutomationsList.tsx",
+      "type": "file",
+      "size_bytes": 10415
+    },
+    {
+      "path": "ui/src/features/automations/components/AutomationTemplates.tsx",
+      "type": "file",
+      "size_bytes": 1770
+    },
+    {
+      "path": "ui/src/features/automations/components/ScheduleTriggerPicker.tsx",
+      "type": "file",
+      "size_bytes": 2669
+    },
+    {
+      "path": "ui/src/features/automations/lib/automation-templates.ts",
+      "type": "file",
+      "size_bytes": 4962
+    },
+    {
+      "path": "ui/src/features/automations/lib/cron.ts",
+      "type": "file",
+      "size_bytes": 2321
+    },
+    {
+      "path": "ui/src/features/automations/lib/useUnsavedChangesWarning.test.tsx",
+      "type": "file",
+      "size_bytes": 1994
+    },
+    {
+      "path": "ui/src/features/automations/lib/useUnsavedChangesWarning.ts",
+      "type": "file",
+      "size_bytes": 616
+    },
+    {
+      "path": "ui/src/features/reviews/components",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/reviews/components/PrHeader.tsx",
+      "type": "file",
+      "size_bytes": 3253
+    },
+    {
+      "path": "ui/src/features/reviews/components/ReviewChat.tsx",
+      "type": "file",
+      "size_bytes": 29448
+    },
+    {
+      "path": "ui/src/features/reviews/components/ReviewCommentsMenu.tsx",
+      "type": "file",
+      "size_bytes": 6115
+    },
+    {
+      "path": "ui/src/features/reviews/components/ReviewMainBody.tsx",
+      "type": "file",
+      "size_bytes": 98560
+    },
+    {
+      "path": "ui/src/features/reviews/components/ReviewSidebar.tsx",
+      "type": "file",
+      "size_bytes": 8392
+    },
+    {
+      "path": "ui/src/features/reviews/components/ReviewTab.tsx",
+      "type": "file",
+      "size_bytes": 2233
+    },
+    {
+      "path": "ui/src/features/settings/components",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/features/settings/components/AccountSection.tsx",
+      "type": "file",
+      "size_bytes": 1338
+    },
+    {
+      "path": "ui/src/features/settings/components/ConnectionsSection.tsx",
+      "type": "file",
+      "size_bytes": 7759
+    },
+    {
+      "path": "ui/src/features/settings/components/EnvironmentsSection.test.tsx",
+      "type": "file",
+      "size_bytes": 1959
+    },
+    {
+      "path": "ui/src/features/settings/components/EnvironmentsSection.tsx",
+      "type": "file",
+      "size_bytes": 2003
+    },
+    {
+      "path": "ui/src/features/settings/components/PersonalInstructionsSection.tsx",
+      "type": "file",
+      "size_bytes": 3670
+    },
+    {
+      "path": "ui/src/features/settings/components/PreferencesSection.tsx",
+      "type": "file",
+      "size_bytes": 2555
+    },
+    {
+      "path": "ui/src/features/settings/components/PullRequestsSection.tsx",
+      "type": "file",
+      "size_bytes": 3330
+    },
+    {
+      "path": "ui/src/features/settings/components/RepoSelector.tsx",
+      "type": "file",
+      "size_bytes": 5558
+    },
+    {
+      "path": "ui/src/lib/api-base.test.ts",
+      "type": "file",
+      "size_bytes": 1486
+    },
+    {
+      "path": "ui/src/lib/api-base.ts",
+      "type": "file",
+      "size_bytes": 953
+    },
+    {
+      "path": "ui/src/lib/api.ts",
+      "type": "file",
+      "size_bytes": 25850
+    },
+    {
+      "path": "ui/src/lib/appCommands.test.ts",
+      "type": "file",
+      "size_bytes": 2458
+    },
+    {
+      "path": "ui/src/lib/appCommands.tsx",
+      "type": "file",
+      "size_bytes": 7035
+    },
+    {
+      "path": "ui/src/lib/auth-redirect-core.ts",
+      "type": "file",
+      "size_bytes": 3162
+    },
+    {
+      "path": "ui/src/lib/auth-redirect.test.ts",
+      "type": "file",
+      "size_bytes": 2388
+    },
+    {
+      "path": "ui/src/lib/auth-redirect.tsx",
+      "type": "file",
+      "size_bytes": 338
+    },
+    {
+      "path": "ui/src/lib/dashboard-fetch.ts",
+      "type": "file",
+      "size_bytes": 1040
+    },
+    {
+      "path": "ui/src/lib/datadog.test.ts",
+      "type": "file",
+      "size_bytes": 5611
+    },
+    {
+      "path": "ui/src/lib/datadog.ts",
+      "type": "file",
+      "size_bytes": 6404
+    },
+    {
+      "path": "ui/src/lib/desktop-local-mode.test.ts",
+      "type": "file",
+      "size_bytes": 1338
+    },
+    {
+      "path": "ui/src/lib/desktop-local-mode.ts",
+      "type": "file",
+      "size_bytes": 643
+    },
+    {
+      "path": "ui/src/lib/hotkeys.test.ts",
+      "type": "file",
+      "size_bytes": 3461
+    },
+    {
+      "path": "ui/src/lib/hotkeys.ts",
+      "type": "file",
+      "size_bytes": 5340
+    },
+    {
+      "path": "ui/src/lib/hydration.ts",
+      "type": "file",
+      "size_bytes": 289
+    },
+    {
+      "path": "ui/src/lib/notifications.test.ts",
+      "type": "file",
+      "size_bytes": 1832
+    },
+    {
+      "path": "ui/src/lib/notifications.ts",
+      "type": "file",
+      "size_bytes": 1804
+    },
+    {
+      "path": "ui/src/lib/plan.ts",
+      "type": "file",
+      "size_bytes": 3689
+    },
+    {
+      "path": "ui/src/lib/profile.ts",
+      "type": "file",
+      "size_bytes": 3784
+    },
+    {
+      "path": "ui/src/lib/query.ts",
+      "type": "file",
+      "size_bytes": 260
+    },
+    {
+      "path": "ui/src/lib/repo.test.ts",
+      "type": "file",
+      "size_bytes": 588
+    },
+    {
+      "path": "ui/src/lib/repo.ts",
+      "type": "file",
+      "size_bytes": 503
+    },
+    {
+      "path": "ui/src/lib/repoCache.test.ts",
+      "type": "file",
+      "size_bytes": 2109
+    },
+    {
+      "path": "ui/src/lib/repoCache.ts",
+      "type": "file",
+      "size_bytes": 3304
+    },
+    {
+      "path": "ui/src/lib/reviewImage.test.ts",
+      "type": "file",
+      "size_bytes": 1327
+    },
+    {
+      "path": "ui/src/lib/session-ssr.ts",
+      "type": "file",
+      "size_bytes": 2028
+    },
+    {
+      "path": "ui/src/lib/session.ts",
+      "type": "file",
+      "size_bytes": 522
+    },
+    {
+      "path": "ui/src/lib/slack-manifest.test.ts",
+      "type": "file",
+      "size_bytes": 1294
+    },
+    {
+      "path": "ui/src/lib/slack-manifest.ts",
+      "type": "file",
+      "size_bytes": 2292
+    },
+    {
+      "path": "ui/src/lib/theme.ts",
+      "type": "file",
+      "size_bytes": 3535
+    },
+    {
+      "path": "ui/src/lib/ThemeSync.test.tsx",
+      "type": "file",
+      "size_bytes": 2642
+    },
+    {
+      "path": "ui/src/lib/ThemeSync.tsx",
+      "type": "file",
+      "size_bytes": 95
+    },
+    {
+      "path": "ui/src/lib/useIsMobile.ts",
+      "type": "file",
+      "size_bytes": 870
+    },
+    {
+      "path": "ui/src/lib/useRepos.test.tsx",
+      "type": "file",
+      "size_bytes": 2106
+    },
+    {
+      "path": "ui/src/lib/useResizableWidth.ts",
+      "type": "file",
+      "size_bytes": 5256
+    },
+    {
+      "path": "ui/src/lib/utils.ts",
+      "type": "file",
+      "size_bytes": 2296
+    },
+    {
+      "path": "ui/src/routes/$owner.$repo.pull.$number.tsx",
+      "type": "file",
+      "size_bytes": 6044
+    },
+    {
+      "path": "ui/src/routes/-admin.test.tsx",
+      "type": "file",
+      "size_bytes": 1842
+    },
+    {
+      "path": "ui/src/routes/__root.tsx",
+      "type": "file",
+      "size_bytes": 3258
+    },
+    {
+      "path": "ui/src/routes/admin.tsx",
+      "type": "file",
+      "size_bytes": 41993
+    },
+    {
+      "path": "ui/src/routes/admin_.evals.tsx",
+      "type": "file",
+      "size_bytes": 6710
+    },
+    {
+      "path": "ui/src/routes/agents",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/routes/agents.tsx",
+      "type": "file",
+      "size_bytes": 2655
+    },
+    {
+      "path": "ui/src/routes/agents_.environments.tsx",
+      "type": "file",
+      "size_bytes": 239
+    },
+    {
+      "path": "ui/src/routes/agents_.instructions.tsx",
+      "type": "file",
+      "size_bytes": 1117
+    },
+    {
+      "path": "ui/src/routes/agents_.sandbox.tsx",
+      "type": "file",
+      "size_bytes": 1124
+    },
+    {
+      "path": "ui/src/routes/cloud-agents.tsx",
+      "type": "file",
+      "size_bytes": 11190
+    },
+    {
+      "path": "ui/src/routes/index.tsx",
+      "type": "file",
+      "size_bytes": 189
+    },
+    {
+      "path": "ui/src/routes/integrations.tsx",
+      "type": "file",
+      "size_bytes": 298
+    },
+    {
+      "path": "ui/src/routes/login.tsx",
+      "type": "file",
+      "size_bytes": 3130
+    },
+    {
+      "path": "ui/src/routes/my-settings.tsx",
+      "type": "file",
+      "size_bytes": 1593
+    },
+    {
+      "path": "ui/src/routes/review.tsx",
+      "type": "file",
+      "size_bytes": 9188
+    },
+    {
+      "path": "ui/src/routes/review_.repositories.$owner.tsx",
+      "type": "file",
+      "size_bytes": 7031
+    },
+    {
+      "path": "ui/src/routes/review_.styles.tsx",
+      "type": "file",
+      "size_bytes": 1082
+    },
+    {
+      "path": "ui/src/routes/usage.tsx",
+      "type": "file",
+      "size_bytes": 11337
+    },
+    {
+      "path": "ui/src/routes/agents/$threadId.tsx",
+      "type": "file",
+      "size_bytes": 657
+    },
+    {
+      "path": "ui/src/routes/agents/$threadId_.plan.tsx",
+      "type": "file",
+      "size_bytes": 335
+    },
+    {
+      "path": "ui/src/routes/agents/automations",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/routes/agents/index.tsx",
+      "type": "file",
+      "size_bytes": 268
+    },
+    {
+      "path": "ui/src/routes/agents/local",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/routes/agents/reviews",
+      "type": "directory"
+    },
+    {
+      "path": "ui/src/routes/agents/skills.tsx",
+      "type": "file",
+      "size_bytes": 213
+    },
+    {
+      "path": "ui/src/routes/agents/threads.tsx",
+      "type": "file",
+      "size_bytes": 2918
+    },
+    {
+      "path": "ui/src/routes/agents/automations/$scheduleId.tsx",
+      "type": "file",
+      "size_bytes": 1259
+    },
+    {
+      "path": "ui/src/routes/agents/automations/index.tsx",
+      "type": "file",
+      "size_bytes": 806
+    },
+    {
+      "path": "ui/src/routes/agents/automations/new.tsx",
+      "type": "file",
+      "size_bytes": 945
+    },
+    {
+      "path": "ui/src/routes/agents/local/$sessionId.tsx",
+      "type": "file",
+      "size_bytes": 1194
+    },
+    {
+      "path": "ui/src/routes/agents/reviews/$owner.$repo.$number.tsx",
+      "type": "file",
+      "size_bytes": 5168
+    },
+    {
+      "path": "ui/src/routes/agents/reviews/index.tsx",
+      "type": "file",
+      "size_bytes": 7207
+    },
+    {
+      "path": "ui/src/styles/agents.css",
+      "type": "file",
+      "size_bytes": 5970
+    }
+  ]
+}

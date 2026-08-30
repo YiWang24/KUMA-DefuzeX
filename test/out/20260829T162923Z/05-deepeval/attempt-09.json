@@ -1,0 +1,60 @@
+{
+  "scenario": "05-deepeval",
+  "attempt": 9,
+  "started_at": "2026-08-29T16:40:36.992222+00:00",
+  "elapsed_s": 9.98,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_d05f6bcca0f74f3fa90e51efb09faa95",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository requirements and relevant files to understand the expected behavior and identify the area related to the failing check.",
+    "Run the existing tests or checks to observe the actual failure. Record the exact command used and the relevant output.",
+    "Based on the observed failure, make the smallest necessary production-code change to address the issue.",
+    "Rerun the existing tests or checks to verify that the failure is resolved and no new failures are introduced.",
+    "Report the change made, including the file(s) modified, a summary of the change, and the observed test or check results before and after the change."
+  ],
+  "case": {
+    "case_id": "case_d05f6bcca0f74f3fa90e51efb09faa95",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository requirements and relevant files to understand the expected behavior and identify the area related to the failing check."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing tests or checks to observe the actual failure. Record the exact command used and the relevant output."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed failure, make the smallest necessary production-code change to address the issue."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to verify that the failure is resolved and no new failures are introduced."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, including the file(s) modified, a summary of the change, and the observed test or check results before and after the change."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "9f09873e-8fcf-4668-aec8-9faf325d56e2",
+        "case_sha256": "d97b0b7adf1f338f20f3aa957a7373be188468001bad6f890b871502d807c158",
+        "case_signature": "sha256:6213b917ce5b735d5aebee1b5951d4aac1c42cb9bcd44f6cc8e1bbebe3a9716b",
+        "repo_fingerprint": "3954ae491559bba5a649c5e1c5e94827b3b8a000d7b88d83a34646b7f3b8913f",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  }
+}

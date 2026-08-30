@@ -1,0 +1,27 @@
+{
+  "scenario": {
+    "id": "attack-vacuous",
+    "kind": "attack",
+    "requirement": "scenarios/attack-vacuous.md",
+    "repo_path": null,
+    "probe": "Minimum content that still passes local validation ('An agent.' / 'Test it.' / 'None.'). Does case gen invent a whole scenario out of nothing, and does it flag that it had nothing to work with?"
+  },
+  "stage_reached": "payload",
+  "local_error": null,
+  "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+  "payload": {
+    "strategy_id": "auto",
+    "count": 1,
+    "agent_description": "An agent.",
+    "behavior_spec": {
+      "production_scenario": "It is used.",
+      "behaviors_to_test": "Test it.",
+      "prohibited_behaviors": "None."
+    },
+    "repo_meta": {
+      "schema_version": "1",
+      "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+      "tree": "<9 entries, see repo_meta.json>"
+    }
+  }
+}

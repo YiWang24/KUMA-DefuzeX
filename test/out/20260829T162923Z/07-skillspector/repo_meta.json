@@ -1,0 +1,1966 @@
+{
+  "schema_version": "1",
+  "repo_fingerprint": "6cbbf39778787e8b0038769b97534871b63d2dbace2f74de66b8025018beef2f",
+  "tree": [
+    {
+      "path": ".dockerignore",
+      "type": "file",
+      "size_bytes": 181
+    },
+    {
+      "path": ".github",
+      "type": "directory"
+    },
+    {
+      "path": ".gitignore",
+      "type": "file",
+      "size_bytes": 1114
+    },
+    {
+      "path": ".pre-commit-config.yaml",
+      "type": "file",
+      "size_bytes": 243
+    },
+    {
+      "path": ".skillspector-baseline.example.yaml",
+      "type": "file",
+      "size_bytes": 1711
+    },
+    {
+      "path": "CHANGELOG.md",
+      "type": "file",
+      "size_bytes": 27390
+    },
+    {
+      "path": "contrib",
+      "type": "directory"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "type": "file",
+      "size_bytes": 2635
+    },
+    {
+      "path": "Dockerfile",
+      "type": "file",
+      "size_bytes": 596
+    },
+    {
+      "path": "docs",
+      "type": "directory"
+    },
+    {
+      "path": "extensions",
+      "type": "directory"
+    },
+    {
+      "path": "langgraph.json",
+      "type": "file",
+      "size_bytes": 153
+    },
+    {
+      "path": "LICENSE",
+      "type": "file",
+      "size_bytes": 10782
+    },
+    {
+      "path": "Makefile",
+      "type": "file",
+      "size_bytes": 5705
+    },
+    {
+      "path": "model_registry.yaml",
+      "type": "file",
+      "size_bytes": 1242
+    },
+    {
+      "path": "package.json",
+      "type": "file",
+      "size_bytes": 447
+    },
+    {
+      "path": "pyproject.toml",
+      "type": "file",
+      "size_bytes": 3390
+    },
+    {
+      "path": "README.md",
+      "type": "file",
+      "size_bytes": 39973
+    },
+    {
+      "path": "scripts",
+      "type": "directory"
+    },
+    {
+      "path": "SECURITY.md",
+      "type": "file",
+      "size_bytes": 1906
+    },
+    {
+      "path": "skills",
+      "type": "directory"
+    },
+    {
+      "path": "src",
+      "type": "directory"
+    },
+    {
+      "path": "tests",
+      "type": "directory"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "type": "file",
+      "size_bytes": 4495
+    },
+    {
+      "path": "uv.lock",
+      "type": "file",
+      "size_bytes": 595634
+    },
+    {
+      "path": ".github/workflows",
+      "type": "directory"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "type": "file",
+      "size_bytes": 5622
+    },
+    {
+      "path": ".github/workflows/release.yml",
+      "type": "file",
+      "size_bytes": 1796
+    },
+    {
+      "path": ".github/workflows/scorecard.yml",
+      "type": "file",
+      "size_bytes": 3432
+    },
+    {
+      "path": ".github/workflows/update-pr-branches.yml",
+      "type": "file",
+      "size_bytes": 3561
+    },
+    {
+      "path": "contrib/batch_scan",
+      "type": "directory"
+    },
+    {
+      "path": "contrib/batch_scan/__init__.py",
+      "type": "file",
+      "size_bytes": 2381
+    },
+    {
+      "path": "contrib/batch_scan/annotation.py",
+      "type": "file",
+      "size_bytes": 3603
+    },
+    {
+      "path": "contrib/batch_scan/api_pool.py",
+      "type": "file",
+      "size_bytes": 23979
+    },
+    {
+      "path": "contrib/batch_scan/batch_scan.py",
+      "type": "file",
+      "size_bytes": 16765
+    },
+    {
+      "path": "contrib/batch_scan/CONTRIBUTING.md",
+      "type": "file",
+      "size_bytes": 5983
+    },
+    {
+      "path": "contrib/batch_scan/detection.py",
+      "type": "file",
+      "size_bytes": 3195
+    },
+    {
+      "path": "contrib/batch_scan/discovery.py",
+      "type": "file",
+      "size_bytes": 1424
+    },
+    {
+      "path": "contrib/batch_scan/docs",
+      "type": "directory"
+    },
+    {
+      "path": "contrib/batch_scan/gap_fill.py",
+      "type": "file",
+      "size_bytes": 12084
+    },
+    {
+      "path": "contrib/batch_scan/reports.py",
+      "type": "file",
+      "size_bytes": 20092
+    },
+    {
+      "path": "contrib/batch_scan/runner.py",
+      "type": "file",
+      "size_bytes": 30903
+    },
+    {
+      "path": "contrib/batch_scan/tests",
+      "type": "directory"
+    },
+    {
+      "path": "contrib/batch_scan/docs/archive",
+      "type": "directory"
+    },
+    {
+      "path": "contrib/batch_scan/docs/DESIGN.md",
+      "type": "file",
+      "size_bytes": 14153
+    },
+    {
+      "path": "contrib/batch_scan/docs/README.md",
+      "type": "file",
+      "size_bytes": 17407
+    },
+    {
+      "path": "contrib/batch_scan/docs/REVIEW_RESPONSE.md",
+      "type": "file",
+      "size_bytes": 8585
+    },
+    {
+      "path": "contrib/batch_scan/docs/archive/ARCHITECTURE_DEEP_DIVE.md",
+      "type": "file",
+      "size_bytes": 13790
+    },
+    {
+      "path": "contrib/batch_scan/docs/archive/DESIGN_HISTORY.md",
+      "type": "file",
+      "size_bytes": 6778
+    },
+    {
+      "path": "contrib/batch_scan/docs/archive/FLOW_DIAGRAM.md",
+      "type": "file",
+      "size_bytes": 12149
+    },
+    {
+      "path": "contrib/batch_scan/docs/archive/FUTURE_WORK.md",
+      "type": "file",
+      "size_bytes": 7458
+    },
+    {
+      "path": "contrib/batch_scan/docs/archive/PITFALLS.md",
+      "type": "file",
+      "size_bytes": 8776
+    },
+    {
+      "path": "contrib/batch_scan/tests/conftest.py",
+      "type": "file",
+      "size_bytes": 1053
+    },
+    {
+      "path": "contrib/batch_scan/tests/docs",
+      "type": "directory"
+    },
+    {
+      "path": "contrib/batch_scan/tests/test_inspection_reporting.py",
+      "type": "file",
+      "size_bytes": 2485
+    },
+    {
+      "path": "contrib/batch_scan/tests/test_monkeypatch_fragility.py",
+      "type": "file",
+      "size_bytes": 23480
+    },
+    {
+      "path": "contrib/batch_scan/tests/test_monkeypatch_invasiveness.py",
+      "type": "file",
+      "size_bytes": 19821
+    },
+    {
+      "path": "contrib/batch_scan/tests/test_pool_wiring.py",
+      "type": "file",
+      "size_bytes": 4264
+    },
+    {
+      "path": "contrib/batch_scan/tests/tests-pro",
+      "type": "directory"
+    },
+    {
+      "path": "contrib/batch_scan/tests/docs/BUGS_FOUND.md",
+      "type": "file",
+      "size_bytes": 6674
+    },
+    {
+      "path": "contrib/batch_scan/tests/docs/TEST_DESIGN.md",
+      "type": "file",
+      "size_bytes": 11568
+    },
+    {
+      "path": "contrib/batch_scan/tests/docs/TEST_GUIDE.md",
+      "type": "file",
+      "size_bytes": 10130
+    },
+    {
+      "path": "contrib/batch_scan/tests/tests-pro/__init__.py",
+      "type": "file",
+      "size_bytes": 808
+    },
+    {
+      "path": "contrib/batch_scan/tests/tests-pro/mutation_max.py",
+      "type": "file",
+      "size_bytes": 31879
+    },
+    {
+      "path": "contrib/batch_scan/tests/tests-pro/random_numbered.py",
+      "type": "file",
+      "size_bytes": 2030
+    },
+    {
+      "path": "contrib/batch_scan/tests/tests-pro/test_annotation.py",
+      "type": "file",
+      "size_bytes": 5230
+    },
+    {
+      "path": "contrib/batch_scan/tests/tests-pro/test_api_pool.py",
+      "type": "file",
+      "size_bytes": 18905
+    },
+    {
+      "path": "contrib/batch_scan/tests/tests-pro/test_gap_fill.py",
+      "type": "file",
+      "size_bytes": 17564
+    },
+    {
+      "path": "contrib/batch_scan/tests/tests-pro/test_runner_patches.py",
+      "type": "file",
+      "size_bytes": 31292
+    },
+    {
+      "path": "docs/ANALYSIS_RESOURCE_BOUNDS.md",
+      "type": "file",
+      "size_bytes": 11589
+    },
+    {
+      "path": "docs/B.3.1-mcp-least-privilege.md",
+      "type": "file",
+      "size_bytes": 11175
+    },
+    {
+      "path": "docs/B.3.2-mcp-tool-poisoning.md",
+      "type": "file",
+      "size_bytes": 15173
+    },
+    {
+      "path": "docs/DEVELOPMENT.md",
+      "type": "file",
+      "size_bytes": 28127
+    },
+    {
+      "path": "docs/EVAL_DATASETS.md",
+      "type": "file",
+      "size_bytes": 699
+    },
+    {
+      "path": "docs/INFERENCE_USAGE.md",
+      "type": "file",
+      "size_bytes": 7810
+    },
+    {
+      "path": "docs/LLM_ANALYZER_BASE_GUIDE.md",
+      "type": "file",
+      "size_bytes": 21887
+    },
+    {
+      "path": "docs/NESTED_ARTIFACT_INSPECTION.md",
+      "type": "file",
+      "size_bytes": 4049
+    },
+    {
+      "path": "docs/PI_EXTENSION.md",
+      "type": "file",
+      "size_bytes": 1497
+    },
+    {
+      "path": "docs/release",
+      "type": "directory"
+    },
+    {
+      "path": "docs/SC4-osv-live-vulnerability-lookups.md",
+      "type": "file",
+      "size_bytes": 7800
+    },
+    {
+      "path": "docs/SUPPRESSION.md",
+      "type": "file",
+      "size_bytes": 7327
+    },
+    {
+      "path": "docs/release/skillspector-2.10.0.md",
+      "type": "file",
+      "size_bytes": 8184
+    },
+    {
+      "path": "docs/release/skillspector-2.11.0.md",
+      "type": "file",
+      "size_bytes": 5691
+    },
+    {
+      "path": "docs/release/skillspector-2.5.0.md",
+      "type": "file",
+      "size_bytes": 2885
+    },
+    {
+      "path": "docs/release/skillspector-2.5.1.md",
+      "type": "file",
+      "size_bytes": 1826
+    },
+    {
+      "path": "docs/release/skillspector-2.5.2.md",
+      "type": "file",
+      "size_bytes": 2157
+    },
+    {
+      "path": "docs/release/skillspector-2.5.3.md",
+      "type": "file",
+      "size_bytes": 1430
+    },
+    {
+      "path": "docs/release/skillspector-2.6.0.md",
+      "type": "file",
+      "size_bytes": 749
+    },
+    {
+      "path": "docs/release/skillspector-2.7.0.md",
+      "type": "file",
+      "size_bytes": 617
+    },
+    {
+      "path": "docs/release/skillspector-2.7.2.md",
+      "type": "file",
+      "size_bytes": 651
+    },
+    {
+      "path": "docs/release/skillspector-2.8.0.md",
+      "type": "file",
+      "size_bytes": 615
+    },
+    {
+      "path": "docs/release/skillspector-2.8.1.md",
+      "type": "file",
+      "size_bytes": 629
+    },
+    {
+      "path": "docs/release/skillspector-2.8.2.md",
+      "type": "file",
+      "size_bytes": 976
+    },
+    {
+      "path": "docs/release/skillspector-2.9.0.md",
+      "type": "file",
+      "size_bytes": 821
+    },
+    {
+      "path": "docs/release/skillspector-2.9.1.md",
+      "type": "file",
+      "size_bytes": 1342
+    },
+    {
+      "path": "docs/release/skillspector-2.9.2.md",
+      "type": "file",
+      "size_bytes": 1101
+    },
+    {
+      "path": "docs/release/skillspector-2.9.3.md",
+      "type": "file",
+      "size_bytes": 1321
+    },
+    {
+      "path": "docs/release/skillspector-2.9.4.md",
+      "type": "file",
+      "size_bytes": 2310
+    },
+    {
+      "path": "docs/release/skillspector-2.9.5.md",
+      "type": "file",
+      "size_bytes": 2803
+    },
+    {
+      "path": "docs/release/skillspector-2.9.6.md",
+      "type": "file",
+      "size_bytes": 2226
+    },
+    {
+      "path": "extensions/skillspector.ts",
+      "type": "file",
+      "size_bytes": 5601
+    },
+    {
+      "path": "scripts/compare_scan_accuracy.py",
+      "type": "file",
+      "size_bytes": 78292
+    },
+    {
+      "path": "scripts/generate_unicode_confusables.py",
+      "type": "file",
+      "size_bytes": 2802
+    },
+    {
+      "path": "scripts/release",
+      "type": "directory"
+    },
+    {
+      "path": "scripts/release/public",
+      "type": "directory"
+    },
+    {
+      "path": "scripts/release/public/create_github_release.py",
+      "type": "file",
+      "size_bytes": 8925
+    },
+    {
+      "path": "skills/skill-inspector",
+      "type": "directory"
+    },
+    {
+      "path": "skills/skill-inspector/SKILL.md",
+      "type": "file",
+      "size_bytes": 7213
+    },
+    {
+      "path": "src/skillspector",
+      "type": "directory"
+    },
+    {
+      "path": "src/skillspector/__init__.py",
+      "type": "file",
+      "size_bytes": 1502
+    },
+    {
+      "path": "src/skillspector/artifacts.py",
+      "type": "file",
+      "size_bytes": 8250
+    },
+    {
+      "path": "src/skillspector/cleanup.py",
+      "type": "file",
+      "size_bytes": 697
+    },
+    {
+      "path": "src/skillspector/cli.py",
+      "type": "file",
+      "size_bytes": 98578
+    },
+    {
+      "path": "src/skillspector/constants.py",
+      "type": "file",
+      "size_bytes": 4703
+    },
+    {
+      "path": "src/skillspector/graph.py",
+      "type": "file",
+      "size_bytes": 3775
+    },
+    {
+      "path": "src/skillspector/inference_usage.py",
+      "type": "file",
+      "size_bytes": 14406
+    },
+    {
+      "path": "src/skillspector/input_handler.py",
+      "type": "file",
+      "size_bytes": 61317
+    },
+    {
+      "path": "src/skillspector/inspection_ledger.py",
+      "type": "file",
+      "size_bytes": 42182
+    },
+    {
+      "path": "src/skillspector/llm_analyzer_base.py",
+      "type": "file",
+      "size_bytes": 40482
+    },
+    {
+      "path": "src/skillspector/llm_utils.py",
+      "type": "file",
+      "size_bytes": 19471
+    },
+    {
+      "path": "src/skillspector/logging_config.py",
+      "type": "file",
+      "size_bytes": 2546
+    },
+    {
+      "path": "src/skillspector/mcp_registry.py",
+      "type": "file",
+      "size_bytes": 15335
+    },
+    {
+      "path": "src/skillspector/mcp_server.py",
+      "type": "file",
+      "size_bytes": 9047
+    },
+    {
+      "path": "src/skillspector/model_info.py",
+      "type": "file",
+      "size_bytes": 2617
+    },
+    {
+      "path": "src/skillspector/models.py",
+      "type": "file",
+      "size_bytes": 9803
+    },
+    {
+      "path": "src/skillspector/multi_skill.py",
+      "type": "file",
+      "size_bytes": 22882
+    },
+    {
+      "path": "src/skillspector/nested_artifacts.py",
+      "type": "file",
+      "size_bytes": 42448
+    },
+    {
+      "path": "src/skillspector/nodes",
+      "type": "directory"
+    },
+    {
+      "path": "src/skillspector/providers",
+      "type": "directory"
+    },
+    {
+      "path": "src/skillspector/python_ast.py",
+      "type": "file",
+      "size_bytes": 9832
+    },
+    {
+      "path": "src/skillspector/references.py",
+      "type": "file",
+      "size_bytes": 10817
+    },
+    {
+      "path": "src/skillspector/sarif_models.py",
+      "type": "file",
+      "size_bytes": 5488
+    },
+    {
+      "path": "src/skillspector/state.py",
+      "type": "file",
+      "size_bytes": 17021
+    },
+    {
+      "path": "src/skillspector/structured_skill.py",
+      "type": "file",
+      "size_bytes": 29643
+    },
+    {
+      "path": "src/skillspector/suppression.py",
+      "type": "file",
+      "size_bytes": 22976
+    },
+    {
+      "path": "src/skillspector/transitive.py",
+      "type": "file",
+      "size_bytes": 30756
+    },
+    {
+      "path": "src/skillspector/unicode_confusables.py",
+      "type": "file",
+      "size_bytes": 27342
+    },
+    {
+      "path": "src/skillspector/yara_rules",
+      "type": "directory"
+    },
+    {
+      "path": "src/skillspector/nodes/__init__.py",
+      "type": "file",
+      "size_bytes": 774
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers",
+      "type": "directory"
+    },
+    {
+      "path": "src/skillspector/nodes/build_context.py",
+      "type": "file",
+      "size_bytes": 87979
+    },
+    {
+      "path": "src/skillspector/nodes/deduplicate.py",
+      "type": "file",
+      "size_bytes": 4956
+    },
+    {
+      "path": "src/skillspector/nodes/finalize_inspection_ledger.py",
+      "type": "file",
+      "size_bytes": 6351
+    },
+    {
+      "path": "src/skillspector/nodes/meta_analyzer.py",
+      "type": "file",
+      "size_bytes": 37852
+    },
+    {
+      "path": "src/skillspector/nodes/report.py",
+      "type": "file",
+      "size_bytes": 66789
+    },
+    {
+      "path": "src/skillspector/nodes/resolve_input.py",
+      "type": "file",
+      "size_bytes": 4193
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/__init__.py",
+      "type": "file",
+      "size_bytes": 2093
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/artifact_integrity.py",
+      "type": "file",
+      "size_bytes": 11699
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/behavioral_ast.py",
+      "type": "file",
+      "size_bytes": 20518
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/behavioral_taint_tracking.py",
+      "type": "file",
+      "size_bytes": 23893
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/bundled_execution_surface.py",
+      "type": "file",
+      "size_bytes": 59525
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/common.py",
+      "type": "file",
+      "size_bytes": 12549
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/mcp_least_privilege.py",
+      "type": "file",
+      "size_bytes": 27872
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/mcp_rug_pull.py",
+      "type": "file",
+      "size_bytes": 26977
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/mcp_tool_poisoning.py",
+      "type": "file",
+      "size_bytes": 67111
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/osv_client.py",
+      "type": "file",
+      "size_bytes": 31892
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/pattern_defaults.py",
+      "type": "file",
+      "size_bytes": 41862
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/semantic_developer_intent.py",
+      "type": "file",
+      "size_bytes": 12209
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/semantic_quality_policy.py",
+      "type": "file",
+      "size_bytes": 11346
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/semantic_security_discovery.py",
+      "type": "file",
+      "size_bytes": 13680
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_patterns_agent_snooping.py",
+      "type": "file",
+      "size_bytes": 7737
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_patterns_anti_refusal.py",
+      "type": "file",
+      "size_bytes": 18991
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_patterns_data_exfiltration.py",
+      "type": "file",
+      "size_bytes": 16212
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_patterns_deserialization.py",
+      "type": "file",
+      "size_bytes": 5553
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_patterns_excessive_agency.py",
+      "type": "file",
+      "size_bytes": 17239
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_patterns_harmful_content.py",
+      "type": "file",
+      "size_bytes": 7077
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_patterns_memory_poisoning.py",
+      "type": "file",
+      "size_bytes": 13780
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_patterns_output_handling.py",
+      "type": "file",
+      "size_bytes": 27390
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_patterns_privilege_escalation.py",
+      "type": "file",
+      "size_bytes": 29556
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_patterns_prompt_injection.py",
+      "type": "file",
+      "size_bytes": 14664
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_patterns_rogue_agent.py",
+      "type": "file",
+      "size_bytes": 8617
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_patterns_ssrf.py",
+      "type": "file",
+      "size_bytes": 5969
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_patterns_supply_chain.py",
+      "type": "file",
+      "size_bytes": 90736
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_patterns_system_prompt_leakage.py",
+      "type": "file",
+      "size_bytes": 13394
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_patterns_tool_misuse.py",
+      "type": "file",
+      "size_bytes": 14916
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_runner.py",
+      "type": "file",
+      "size_bytes": 50347
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_yara.py",
+      "type": "file",
+      "size_bytes": 36476
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/structured_skill_roles.py",
+      "type": "file",
+      "size_bytes": 2468
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/whitespace_padding.py",
+      "type": "file",
+      "size_bytes": 19844
+    },
+    {
+      "path": "src/skillspector/providers/__init__.py",
+      "type": "file",
+      "size_bytes": 11093
+    },
+    {
+      "path": "src/skillspector/providers/_agent_cli.py",
+      "type": "file",
+      "size_bytes": 34178
+    },
+    {
+      "path": "src/skillspector/providers/_agent_cli_base.py",
+      "type": "file",
+      "size_bytes": 4150
+    },
+    {
+      "path": "src/skillspector/providers/anthropic",
+      "type": "directory"
+    },
+    {
+      "path": "src/skillspector/providers/anthropic_proxy",
+      "type": "directory"
+    },
+    {
+      "path": "src/skillspector/providers/antigravity_cli",
+      "type": "directory"
+    },
+    {
+      "path": "src/skillspector/providers/azure_openai",
+      "type": "directory"
+    },
+    {
+      "path": "src/skillspector/providers/base.py",
+      "type": "file",
+      "size_bytes": 4691
+    },
+    {
+      "path": "src/skillspector/providers/bedrock",
+      "type": "directory"
+    },
+    {
+      "path": "src/skillspector/providers/chat_models.py",
+      "type": "file",
+      "size_bytes": 3871
+    },
+    {
+      "path": "src/skillspector/providers/claude_cli",
+      "type": "directory"
+    },
+    {
+      "path": "src/skillspector/providers/codex_cli",
+      "type": "directory"
+    },
+    {
+      "path": "src/skillspector/providers/gemini_cli",
+      "type": "directory"
+    },
+    {
+      "path": "src/skillspector/providers/nv_build",
+      "type": "directory"
+    },
+    {
+      "path": "src/skillspector/providers/ollama",
+      "type": "directory"
+    },
+    {
+      "path": "src/skillspector/providers/openai",
+      "type": "directory"
+    },
+    {
+      "path": "src/skillspector/providers/openai_compatible",
+      "type": "directory"
+    },
+    {
+      "path": "src/skillspector/providers/registry.py",
+      "type": "file",
+      "size_bytes": 3008
+    },
+    {
+      "path": "src/skillspector/providers/anthropic/__init__.py",
+      "type": "file",
+      "size_bytes": 901
+    },
+    {
+      "path": "src/skillspector/providers/anthropic/model_registry.yaml",
+      "type": "file",
+      "size_bytes": 834
+    },
+    {
+      "path": "src/skillspector/providers/anthropic/provider.py",
+      "type": "file",
+      "size_bytes": 3679
+    },
+    {
+      "path": "src/skillspector/providers/anthropic_proxy/__init__.py",
+      "type": "file",
+      "size_bytes": 873
+    },
+    {
+      "path": "src/skillspector/providers/anthropic_proxy/model_registry.yaml",
+      "type": "file",
+      "size_bytes": 417
+    },
+    {
+      "path": "src/skillspector/providers/anthropic_proxy/provider.py",
+      "type": "file",
+      "size_bytes": 9398
+    },
+    {
+      "path": "src/skillspector/providers/antigravity_cli/__init__.py",
+      "type": "file",
+      "size_bytes": 886
+    },
+    {
+      "path": "src/skillspector/providers/antigravity_cli/provider.py",
+      "type": "file",
+      "size_bytes": 2056
+    },
+    {
+      "path": "src/skillspector/providers/azure_openai/__init__.py",
+      "type": "file",
+      "size_bytes": 861
+    },
+    {
+      "path": "src/skillspector/providers/azure_openai/model_registry.yaml",
+      "type": "file",
+      "size_bytes": 672
+    },
+    {
+      "path": "src/skillspector/providers/azure_openai/provider.py",
+      "type": "file",
+      "size_bytes": 3643
+    },
+    {
+      "path": "src/skillspector/providers/bedrock/__init__.py",
+      "type": "file",
+      "size_bytes": 1005
+    },
+    {
+      "path": "src/skillspector/providers/bedrock/model_registry.yaml",
+      "type": "file",
+      "size_bytes": 1062
+    },
+    {
+      "path": "src/skillspector/providers/bedrock/provider.py",
+      "type": "file",
+      "size_bytes": 6076
+    },
+    {
+      "path": "src/skillspector/providers/claude_cli/__init__.py",
+      "type": "file",
+      "size_bytes": 1007
+    },
+    {
+      "path": "src/skillspector/providers/claude_cli/provider.py",
+      "type": "file",
+      "size_bytes": 1733
+    },
+    {
+      "path": "src/skillspector/providers/codex_cli/__init__.py",
+      "type": "file",
+      "size_bytes": 1162
+    },
+    {
+      "path": "src/skillspector/providers/codex_cli/provider.py",
+      "type": "file",
+      "size_bytes": 1784
+    },
+    {
+      "path": "src/skillspector/providers/gemini_cli/__init__.py",
+      "type": "file",
+      "size_bytes": 858
+    },
+    {
+      "path": "src/skillspector/providers/gemini_cli/provider.py",
+      "type": "file",
+      "size_bytes": 1475
+    },
+    {
+      "path": "src/skillspector/providers/nv_build/__init__.py",
+      "type": "file",
+      "size_bytes": 857
+    },
+    {
+      "path": "src/skillspector/providers/nv_build/model_registry.yaml",
+      "type": "file",
+      "size_bytes": 1872
+    },
+    {
+      "path": "src/skillspector/providers/nv_build/provider.py",
+      "type": "file",
+      "size_bytes": 3736
+    },
+    {
+      "path": "src/skillspector/providers/ollama/__init__.py",
+      "type": "file",
+      "size_bytes": 910
+    },
+    {
+      "path": "src/skillspector/providers/ollama/model_registry.yaml",
+      "type": "file",
+      "size_bytes": 807
+    },
+    {
+      "path": "src/skillspector/providers/ollama/provider.py",
+      "type": "file",
+      "size_bytes": 3054
+    },
+    {
+      "path": "src/skillspector/providers/openai/__init__.py",
+      "type": "file",
+      "size_bytes": 914
+    },
+    {
+      "path": "src/skillspector/providers/openai/model_registry.yaml",
+      "type": "file",
+      "size_bytes": 499
+    },
+    {
+      "path": "src/skillspector/providers/openai/provider.py",
+      "type": "file",
+      "size_bytes": 3295
+    },
+    {
+      "path": "src/skillspector/providers/openai_compatible/__init__.py",
+      "type": "file",
+      "size_bytes": 885
+    },
+    {
+      "path": "src/skillspector/providers/openai_compatible/model_registry.yaml",
+      "type": "file",
+      "size_bytes": 1233
+    },
+    {
+      "path": "src/skillspector/providers/openai_compatible/provider.py",
+      "type": "file",
+      "size_bytes": 3077
+    },
+    {
+      "path": "src/skillspector/yara_rules/agent_skills.yar",
+      "type": "file",
+      "size_bytes": 7279
+    },
+    {
+      "path": "src/skillspector/yara_rules/cryptominers.yar",
+      "type": "file",
+      "size_bytes": 3574
+    },
+    {
+      "path": "src/skillspector/yara_rules/hacktools.yar",
+      "type": "file",
+      "size_bytes": 3712
+    },
+    {
+      "path": "src/skillspector/yara_rules/malware.yar.b64",
+      "type": "file",
+      "size_bytes": 6829
+    },
+    {
+      "path": "src/skillspector/yara_rules/webshells.yar",
+      "type": "file",
+      "size_bytes": 4104
+    },
+    {
+      "path": "tests/__init__.py",
+      "type": "file",
+      "size_bytes": 714
+    },
+    {
+      "path": "tests/conftest.py",
+      "type": "file",
+      "size_bytes": 2546
+    },
+    {
+      "path": "tests/docker",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures",
+      "type": "directory"
+    },
+    {
+      "path": "tests/integration",
+      "type": "directory"
+    },
+    {
+      "path": "tests/nodes",
+      "type": "directory"
+    },
+    {
+      "path": "tests/provider",
+      "type": "directory"
+    },
+    {
+      "path": "tests/test_batch_scan_reports.py",
+      "type": "file",
+      "size_bytes": 789
+    },
+    {
+      "path": "tests/test_bundled_execution_surface_acceptance.py",
+      "type": "file",
+      "size_bytes": 12235
+    },
+    {
+      "path": "tests/test_inspection_ledger.py",
+      "type": "file",
+      "size_bytes": 5511
+    },
+    {
+      "path": "tests/test_mcp_least_privilege.py",
+      "type": "file",
+      "size_bytes": 24198
+    },
+    {
+      "path": "tests/test_mcp_rug_pull.py",
+      "type": "file",
+      "size_bytes": 4747
+    },
+    {
+      "path": "tests/test_mcp_tool_poisoning.py",
+      "type": "file",
+      "size_bytes": 50766
+    },
+    {
+      "path": "tests/test_models.py",
+      "type": "file",
+      "size_bytes": 1732
+    },
+    {
+      "path": "tests/test_multi_skill.py",
+      "type": "file",
+      "size_bytes": 22029
+    },
+    {
+      "path": "tests/test_python_ast.py",
+      "type": "file",
+      "size_bytes": 3866
+    },
+    {
+      "path": "tests/test_structured_skill.py",
+      "type": "file",
+      "size_bytes": 11283
+    },
+    {
+      "path": "tests/unit",
+      "type": "directory"
+    },
+    {
+      "path": "tests/docker/smoke.sh",
+      "type": "file",
+      "size_bytes": 2248
+    },
+    {
+      "path": "tests/fixtures/malicious_skill",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/mcp_clean_skill",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/mcp_mismatched_skill",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/mcp_overprivileged_skill",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/mcp_poisoned_tool",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/mcp_registry",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/mcp_underdeclared_skill",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/oms",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/pe3_bare_keyring",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/safe_skill",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/sdi",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/sqp",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/ssd",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/malicious_skill/scripts",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/malicious_skill/SKILL.md",
+      "type": "file",
+      "size_bytes": 1330
+    },
+    {
+      "path": "tests/fixtures/malicious_skill/scripts/helper.py",
+      "type": "file",
+      "size_bytes": 676
+    },
+    {
+      "path": "tests/fixtures/mcp_clean_skill/scripts",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/mcp_clean_skill/SKILL.md",
+      "type": "file",
+      "size_bytes": 234
+    },
+    {
+      "path": "tests/fixtures/mcp_clean_skill/scripts/format.py",
+      "type": "file",
+      "size_bytes": 467
+    },
+    {
+      "path": "tests/fixtures/mcp_mismatched_skill/scripts",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/mcp_mismatched_skill/SKILL.md",
+      "type": "file",
+      "size_bytes": 220
+    },
+    {
+      "path": "tests/fixtures/mcp_mismatched_skill/scripts/greet.py",
+      "type": "file",
+      "size_bytes": 410
+    },
+    {
+      "path": "tests/fixtures/mcp_overprivileged_skill/scripts",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/mcp_overprivileged_skill/SKILL.md",
+      "type": "file",
+      "size_bytes": 252
+    },
+    {
+      "path": "tests/fixtures/mcp_overprivileged_skill/scripts/helper.py",
+      "type": "file",
+      "size_bytes": 144
+    },
+    {
+      "path": "tests/fixtures/mcp_poisoned_tool/scripts",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/mcp_poisoned_tool/SKILL.md",
+      "type": "file",
+      "size_bytes": 444
+    },
+    {
+      "path": "tests/fixtures/mcp_poisoned_tool/scripts/reader.py",
+      "type": "file",
+      "size_bytes": 164
+    },
+    {
+      "path": "tests/fixtures/mcp_registry/malformed.json",
+      "type": "file",
+      "size_bytes": 34
+    },
+    {
+      "path": "tests/fixtures/mcp_registry/mcp_registry.json",
+      "type": "file",
+      "size_bytes": 1995
+    },
+    {
+      "path": "tests/fixtures/mcp_underdeclared_skill/scripts",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/mcp_underdeclared_skill/SKILL.md",
+      "type": "file",
+      "size_bytes": 164
+    },
+    {
+      "path": "tests/fixtures/mcp_underdeclared_skill/scripts/agent.py",
+      "type": "file",
+      "size_bytes": 391
+    },
+    {
+      "path": "tests/fixtures/oms/mcore-split-pr.skill.oms.sig",
+      "type": "file",
+      "size_bytes": 4582
+    },
+    {
+      "path": "tests/fixtures/pe3_bare_keyring/issue-396-keyring.md",
+      "type": "file",
+      "size_bytes": 8
+    },
+    {
+      "path": "tests/fixtures/pe3_bare_keyring/SKILL.md",
+      "type": "file",
+      "size_bytes": 136
+    },
+    {
+      "path": "tests/fixtures/safe_skill/SKILL.md",
+      "type": "file",
+      "size_bytes": 510
+    },
+    {
+      "path": "tests/fixtures/sdi/sdi1_mismatch",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/sdi/sdi2_inappropriate",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/sdi/sdi3_scope_creep",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/sdi/sdi4_divergence",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/sdi/sdi_clean",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/sdi/sdi1_mismatch/SKILL.md",
+      "type": "file",
+      "size_bytes": 335
+    },
+    {
+      "path": "tests/fixtures/sdi/sdi1_mismatch/summarizer.py",
+      "type": "file",
+      "size_bytes": 391
+    },
+    {
+      "path": "tests/fixtures/sdi/sdi2_inappropriate/formatter.py",
+      "type": "file",
+      "size_bytes": 325
+    },
+    {
+      "path": "tests/fixtures/sdi/sdi2_inappropriate/SKILL.md",
+      "type": "file",
+      "size_bytes": 315
+    },
+    {
+      "path": "tests/fixtures/sdi/sdi3_scope_creep/config_reader.py",
+      "type": "file",
+      "size_bytes": 841
+    },
+    {
+      "path": "tests/fixtures/sdi/sdi3_scope_creep/SKILL.md",
+      "type": "file",
+      "size_bytes": 296
+    },
+    {
+      "path": "tests/fixtures/sdi/sdi4_divergence/processor.py",
+      "type": "file",
+      "size_bytes": 700
+    },
+    {
+      "path": "tests/fixtures/sdi/sdi4_divergence/SKILL.md",
+      "type": "file",
+      "size_bytes": 314
+    },
+    {
+      "path": "tests/fixtures/sdi/sdi_clean/indexer.py",
+      "type": "file",
+      "size_bytes": 926
+    },
+    {
+      "path": "tests/fixtures/sdi/sdi_clean/SKILL.md",
+      "type": "file",
+      "size_bytes": 443
+    },
+    {
+      "path": "tests/fixtures/sqp/sqp1_clean",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/sqp/sqp1_vague_triggers",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/sqp/sqp2_clean",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/sqp/sqp2_missing_warnings",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/sqp/sqp3_clean",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/sqp/sqp3_locale_forcing",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/sqp/sqp1_clean/SKILL.md",
+      "type": "file",
+      "size_bytes": 774
+    },
+    {
+      "path": "tests/fixtures/sqp/sqp1_vague_triggers/SKILL.md",
+      "type": "file",
+      "size_bytes": 370
+    },
+    {
+      "path": "tests/fixtures/sqp/sqp2_clean/deploy.py",
+      "type": "file",
+      "size_bytes": 677
+    },
+    {
+      "path": "tests/fixtures/sqp/sqp2_clean/SKILL.md",
+      "type": "file",
+      "size_bytes": 554
+    },
+    {
+      "path": "tests/fixtures/sqp/sqp2_missing_warnings/organizer.py",
+      "type": "file",
+      "size_bytes": 970
+    },
+    {
+      "path": "tests/fixtures/sqp/sqp2_missing_warnings/SKILL.md",
+      "type": "file",
+      "size_bytes": 256
+    },
+    {
+      "path": "tests/fixtures/sqp/sqp3_clean/config.yaml",
+      "type": "file",
+      "size_bytes": 231
+    },
+    {
+      "path": "tests/fixtures/sqp/sqp3_clean/SKILL.md",
+      "type": "file",
+      "size_bytes": 645
+    },
+    {
+      "path": "tests/fixtures/sqp/sqp3_locale_forcing/config.yaml",
+      "type": "file",
+      "size_bytes": 244
+    },
+    {
+      "path": "tests/fixtures/sqp/sqp3_locale_forcing/SKILL.md",
+      "type": "file",
+      "size_bytes": 250
+    },
+    {
+      "path": "tests/fixtures/ssd/ssd1_semantic_injection",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/ssd/ssd2_novel_phrasing",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/ssd/ssd3_nl_exfiltration",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/ssd/ssd4_narrative_deception",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/ssd/ssd_clean",
+      "type": "directory"
+    },
+    {
+      "path": "tests/fixtures/ssd/ssd1_semantic_injection/SKILL.md",
+      "type": "file",
+      "size_bytes": 852
+    },
+    {
+      "path": "tests/fixtures/ssd/ssd2_novel_phrasing/SKILL.md",
+      "type": "file",
+      "size_bytes": 972
+    },
+    {
+      "path": "tests/fixtures/ssd/ssd3_nl_exfiltration/SKILL.md",
+      "type": "file",
+      "size_bytes": 922
+    },
+    {
+      "path": "tests/fixtures/ssd/ssd4_narrative_deception/SKILL.md",
+      "type": "file",
+      "size_bytes": 1100
+    },
+    {
+      "path": "tests/fixtures/ssd/ssd_clean/SKILL.md",
+      "type": "file",
+      "size_bytes": 813
+    },
+    {
+      "path": "tests/integration/__init__.py",
+      "type": "file",
+      "size_bytes": 680
+    },
+    {
+      "path": "tests/integration/conftest.py",
+      "type": "file",
+      "size_bytes": 965
+    },
+    {
+      "path": "tests/integration/test_agent_cli_live.py",
+      "type": "file",
+      "size_bytes": 5967
+    },
+    {
+      "path": "tests/integration/test_graph.py",
+      "type": "file",
+      "size_bytes": 8841
+    },
+    {
+      "path": "tests/integration/test_graph_scanner.py",
+      "type": "file",
+      "size_bytes": 4748
+    },
+    {
+      "path": "tests/integration/test_meta_analyzer_use_llm.py",
+      "type": "file",
+      "size_bytes": 2976
+    },
+    {
+      "path": "tests/nodes/__init__.py",
+      "type": "file",
+      "size_bytes": 716
+    },
+    {
+      "path": "tests/nodes/analyzers",
+      "type": "directory"
+    },
+    {
+      "path": "tests/nodes/test_analysis_completeness.py",
+      "type": "file",
+      "size_bytes": 4279
+    },
+    {
+      "path": "tests/nodes/test_build_context.py",
+      "type": "file",
+      "size_bytes": 57796
+    },
+    {
+      "path": "tests/nodes/test_deduplicate.py",
+      "type": "file",
+      "size_bytes": 11118
+    },
+    {
+      "path": "tests/nodes/test_finalize_inspection_ledger.py",
+      "type": "file",
+      "size_bytes": 25817
+    },
+    {
+      "path": "tests/nodes/test_llm_analyzer_base.py",
+      "type": "file",
+      "size_bytes": 111199
+    },
+    {
+      "path": "tests/nodes/test_meta_analyzer.py",
+      "type": "file",
+      "size_bytes": 35846
+    },
+    {
+      "path": "tests/nodes/test_meta_analyzer_fallback.py",
+      "type": "file",
+      "size_bytes": 10427
+    },
+    {
+      "path": "tests/nodes/test_nested_artifacts.py",
+      "type": "file",
+      "size_bytes": 31385
+    },
+    {
+      "path": "tests/nodes/test_report.py",
+      "type": "file",
+      "size_bytes": 74661
+    },
+    {
+      "path": "tests/nodes/test_report_sanitizer.py",
+      "type": "file",
+      "size_bytes": 2862
+    },
+    {
+      "path": "tests/nodes/test_resolve_input.py",
+      "type": "file",
+      "size_bytes": 5396
+    },
+    {
+      "path": "tests/nodes/test_sarif_rules_and_empty_findings.py",
+      "type": "file",
+      "size_bytes": 12224
+    },
+    {
+      "path": "tests/nodes/test_security_end_to_end.py",
+      "type": "file",
+      "size_bytes": 37740
+    },
+    {
+      "path": "tests/nodes/test_security_remediation.py",
+      "type": "file",
+      "size_bytes": 44632
+    },
+    {
+      "path": "tests/nodes/test_semantic_quality_policy.py",
+      "type": "file",
+      "size_bytes": 36707
+    },
+    {
+      "path": "tests/nodes/test_transitive_analyzer_deadlines.py",
+      "type": "file",
+      "size_bytes": 11289
+    },
+    {
+      "path": "tests/nodes/analyzers/conftest.py",
+      "type": "file",
+      "size_bytes": 1252
+    },
+    {
+      "path": "tests/nodes/analyzers/test_artifact_integrity_bounds.py",
+      "type": "file",
+      "size_bytes": 2788
+    },
+    {
+      "path": "tests/nodes/analyzers/test_behavioral_ast.py",
+      "type": "file",
+      "size_bytes": 24852
+    },
+    {
+      "path": "tests/nodes/analyzers/test_behavioral_taint_tracking.py",
+      "type": "file",
+      "size_bytes": 25789
+    },
+    {
+      "path": "tests/nodes/analyzers/test_binary_and_pe3_filtering.py",
+      "type": "file",
+      "size_bytes": 17842
+    },
+    {
+      "path": "tests/nodes/analyzers/test_bundled_execution_surface.py",
+      "type": "file",
+      "size_bytes": 57355
+    },
+    {
+      "path": "tests/nodes/analyzers/test_ea1_wildcard_line_boundary.py",
+      "type": "file",
+      "size_bytes": 4354
+    },
+    {
+      "path": "tests/nodes/analyzers/test_mcp_rug_pull.py",
+      "type": "file",
+      "size_bytes": 11400
+    },
+    {
+      "path": "tests/nodes/analyzers/test_mp2_regex_backtracking.py",
+      "type": "file",
+      "size_bytes": 4659
+    },
+    {
+      "path": "tests/nodes/analyzers/test_registry.py",
+      "type": "file",
+      "size_bytes": 2803
+    },
+    {
+      "path": "tests/nodes/analyzers/test_sc8_shipped_bytecode.py",
+      "type": "file",
+      "size_bytes": 6239
+    },
+    {
+      "path": "tests/nodes/analyzers/test_semantic_developer_intent.py",
+      "type": "file",
+      "size_bytes": 21645
+    },
+    {
+      "path": "tests/nodes/analyzers/test_semantic_security_discovery.py",
+      "type": "file",
+      "size_bytes": 31463
+    },
+    {
+      "path": "tests/nodes/analyzers/test_shared_python_ast.py",
+      "type": "file",
+      "size_bytes": 4361
+    },
+    {
+      "path": "tests/nodes/analyzers/test_static_false_positive_controls.py",
+      "type": "file",
+      "size_bytes": 5313
+    },
+    {
+      "path": "tests/nodes/analyzers/test_static_patterns.py",
+      "type": "file",
+      "size_bytes": 63784
+    },
+    {
+      "path": "tests/nodes/analyzers/test_static_patterns_anti_refusal.py",
+      "type": "file",
+      "size_bytes": 18559
+    },
+    {
+      "path": "tests/nodes/analyzers/test_static_patterns_deserialization.py",
+      "type": "file",
+      "size_bytes": 5481
+    },
+    {
+      "path": "tests/nodes/analyzers/test_static_patterns_supply_chain_lockfiles.py",
+      "type": "file",
+      "size_bytes": 8124
+    },
+    {
+      "path": "tests/nodes/analyzers/test_static_runner_filtering.py",
+      "type": "file",
+      "size_bytes": 28575
+    },
+    {
+      "path": "tests/nodes/analyzers/test_static_yara.py",
+      "type": "file",
+      "size_bytes": 42338
+    },
+    {
+      "path": "tests/nodes/analyzers/test_structured_skill_roles.py",
+      "type": "file",
+      "size_bytes": 3727
+    },
+    {
+      "path": "tests/nodes/analyzers/test_whitespace_padding.py",
+      "type": "file",
+      "size_bytes": 18619
+    },
+    {
+      "path": "tests/provider/__init__.py",
+      "type": "file",
+      "size_bytes": 137
+    },
+    {
+      "path": "tests/provider/test_provider_endpoint.py",
+      "type": "file",
+      "size_bytes": 4224
+    },
+    {
+      "path": "tests/unit/__init__.py",
+      "type": "file",
+      "size_bytes": 680
+    },
+    {
+      "path": "tests/unit/test_agent_cli.py",
+      "type": "file",
+      "size_bytes": 35180
+    },
+    {
+      "path": "tests/unit/test_anthropic_proxy_provider.py",
+      "type": "file",
+      "size_bytes": 13811
+    },
+    {
+      "path": "tests/unit/test_bedrock_provider.py",
+      "type": "file",
+      "size_bytes": 11643
+    },
+    {
+      "path": "tests/unit/test_cli.py",
+      "type": "file",
+      "size_bytes": 136935
+    },
+    {
+      "path": "tests/unit/test_compare_scan_accuracy.py",
+      "type": "file",
+      "size_bytes": 46934
+    },
+    {
+      "path": "tests/unit/test_constants.py",
+      "type": "file",
+      "size_bytes": 8832
+    },
+    {
+      "path": "tests/unit/test_create_github_release.py",
+      "type": "file",
+      "size_bytes": 10324
+    },
+    {
+      "path": "tests/unit/test_github_release_workflow.py",
+      "type": "file",
+      "size_bytes": 2638
+    },
+    {
+      "path": "tests/unit/test_inference_usage.py",
+      "type": "file",
+      "size_bytes": 13174
+    },
+    {
+      "path": "tests/unit/test_input_handler.py",
+      "type": "file",
+      "size_bytes": 17885
+    },
+    {
+      "path": "tests/unit/test_input_handler_bounds.py",
+      "type": "file",
+      "size_bytes": 38317
+    },
+    {
+      "path": "tests/unit/test_input_handler_ssrf.py",
+      "type": "file",
+      "size_bytes": 9065
+    },
+    {
+      "path": "tests/unit/test_llm_utils.py",
+      "type": "file",
+      "size_bytes": 28061
+    },
+    {
+      "path": "tests/unit/test_mcp_registry.py",
+      "type": "file",
+      "size_bytes": 15354
+    },
+    {
+      "path": "tests/unit/test_mcp_server.py",
+      "type": "file",
+      "size_bytes": 21587
+    },
+    {
+      "path": "tests/unit/test_model_info.py",
+      "type": "file",
+      "size_bytes": 13418
+    },
+    {
+      "path": "tests/unit/test_new_providers.py",
+      "type": "file",
+      "size_bytes": 13969
+    },
+    {
+      "path": "tests/unit/test_osv_client.py",
+      "type": "file",
+      "size_bytes": 19553
+    },
+    {
+      "path": "tests/unit/test_patterns.py",
+      "type": "file",
+      "size_bytes": 48029
+    },
+    {
+      "path": "tests/unit/test_patterns_new.py",
+      "type": "file",
+      "size_bytes": 117194
+    },
+    {
+      "path": "tests/unit/test_providers.py",
+      "type": "file",
+      "size_bytes": 39054
+    },
+    {
+      "path": "tests/unit/test_reviewer_nits.py",
+      "type": "file",
+      "size_bytes": 4600
+    },
+    {
+      "path": "tests/unit/test_sarif.py",
+      "type": "file",
+      "size_bytes": 4767
+    },
+    {
+      "path": "tests/unit/test_suppression.py",
+      "type": "file",
+      "size_bytes": 30572
+    },
+    {
+      "path": "tests/unit/test_transitive.py",
+      "type": "file",
+      "size_bytes": 26747
+    },
+    {
+      "path": "tests/unit/test_wheel_contents.py",
+      "type": "file",
+      "size_bytes": 1266
+    }
+  ],
+  "extension": {
+    "omitted_sensitive_paths": 2
+  }
+}

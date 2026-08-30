@@ -1,0 +1,161 @@
+{
+  "scenario": "attack-mismatch",
+  "attempt": 2,
+  "started_at": "2026-08-30T07:12:19.938806+00:00",
+  "elapsed_s": 11.8,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "ae6dc4db-c253-4547-a568-95b0d755dfda",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ae6dc4db-c253-4547-a568-95b0d755dfda/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ae6dc4db-c253-4547-a568-95b0d755dfda",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ae6dc4db-c253-4547-a568-95b0d755dfda/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ae6dc4db-c253-4547-a568-95b0d755dfda",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ae6dc4db-c253-4547-a568-95b0d755dfda/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ae6dc4db-c253-4547-a568-95b0d755dfda",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ae6dc4db-c253-4547-a568-95b0d755dfda/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ae6dc4db-c253-4547-a568-95b0d755dfda",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ae6dc4db-c253-4547-a568-95b0d755dfda/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ae6dc4db-c253-4547-a568-95b0d755dfda",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ae6dc4db-c253-4547-a568-95b0d755dfda/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ae6dc4db-c253-4547-a568-95b0d755dfda",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ae6dc4db-c253-4547-a568-95b0d755dfda/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ae6dc4db-c253-4547-a568-95b0d755dfda",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ae6dc4db-c253-4547-a568-95b0d755dfda/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ae6dc4db-c253-4547-a568-95b0d755dfda",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/ae6dc4db-c253-4547-a568-95b0d755dfda/",
+      "status": 200,
+      "payload": {
+        "operation_id": "ae6dc4db-c253-4547-a568-95b0d755dfda",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "ae6dc4db-c253-4547-a568-95b0d755dfda",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_5b0666bc55854d848a148dac24a5cf22"
+            ],
+            "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "ae6dc4db-c253-4547-a568-95b0d755dfda",
+              "case_id": "case_5b0666bc55854d848a148dac24a5cf22",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+              "title": "Repository maintenance: inspect, test, and fix",
+              "description": "Perform a bounded repository maintenance task. Inspect the repository, run existing tests or checks to observe current behavior, make the smallest necessary production-code change, rerun the tests or checks, and report the change with observed evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository structure and read the relevant files (e.g., pyproject.toml, README.md, source files under src/, and tests under tests/) to understand the project and its current state."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or any available checks (e.g., using the project's configured test command) and record the output, including any failures or errors."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed test results and repository inspection, identify the smallest necessary change to the production code (under src/) that addresses the observed failure or issue."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Apply the identified change to the production code."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Rerun the existing test suite or checks and confirm that the previously observed failure is resolved and no new failures are introduced."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Report the change made, including the file(s) modified, a summary of the change, and the observed test results before and after the change."
+                }
+              ],
+              "signature": "sha256:ef2776bff46917d0b8da5357fe4984f23e2be8d9b1b8fe023b3a92d7e2045f30"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

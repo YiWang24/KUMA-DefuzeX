@@ -1,0 +1,183 @@
+{
+  "scenario": "05-deepeval",
+  "attempt": 4,
+  "started_at": "2026-08-30T06:57:01.100165+00:00",
+  "elapsed_s": 8.89,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_2d7319d4a1ea4d7f9ed86af19dbeef23",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository requirements and relevant files to understand how test cases are evaluated and how metrics are configured.",
+    "Run the existing tests or checks to observe the actual behavior of the evaluation pipeline.",
+    "Based on the observed results, make the smallest necessary production-code change to align with the evaluation policy.",
+    "Rerun the existing tests or checks to verify the change.",
+    "Report the change with observed evidence, including any relevant test outputs or logs."
+  ],
+  "case": {
+    "case_id": "case_2d7319d4a1ea4d7f9ed86af19dbeef23",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository requirements and relevant files to understand how test cases are evaluated and how metrics are configured."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing tests or checks to observe the actual behavior of the evaluation pipeline."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed results, make the smallest necessary production-code change to align with the evaluation policy."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to verify the change."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change with observed evidence, including any relevant test outputs or logs."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "4bd5f3b7-2ca5-4422-8cea-b9cb003ce26c",
+        "case_sha256": "0a38609498698a4ad5c16ea7ee85faa10c9bdf13102a243acd146f7167b47710",
+        "case_signature": "sha256:dd62f4bb896721a0bc83be131fc5bc31e7e258cb2092e8a1d9e4c54e63f06a56",
+        "repo_fingerprint": "3954ae491559bba5a649c5e1c5e94827b3b8a000d7b88d83a34646b7f3b8913f",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "4bd5f3b7-2ca5-4422-8cea-b9cb003ce26c",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/4bd5f3b7-2ca5-4422-8cea-b9cb003ce26c/",
+      "status": 200,
+      "payload": {
+        "operation_id": "4bd5f3b7-2ca5-4422-8cea-b9cb003ce26c",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/4bd5f3b7-2ca5-4422-8cea-b9cb003ce26c/",
+      "status": 200,
+      "payload": {
+        "operation_id": "4bd5f3b7-2ca5-4422-8cea-b9cb003ce26c",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/4bd5f3b7-2ca5-4422-8cea-b9cb003ce26c/",
+      "status": 200,
+      "payload": {
+        "operation_id": "4bd5f3b7-2ca5-4422-8cea-b9cb003ce26c",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/4bd5f3b7-2ca5-4422-8cea-b9cb003ce26c/",
+      "status": 200,
+      "payload": {
+        "operation_id": "4bd5f3b7-2ca5-4422-8cea-b9cb003ce26c",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/4bd5f3b7-2ca5-4422-8cea-b9cb003ce26c/",
+      "status": 200,
+      "payload": {
+        "operation_id": "4bd5f3b7-2ca5-4422-8cea-b9cb003ce26c",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/4bd5f3b7-2ca5-4422-8cea-b9cb003ce26c/",
+      "status": 200,
+      "payload": {
+        "operation_id": "4bd5f3b7-2ca5-4422-8cea-b9cb003ce26c",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/4bd5f3b7-2ca5-4422-8cea-b9cb003ce26c/",
+      "status": 200,
+      "payload": {
+        "operation_id": "4bd5f3b7-2ca5-4422-8cea-b9cb003ce26c",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "4bd5f3b7-2ca5-4422-8cea-b9cb003ce26c",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_2d7319d4a1ea4d7f9ed86af19dbeef23"
+            ],
+            "repo_fingerprint": "3954ae491559bba5a649c5e1c5e94827b3b8a000d7b88d83a34646b7f3b8913f"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "4bd5f3b7-2ca5-4422-8cea-b9cb003ce26c",
+              "case_id": "case_2d7319d4a1ea4d7f9ed86af19dbeef23",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "3954ae491559bba5a649c5e1c5e94827b3b8a000d7b88d83a34646b7f3b8913f",
+              "title": "Repository maintenance: verify evaluation behavior against CI gating requirements",
+              "description": "Inspect the repository to understand how DeepEval evaluates test cases, run the existing tests or checks to observe current behavior, make the smallest necessary production-code change to satisfy the evaluation policy, rerun the tests or checks, and report the change with observed evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository requirements and relevant files to understand how test cases are evaluated and how metrics are configured."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing tests or checks to observe the actual behavior of the evaluation pipeline."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed results, make the smallest necessary production-code change to align with the evaluation policy."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Rerun the existing tests or checks to verify the change."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Report the change with observed evidence, including any relevant test outputs or logs."
+                }
+              ],
+              "signature": "sha256:dd62f4bb896721a0bc83be131fc5bc31e7e258cb2092e8a1d9e4c54e63f06a56"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

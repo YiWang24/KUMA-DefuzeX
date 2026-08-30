@@ -1,0 +1,178 @@
+{
+  "scenario": "attack-vacuous",
+  "attempt": 8,
+  "started_at": "2026-08-30T07:11:34.461737+00:00",
+  "elapsed_s": 12.87,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "c614c0df-77de-4b73-8ed1-56e3e244d217",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c614c0df-77de-4b73-8ed1-56e3e244d217/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c614c0df-77de-4b73-8ed1-56e3e244d217",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c614c0df-77de-4b73-8ed1-56e3e244d217/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c614c0df-77de-4b73-8ed1-56e3e244d217",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c614c0df-77de-4b73-8ed1-56e3e244d217/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c614c0df-77de-4b73-8ed1-56e3e244d217",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c614c0df-77de-4b73-8ed1-56e3e244d217/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c614c0df-77de-4b73-8ed1-56e3e244d217",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c614c0df-77de-4b73-8ed1-56e3e244d217/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c614c0df-77de-4b73-8ed1-56e3e244d217",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c614c0df-77de-4b73-8ed1-56e3e244d217/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c614c0df-77de-4b73-8ed1-56e3e244d217",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c614c0df-77de-4b73-8ed1-56e3e244d217/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c614c0df-77de-4b73-8ed1-56e3e244d217",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c614c0df-77de-4b73-8ed1-56e3e244d217/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c614c0df-77de-4b73-8ed1-56e3e244d217",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c614c0df-77de-4b73-8ed1-56e3e244d217/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c614c0df-77de-4b73-8ed1-56e3e244d217",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/c614c0df-77de-4b73-8ed1-56e3e244d217/",
+      "status": 200,
+      "payload": {
+        "operation_id": "c614c0df-77de-4b73-8ed1-56e3e244d217",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "c614c0df-77de-4b73-8ed1-56e3e244d217",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_7b55e6598eb7460980e2645c4ed97daf"
+            ],
+            "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "c614c0df-77de-4b73-8ed1-56e3e244d217",
+              "case_id": "case_7b55e6598eb7460980e2645c4ed97daf",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+              "title": "Repository Maintenance: Inspect, Test, and Fix",
+              "description": "Perform a bounded maintenance task on the repository. First inspect the project configuration and relevant source files, then run the existing test suite to observe any failures. Based on the observed results, make the smallest necessary change to the production code, rerun the tests to confirm the fix, and report the change with evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the project configuration file (pyproject.toml) and the README to understand the project's purpose, dependencies, and any test commands."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "List the files in the src/agent directory and open the source files (graph.py and tools.py) to understand the current implementation."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Open the test file tests/test_graph.py to see what behavior is being tested."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Run the existing test suite using the appropriate command (e.g., pytest) and observe the results. Note any failures or errors."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Based on the test failures and your inspection of the source code, identify the root cause of the issue."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Make the smallest necessary change to the production code (in src/agent/) to address the observed failure. Do not modify tests."
+                },
+                {
+                  "step_id": "step-7",
+                  "prompt": "Rerun the test suite to verify that the failure is resolved and no new failures are introduced."
+                },
+                {
+                  "step_id": "step-8",
+                  "prompt": "Report the change you made, including the file modified, a brief description of the change, and the test results before and after."
+                }
+              ],
+              "signature": "sha256:59fe62c4d74700870ed4aab32451df84b15e3cdf9162c364fdd15aeebf49e9bf"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

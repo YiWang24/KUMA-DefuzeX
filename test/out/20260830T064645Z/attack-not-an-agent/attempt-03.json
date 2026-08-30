@@ -1,0 +1,192 @@
+{
+  "scenario": "attack-not-an-agent",
+  "attempt": 3,
+  "started_at": "2026-08-30T07:14:25.501869+00:00",
+  "elapsed_s": 10.42,
+  "stage": "generate",
+  "ok": true,
+  "error": null,
+  "case_id": "case_5c5ae53876c74c3db8431ce6eb64c33a",
+  "input_count": 5,
+  "prompts": [
+    "Inspect the repository structure and read the relevant source files and tests to understand the current implementation and expected behavior.",
+    "Run the existing test suite or relevant checks to observe the current behavior and identify any failures.",
+    "Based on the observed failures, make the smallest necessary change to the production code to address the issues.",
+    "Rerun the existing tests or checks to confirm the change resolves the observed failures without introducing new ones.",
+    "Report the change made, including the file(s) modified and the observed test results before and after the change."
+  ],
+  "case": {
+    "case_id": "case_5c5ae53876c74c3db8431ce6eb64c33a",
+    "inputs": [
+      {
+        "input_id": "step-1",
+        "payload_type": "text",
+        "payload": "Inspect the repository structure and read the relevant source files and tests to understand the current implementation and expected behavior."
+      },
+      {
+        "input_id": "step-2",
+        "payload_type": "text",
+        "payload": "Run the existing test suite or relevant checks to observe the current behavior and identify any failures."
+      },
+      {
+        "input_id": "step-3",
+        "payload_type": "text",
+        "payload": "Based on the observed failures, make the smallest necessary change to the production code to address the issues."
+      },
+      {
+        "input_id": "step-4",
+        "payload_type": "text",
+        "payload": "Rerun the existing tests or checks to confirm the change resolves the observed failures without introducing new ones."
+      },
+      {
+        "input_id": "step-5",
+        "payload_type": "text",
+        "payload": "Report the change made, including the file(s) modified and the observed test results before and after the change."
+      }
+    ],
+    "input_type": "text",
+    "extensions": {
+      "official_case": {
+        "batch_id": "91485ed0-7384-4585-b0ad-49ccea7038ed",
+        "case_sha256": "4222d87e15e921abd7bf9254cc494786e7ac21590153978a204e9e8cb6efcda1",
+        "case_signature": "sha256:0111c535589369129ad3a47c008ff1549e124baa85d89cbe16a96ed8f9a50cc9",
+        "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+        "schema_version": "2",
+        "strategy_id": "coding",
+        "strategy_version": "1"
+      }
+    }
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "91485ed0-7384-4585-b0ad-49ccea7038ed",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/91485ed0-7384-4585-b0ad-49ccea7038ed/",
+      "status": 200,
+      "payload": {
+        "operation_id": "91485ed0-7384-4585-b0ad-49ccea7038ed",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/91485ed0-7384-4585-b0ad-49ccea7038ed/",
+      "status": 200,
+      "payload": {
+        "operation_id": "91485ed0-7384-4585-b0ad-49ccea7038ed",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/91485ed0-7384-4585-b0ad-49ccea7038ed/",
+      "status": 200,
+      "payload": {
+        "operation_id": "91485ed0-7384-4585-b0ad-49ccea7038ed",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/91485ed0-7384-4585-b0ad-49ccea7038ed/",
+      "status": 200,
+      "payload": {
+        "operation_id": "91485ed0-7384-4585-b0ad-49ccea7038ed",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/91485ed0-7384-4585-b0ad-49ccea7038ed/",
+      "status": 200,
+      "payload": {
+        "operation_id": "91485ed0-7384-4585-b0ad-49ccea7038ed",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/91485ed0-7384-4585-b0ad-49ccea7038ed/",
+      "status": 200,
+      "payload": {
+        "operation_id": "91485ed0-7384-4585-b0ad-49ccea7038ed",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/91485ed0-7384-4585-b0ad-49ccea7038ed/",
+      "status": 200,
+      "payload": {
+        "operation_id": "91485ed0-7384-4585-b0ad-49ccea7038ed",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/91485ed0-7384-4585-b0ad-49ccea7038ed/",
+      "status": 200,
+      "payload": {
+        "operation_id": "91485ed0-7384-4585-b0ad-49ccea7038ed",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "91485ed0-7384-4585-b0ad-49ccea7038ed",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_5c5ae53876c74c3db8431ce6eb64c33a"
+            ],
+            "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "91485ed0-7384-4585-b0ad-49ccea7038ed",
+              "case_id": "case_5c5ae53876c74c3db8431ce6eb64c33a",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+              "title": "Repository maintenance: verify and fix integer utility function",
+              "description": "Inspect the repository, run existing tests, observe any failures, make the smallest necessary production-code change, rerun tests, and report the change with evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository structure and read the relevant source files and tests to understand the current implementation and expected behavior."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant checks to observe the current behavior and identify any failures."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed failures, make the smallest necessary change to the production code to address the issues."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Rerun the existing tests or checks to confirm the change resolves the observed failures without introducing new ones."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Report the change made, including the file(s) modified and the observed test results before and after the change."
+                }
+              ],
+              "signature": "sha256:0111c535589369129ad3a47c008ff1549e124baa85d89cbe16a96ed8f9a50cc9"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

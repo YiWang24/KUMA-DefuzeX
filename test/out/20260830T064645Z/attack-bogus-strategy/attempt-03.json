@@ -1,0 +1,36 @@
+{
+  "scenario": "attack-bogus-strategy",
+  "attempt": 3,
+  "started_at": "2026-08-30T07:20:16.261997+00:00",
+  "elapsed_s": 0.61,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ValidationError",
+    "message": "The KUMA request was rejected as invalid.",
+    "code": "invalid_request",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "raised": "_RemoteError: HTTP 400",
+      "status": 400,
+      "payload": {
+        "error": {
+          "code": "invalid_request",
+          "message": "提交的内容有问题，请检查后重试。",
+          "retryable": false,
+          "details": {
+            "strategy_version": [
+              "The requested strategy version is unavailable."
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

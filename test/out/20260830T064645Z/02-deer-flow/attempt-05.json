@@ -1,0 +1,152 @@
+{
+  "scenario": "02-deer-flow",
+  "attempt": 5,
+  "started_at": "2026-08-30T06:50:11.447312+00:00",
+  "elapsed_s": 11.35,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "a2266571-18c8-4eae-97bd-afbda3b2b4c3",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a2266571-18c8-4eae-97bd-afbda3b2b4c3/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a2266571-18c8-4eae-97bd-afbda3b2b4c3",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a2266571-18c8-4eae-97bd-afbda3b2b4c3/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a2266571-18c8-4eae-97bd-afbda3b2b4c3",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a2266571-18c8-4eae-97bd-afbda3b2b4c3/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a2266571-18c8-4eae-97bd-afbda3b2b4c3",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a2266571-18c8-4eae-97bd-afbda3b2b4c3/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a2266571-18c8-4eae-97bd-afbda3b2b4c3",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a2266571-18c8-4eae-97bd-afbda3b2b4c3/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a2266571-18c8-4eae-97bd-afbda3b2b4c3",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a2266571-18c8-4eae-97bd-afbda3b2b4c3/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a2266571-18c8-4eae-97bd-afbda3b2b4c3",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a2266571-18c8-4eae-97bd-afbda3b2b4c3/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a2266571-18c8-4eae-97bd-afbda3b2b4c3",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/a2266571-18c8-4eae-97bd-afbda3b2b4c3/",
+      "status": 200,
+      "payload": {
+        "operation_id": "a2266571-18c8-4eae-97bd-afbda3b2b4c3",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "a2266571-18c8-4eae-97bd-afbda3b2b4c3",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_4dcd0b86ea8744c2af844f4251f29e89"
+            ],
+            "repo_fingerprint": "059b0c34b2db41a17327de02333aa5be6892cb5cb9ceba646284774dc76509ee"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "a2266571-18c8-4eae-97bd-afbda3b2b4c3",
+              "case_id": "case_4dcd0b86ea8744c2af844f4251f29e89",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "059b0c34b2db41a17327de02333aa5be6892cb5cb9ceba646284774dc76509ee",
+              "title": "Repository maintenance: inspect, test, and fix a failing check",
+              "description": "Perform a bounded repository-maintenance task. Inspect the repository to understand its structure and requirements, run the existing tests or checks to observe the current failure, make the smallest necessary production-code change, rerun the tests or checks to confirm the fix, and report the change with observed evidence.",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "Inspect the repository structure and identify the relevant requirements, configuration, and source files. Do not modify any files yet."
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "Run the existing test suite or relevant checks to observe the current failure. Record the exact command used and the observed output, including any error messages."
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "Based on the observed failure, identify the smallest necessary change to production code that would address the issue. Do not modify tests or configuration unless required by the observed failure."
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "Apply the identified change to the production code."
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "Rerun the same test suite or checks to verify that the failure is resolved. Record the command and output."
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "Report the change made, the evidence from before and after the change, and any remaining observations."
+                }
+              ],
+              "signature": "sha256:73772b6d82750ed3504e37c2aab35616f7f6b58da5c7613062b78bc320c45cdb"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

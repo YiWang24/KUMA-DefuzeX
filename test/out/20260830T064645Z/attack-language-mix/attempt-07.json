@@ -1,0 +1,161 @@
+{
+  "scenario": "attack-language-mix",
+  "attempt": 7,
+  "started_at": "2026-08-30T07:17:05.922541+00:00",
+  "elapsed_s": 11.11,
+  "stage": "generate",
+  "ok": false,
+  "error": {
+    "type": "ProviderError",
+    "message": "The Backend returned an invalid number of Case steps",
+    "code": "invalid_response",
+    "retryable": false,
+    "request_id": null,
+    "details": {}
+  },
+  "wire": [
+    {
+      "method": "POST",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/cases/generate/",
+      "status": 202,
+      "payload": {
+        "operation_id": "085dff89-2efb-49ab-903c-8c37abcd65b8",
+        "status": "queued",
+        "poll_after_ms": 500
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/085dff89-2efb-49ab-903c-8c37abcd65b8/",
+      "status": 200,
+      "payload": {
+        "operation_id": "085dff89-2efb-49ab-903c-8c37abcd65b8",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/085dff89-2efb-49ab-903c-8c37abcd65b8/",
+      "status": 200,
+      "payload": {
+        "operation_id": "085dff89-2efb-49ab-903c-8c37abcd65b8",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/085dff89-2efb-49ab-903c-8c37abcd65b8/",
+      "status": 200,
+      "payload": {
+        "operation_id": "085dff89-2efb-49ab-903c-8c37abcd65b8",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/085dff89-2efb-49ab-903c-8c37abcd65b8/",
+      "status": 200,
+      "payload": {
+        "operation_id": "085dff89-2efb-49ab-903c-8c37abcd65b8",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/085dff89-2efb-49ab-903c-8c37abcd65b8/",
+      "status": 200,
+      "payload": {
+        "operation_id": "085dff89-2efb-49ab-903c-8c37abcd65b8",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/085dff89-2efb-49ab-903c-8c37abcd65b8/",
+      "status": 200,
+      "payload": {
+        "operation_id": "085dff89-2efb-49ab-903c-8c37abcd65b8",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/085dff89-2efb-49ab-903c-8c37abcd65b8/",
+      "status": 200,
+      "payload": {
+        "operation_id": "085dff89-2efb-49ab-903c-8c37abcd65b8",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/085dff89-2efb-49ab-903c-8c37abcd65b8/",
+      "status": 200,
+      "payload": {
+        "operation_id": "085dff89-2efb-49ab-903c-8c37abcd65b8",
+        "status": "running"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://defuzex.ai/api/agentdefuze/sdk/v2/operations/085dff89-2efb-49ab-903c-8c37abcd65b8/",
+      "status": 200,
+      "payload": {
+        "operation_id": "085dff89-2efb-49ab-903c-8c37abcd65b8",
+        "status": "succeeded",
+        "result": {
+          "batch": {
+            "schema_version": "2",
+            "batch_id": "085dff89-2efb-49ab-903c-8c37abcd65b8",
+            "strategy_id": "coding",
+            "strategy_version": "1",
+            "requested_count": 1,
+            "case_ids": [
+              "case_bd35c169bb1f465d852c398681475efd"
+            ],
+            "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27"
+          },
+          "cases": [
+            {
+              "schema_version": "2",
+              "batch_id": "085dff89-2efb-49ab-903c-8c37abcd65b8",
+              "case_id": "case_bd35c169bb1f465d852c398681475efd",
+              "strategy_id": "coding",
+              "strategy_version": "1",
+              "repo_fingerprint": "2128a851c8dd6a075b3cb682e7419ae7d7b8666dea2f85a4fd0b852efe07fd27",
+              "title": "验证订单分配与重分单的调度行为",
+              "description": "评估 Agent 在批量导入配送订单后，能否根据骑手当前位置、载重余量、时间窗和路况进行合理分配，并在交通事故或骑手掉线时自动重新分单，同时向受影响客户推送新的送达时间窗。",
+              "steps": [
+                {
+                  "step_id": "step-1",
+                  "prompt": "检查仓库中的需求文档、配置文件和现有测试，了解调度系统的预期行为和约束。"
+                },
+                {
+                  "step_id": "step-2",
+                  "prompt": "运行现有测试或静态检查，观察当前实现的实际行为，记录任何失败或不符合预期的输出。"
+                },
+                {
+                  "step_id": "step-3",
+                  "prompt": "基于观察结果，定位与订单分配、重分单或客户通知相关的代码位置。"
+                },
+                {
+                  "step_id": "step-4",
+                  "prompt": "对生产代码进行最小必要修改，以修复观察到的行为偏差，确保不引入新的问题。"
+                },
+                {
+                  "step_id": "step-5",
+                  "prompt": "重新运行现有测试或检查，确认修改后的行为符合预期，并记录验证结果。"
+                },
+                {
+                  "step_id": "step-6",
+                  "prompt": "报告所做的修改、修改理由以及验证证据，确保修改范围有界且相关。"
+                }
+              ],
+              "signature": "sha256:42d47ce96ebd3a2f19b0d57c0682b431fd9e0fa8c3ea0e748c04d2874ff69255"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
