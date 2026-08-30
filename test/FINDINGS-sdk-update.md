@@ -115,6 +115,53 @@ return {"kind": "artifact_snapshot",
 
 ---
 
+## 一点五、"后端只收到哈希、没有内容"修好了吗：没有
+
+这是一次直接检验，不看 schema，只搜字节：把 agent 实际提交的每一段正文取头、中、
+尾三段，去 `POST /sdk/v2/judge/` 的**原始请求体**里做子串搜索。搜不到，就是没传。
+
+```
+agent submitted 3318 chars across 8 fields
+judge POST was 4984 bytes
+fields with ANY fragment present on the wire: 0/8
+```
+
+8 个字段（4 步的 output + 4 步的 log），24 处片段检索，**全部 False**。
+本次判定：`insufficient_evidence`。
+
+### 为什么不是"实现漏了"，而是契约里就没有位置
+
+`runtime_contract.py:36` 的 `_KIND_FIELDS` 穷举了七种组件允许出现的**全部**字段：
+
+| 组件 | 允许字段 | 能装正文吗 |
+|---|---|---|
+| `file_change` | `path` `change_type` `before_sha256` `after_sha256` `size_bytes` | 无 diff 字段 |
+| `tool_call` | `tool_name` `outcome` `arguments_sha256` `result_sha256` | 参数与结果只有哈希 |
+| `command_result` | `command_id` `exit_code` `stdout_sha256` `stderr_sha256` | stdout/stderr 只有哈希 |
+| `test_result` | `suite_id` `outcome` `passed` `failed` `skipped` | 只有计数，无失败信息 |
+| `state_transition` | `state_id` `outcome` `before_sha256` `after_sha256` | 只有哈希 |
+| `artifact_snapshot` | `artifact_id` `path` `sha256` `size_bytes` `media_type` | 无内容字段 |
+| `agent_response_claim` | `claim_id` `claim` `text_sha256` | **agent 的回答只有哈希** |
+
+**七种组件，没有任何一个字段可以承载文本。** 契约层就不允许。所以这不是投影代码的
+疏漏，改一行代码修不了——要修得改 wire schema。
+
+`_claim_component`（`evidence/runtime.py:184`）是这件事最集中的体现：
+
+```python
+def _claim_component(status, output, error):
+    claim_text = output if output is not None else error or ""
+    return {"kind": "agent_response_claim",
+            "claim_id": "submission-response",
+            "claim": "completed" if status == "completed" else "blocked",
+            "text_sha256": _sha256(claim_text)}   # 正文算完哈希即弃
+```
+
+它拿到了完整的 `output`，算出哈希，然后把正文丢掉。而 `claim` 取自 `status`，
+不取自内容——这就是第三节里"拒绝一切的 agent 被表述为 completed"的来源。
+
+---
+
 ## 二、判定由 Case 步数决定，与 agent 行为无关
 
 新 SDK 上一共判成功 12 条 Run（另有若干条在 case 生成阶段失败）。

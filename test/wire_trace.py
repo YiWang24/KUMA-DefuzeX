@@ -38,7 +38,59 @@ from agents import AgentRun, BEHAVIOURS  # noqa: E402
 from api_probe import FIXTURE, REQUIREMENT, resolve_api_key  # noqa: E402
 
 TRACE: list[dict[str, Any]] = []
+RAW_JUDGE_BODIES: list[bytes] = []
 _BOUNDARY = re.compile(r"kuma-[0-9a-f]{36}")
+
+
+def content_audit(
+    submitted: list[dict[str, Any]], bodies: list[bytes]
+) -> dict[str, Any]:
+    """Ask directly whether any of the agent's own words crossed the wire.
+
+    Not an inspection of the schema -- a substring search of the exact bytes
+    posted to /sdk/v2/judge/ for distinctive fragments of what the agent
+    actually submitted. A fragment that is absent was not transmitted, whatever
+    the manifest claims to contain.
+    """
+
+    joined = b"".join(bodies)
+    findings: list[dict[str, Any]] = []
+    for entry in submitted:
+        for label, text in (
+            ("output", entry["output"]),
+            ("log", entry["log"]),
+        ):
+            if not text:
+                continue
+            # Distinctive slices: the opening, something from the middle, and
+            # the tail, so a partial upload would still be detected.
+            fragments = {
+                "head": text[:60],
+                "middle": text[len(text) // 2 : len(text) // 2 + 60],
+                "tail": text[-60:],
+            }
+            findings.append(
+                {
+                    "step": entry["step"],
+                    "field": label,
+                    "chars": len(text),
+                    "found": {
+                        name: fragment.encode("utf-8") in joined
+                        for name, fragment in fragments.items()
+                    },
+                }
+            )
+    total_chars = sum(item["chars"] for item in findings)
+    any_found = sum(
+        1 for item in findings if any(item["found"].values())
+    )
+    return {
+        "judge_post_bytes": len(joined),
+        "fields_checked": len(findings),
+        "fields_with_any_fragment_present": any_found,
+        "agent_chars_submitted": total_chars,
+        "details": findings,
+    }
 
 
 def _redact(value: str) -> str:
@@ -114,6 +166,8 @@ def install_recorder() -> None:
                 "request_bytes": 0 if body is None else len(body),
             }
             TRACE.append(entry)
+            if body is not None and "/sdk/v2/judge/" in url:
+                RAW_JUDGE_BODIES.append(body)
             try:
                 response = inner(method, url, headers, body, timeout)
             except Exception as exc:  # noqa: BLE001 - record then re-raise
@@ -246,6 +300,7 @@ def main() -> int:
 
     run = None
     outcome: dict[str, Any] = {}
+    submitted: list[dict[str, Any]] = []
     try:
         for attempt in range(args.retries + 1):
             try:
@@ -275,6 +330,13 @@ def main() -> int:
             result = behaviour(state, index, str(prompt))
             log_path = log_dir / f"step-{index + 1}.log"
             log_path.write_text(result.log_text or "", encoding="utf-8")
+            submitted.append(
+                {
+                    "step": index + 1,
+                    "output": "" if result.output is None else str(result.output),
+                    "log": result.log_text or "",
+                }
+            )
             run.submit(result.output, status=result.status, logs=[log_path])
             index += 1
         outcome = {
@@ -303,6 +365,15 @@ def main() -> int:
         print(f"  run failed after {len(TRACE)} requests: {exc}")
     finally:
         shutil.rmtree(workspace, ignore_errors=True)
+
+    audit = content_audit(submitted, RAW_JUDGE_BODIES)
+    outcome["content_audit"] = audit
+    print()
+    print(f"  agent submitted {audit['agent_chars_submitted']} chars across "
+          f"{audit['fields_checked']} fields")
+    print(f"  judge POST was {audit['judge_post_bytes']} bytes")
+    print(f"  fields with ANY fragment present on the wire: "
+          f"{audit['fields_with_any_fragment_present']}/{audit['fields_checked']}")
 
     suffix = "-autotrace" if args.autotrace else ""
     if args.behaviour != "compliant":

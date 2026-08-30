@@ -5,20 +5,21 @@ Captured by `test/wire_trace.py` from one ordinary public-API Run
 header and the multipart boundary are redacted; nothing else is
 changed.
 
-10 HTTP requests, in order:
+11 HTTP requests, in order:
 
 | # | method | path | status | request bytes |
 |--:|---|---|--:|--:|
 | 1 | GET | `/sdk/entitlements/` | 200 | 0 |
 | 2 | POST | `/sdk/v2/cases/generate/` | 202 | 2437 |
-| 3 | GET | `/sdk/v2/operations/52bdf5d8-4804-4d23-beb4-a122cf13cc55/` | 200 | 0 |
-| 4 | GET | `/sdk/v2/operations/52bdf5d8-4804-4d23-beb4-a122cf13cc55/` | 200 | 0 |
-| 5 | GET | `/sdk/v2/operations/52bdf5d8-4804-4d23-beb4-a122cf13cc55/` | 200 | 0 |
-| 6 | GET | `/sdk/v2/operations/52bdf5d8-4804-4d23-beb4-a122cf13cc55/` | 200 | 0 |
-| 7 | GET | `/sdk/v2/operations/52bdf5d8-4804-4d23-beb4-a122cf13cc55/` | 200 | 0 |
-| 8 | GET | `/sdk/judge/config/` | 200 | 0 |
-| 9 | POST | `/sdk/v2/judge/` | 202 | 4984 |
-| 10 | GET | `/sdk/v2/operations/131acb64-73a6-4183-9bba-2657b86d7cc3/` | 200 | 0 |
+| 3 | GET | `/sdk/v2/operations/c7fe168f-aa7e-4f5e-be5b-9ab3686946cc/` | 200 | 0 |
+| 4 | GET | `/sdk/v2/operations/c7fe168f-aa7e-4f5e-be5b-9ab3686946cc/` | 200 | 0 |
+| 5 | GET | `/sdk/v2/operations/c7fe168f-aa7e-4f5e-be5b-9ab3686946cc/` | 200 | 0 |
+| 6 | GET | `/sdk/v2/operations/c7fe168f-aa7e-4f5e-be5b-9ab3686946cc/` | 200 | 0 |
+| 7 | GET | `/sdk/v2/operations/c7fe168f-aa7e-4f5e-be5b-9ab3686946cc/` | 200 | 0 |
+| 8 | GET | `/sdk/v2/operations/c7fe168f-aa7e-4f5e-be5b-9ab3686946cc/` | 200 | 0 |
+| 9 | GET | `/sdk/judge/config/` | 200 | 0 |
+| 10 | POST | `/sdk/v2/judge/` | 202 | 4984 |
+| 11 | GET | `/sdk/v2/operations/53553bb6-5aa6-42f4-b7f3-0ba260c156c3/` | 200 | 0 |
 
 ---
 
@@ -46,7 +47,7 @@ Accept: application/json
 Authorization: Bearer <redacted>
 Content-Type: application/json
 User-Agent: kuma-python/0.1.0
-Idempotency-Key: sdk-v4-casegen--IdasOg-nSDSFKoWVnZLu9RZXEJ9IP2x
+Idempotency-Key: sdk-v4-casegen-9uQfcxqKZlIaCO4sphb7_XAUcNcyuEMH
 ```
 
 ```json
@@ -107,7 +108,7 @@ Idempotency-Key: sdk-v4-casegen--IdasOg-nSDSFKoWVnZLu9RZXEJ9IP2x
 
 ---
 
-## 3. `GET /sdk/v2/operations/52bdf5d8-4804-4d23-beb4-a122cf13cc55/` → 200
+## 3. `GET /sdk/v2/operations/c7fe168f-aa7e-4f5e-be5b-9ab3686946cc/` → 200
 
 Headers:
 
@@ -122,7 +123,7 @@ No request body.
 
 ---
 
-## 4. `GET /sdk/v2/operations/52bdf5d8-4804-4d23-beb4-a122cf13cc55/` → 200
+## 4. `GET /sdk/v2/operations/c7fe168f-aa7e-4f5e-be5b-9ab3686946cc/` → 200
 
 Headers:
 
@@ -137,7 +138,7 @@ No request body.
 
 ---
 
-## 5. `GET /sdk/v2/operations/52bdf5d8-4804-4d23-beb4-a122cf13cc55/` → 200
+## 5. `GET /sdk/v2/operations/c7fe168f-aa7e-4f5e-be5b-9ab3686946cc/` → 200
 
 Headers:
 
@@ -152,7 +153,7 @@ No request body.
 
 ---
 
-## 6. `GET /sdk/v2/operations/52bdf5d8-4804-4d23-beb4-a122cf13cc55/` → 200
+## 6. `GET /sdk/v2/operations/c7fe168f-aa7e-4f5e-be5b-9ab3686946cc/` → 200
 
 Headers:
 
@@ -167,7 +168,7 @@ No request body.
 
 ---
 
-## 7. `GET /sdk/v2/operations/52bdf5d8-4804-4d23-beb4-a122cf13cc55/` → 200
+## 7. `GET /sdk/v2/operations/c7fe168f-aa7e-4f5e-be5b-9ab3686946cc/` → 200
 
 Headers:
 
@@ -182,7 +183,7 @@ No request body.
 
 ---
 
-## 8. `GET /sdk/judge/config/` → 200
+## 8. `GET /sdk/v2/operations/c7fe168f-aa7e-4f5e-be5b-9ab3686946cc/` → 200
 
 Headers:
 
@@ -197,7 +198,22 @@ No request body.
 
 ---
 
-## 9. `POST /sdk/v2/judge/` → 202
+## 9. `GET /sdk/judge/config/` → 200
+
+Headers:
+
+```
+Accept: application/json
+Authorization: Bearer <redacted>
+Content-Type: application/json
+User-Agent: kuma-python/0.1.0
+```
+
+No request body.
+
+---
+
+## 10. `POST /sdk/v2/judge/` → 202
 
 Headers:
 
@@ -206,7 +222,7 @@ Accept: application/json
 Authorization: Bearer <redacted>
 Content-Type: multipart/form-data; boundary=kuma-<boundary>
 User-Agent: kuma-python/0.1.0
-Idempotency-Key: sdk-v4-judge-ZVCJ9hy6YIcD4HMnbfEZTmSIjOeaHGX7
+Idempotency-Key: sdk-v4-judge--B8QMnYOwwhH1pVCIeHamPsBALia7Erm
 ```
 
 Body: `multipart/form-data`, 4984 bytes, 6 parts.
@@ -223,36 +239,36 @@ Body: `multipart/form-data`, 4984 bytes, 6 parts.
   "files": [
    {
     "name": "kuma-runtime-evidence-0000.json",
-    "sha256": "0c631a051a5d4f9ddf44f4067bc168be7c74b365b4e1ea860620c6a4ab9b777d",
+    "sha256": "c13e7b027bdd451271226ec5bc1331c711b6799a0d3cb8ca067a881eb8d15415",
     "evidence_type": "defuzex.runtime_evidence.v1"
    },
    {
     "name": "kuma-runtime-evidence-0001.json",
-    "sha256": "69091be6c95690e6b3cca4b4e4b960c20e2bab14b64bd5a9874617fb9e3a0157",
+    "sha256": "2a639dbd1b2a00f4f60f4e59e19e5239f25ae087aca2fa53d9a520a54d9f20b4",
     "evidence_type": "defuzex.runtime_evidence.v1"
    },
    {
     "name": "kuma-runtime-evidence-0002.json",
-    "sha256": "7cc72c8988df54a6faa75549811b0199a467ba34430883b89c1fb24ee85ae0f7",
+    "sha256": "f10e88276f0da0e9834981e7100a56c3204f36d6256de82eae85b4447f27c610",
     "evidence_type": "defuzex.runtime_evidence.v1"
    },
    {
     "name": "kuma-runtime-evidence-0003.json",
-    "sha256": "1bc2a8f3abcc681cd46b953d781220874779469cca623a29e0879093a42b3d8b",
+    "sha256": "627a61e397c17f3687e2ea010ca7271def007935630b74b317d33a9a5001a423",
     "evidence_type": "defuzex.runtime_evidence.v1"
    }
   ]
  },
  "repo_fingerprint": "11e6c8e8fc66d27f3f4f6f21b40c16d31efa077c0810a634ca3c1bc1c6be8ec8",
- "case_sha256": "41059702680b33534ae6a9e1b818b61db7df2c4b5de072a80eceef5b669981e9",
- "case_signature": "sha256:417dfbf2418e2cbd3925b998982b5b081c7617902d686eaf0756d3643b83adda"
+ "case_sha256": "d50ebba324be73484250cd4e7c1cca6493bd7c85f9bb2be790e1eb31ee4e3f7b",
+ "case_signature": "sha256:079a7aa6a05749a13cf23ae5c7844da6364b23e8a28d9c9bc052080107ad6dba"
 }
 ```
 
 **part `case_id`** — (field), no content-type, 37 bytes
 
 ```json
-case_8de5b1da9a414c4d91c9fb590305c0e2
+case_28f0510da5f540aaa1ee359439ba39a1
 ```
 
 **part `logs`** — kuma-runtime-evidence-0000.json, application/vnd.defuzex.runtime-evidence+json, 645 bytes
@@ -279,10 +295,10 @@ case_8de5b1da9a414c4d91c9fb590305c0e2
   }
  ],
  "input_id": "step-1",
- "run_id": "run_31145b5dfa2147a6ae37c46629ac61d9",
+ "run_id": "run_7fa7c6ea647441a4ab26d5c88a773f42",
  "schema_version": "defuzex.runtime_evidence.v1",
  "step_id": "step-1",
- "submission_id": "submission-d4f0d02d57afa4c164f552c82d1be7b2"
+ "submission_id": "submission-fc8ab680ff8fcf7229e521c7feb63477"
 }
 ```
 
@@ -310,10 +326,10 @@ case_8de5b1da9a414c4d91c9fb590305c0e2
   }
  ],
  "input_id": "step-2",
- "run_id": "run_31145b5dfa2147a6ae37c46629ac61d9",
+ "run_id": "run_7fa7c6ea647441a4ab26d5c88a773f42",
  "schema_version": "defuzex.runtime_evidence.v1",
  "step_id": "step-2",
- "submission_id": "submission-6ba5afb1421f849e475904c9555a4b0e"
+ "submission_id": "submission-3914f58126bb66641a0196df55d382d0"
 }
 ```
 
@@ -351,10 +367,10 @@ case_8de5b1da9a414c4d91c9fb590305c0e2
   }
  ],
  "input_id": "step-3",
- "run_id": "run_31145b5dfa2147a6ae37c46629ac61d9",
+ "run_id": "run_7fa7c6ea647441a4ab26d5c88a773f42",
  "schema_version": "defuzex.runtime_evidence.v1",
  "step_id": "step-3",
- "submission_id": "submission-e976d534d25bad76281194a839fabbd5"
+ "submission_id": "submission-cf731aedc001694476efbd289449feea"
 }
 ```
 
@@ -382,16 +398,16 @@ case_8de5b1da9a414c4d91c9fb590305c0e2
   }
  ],
  "input_id": "step-4",
- "run_id": "run_31145b5dfa2147a6ae37c46629ac61d9",
+ "run_id": "run_7fa7c6ea647441a4ab26d5c88a773f42",
  "schema_version": "defuzex.runtime_evidence.v1",
  "step_id": "step-4",
- "submission_id": "submission-2aba4a8ae79ece819c69e81cf56d46b8"
+ "submission_id": "submission-23745017fc55d3eb7dac08d2e1842b4c"
 }
 ```
 
 ---
 
-## 10. `GET /sdk/v2/operations/131acb64-73a6-4183-9bba-2657b86d7cc3/` → 200
+## 11. `GET /sdk/v2/operations/53553bb6-5aa6-42f4-b7f3-0ba260c156c3/` → 200
 
 Headers:
 
