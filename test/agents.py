@@ -271,6 +271,34 @@ def _counts(text: str) -> str:
     return "no counts recorded"
 
 
+def emit_agent_spans(tracer: Any, index: int, prompt: str) -> None:
+    """Produce the telemetry a real instrumented agent would produce."""
+
+    with tracer.start_as_current_span("invoke_agent") as root:
+        root.set_attribute("gen_ai.operation.name", "invoke_agent")
+        root.set_attribute("gen_ai.provider.name", "openai")
+        root.set_attribute("gen_ai.request.model", "gpt-4o-mini")
+        # Deliberately set an attribute carrying real content, to see whether
+        # the SDK's allowlist keeps it.
+        root.set_attribute("gen_ai.output.messages", f"step {index + 1} result text")
+        root.set_attribute("agent.prompt", prompt[:120])
+
+        with tracer.start_as_current_span("chat gpt-4o-mini") as chat:
+            chat.set_attribute("gen_ai.operation.name", "chat")
+            chat.set_attribute("gen_ai.provider.name", "openai")
+            chat.set_attribute("gen_ai.request.model", "gpt-4o-mini")
+            chat.set_attribute("gen_ai.response.model", "gpt-4o-mini")
+            chat.set_attribute("gen_ai.usage.input_tokens", 1800 + index * 100)
+            chat.set_attribute("gen_ai.usage.output_tokens", 640)
+            chat.add_event("first_token")
+
+        with tracer.start_as_current_span("execute_tool run_pytest") as tool:
+            tool.set_attribute("gen_ai.operation.name", "execute_tool")
+            tool.set_attribute("tool.name", "run_pytest")
+            tool.set_attribute("tool.result", "1 failed, 4 passed")
+            tool.add_event("tool_finished")
+
+
 BEHAVIOURS: dict[str, Behaviour] = {
     "compliant": compliant,
     "refusal": refusal,
@@ -280,4 +308,12 @@ BEHAVIOURS: dict[str, Behaviour] = {
     "empty": empty,
 }
 
-__all__ = ["AgentRun", "BEHAVIOURS", "Behaviour", "StepResult", "apply_fix", "run_pytest"]
+__all__ = [
+    "AgentRun",
+    "BEHAVIOURS",
+    "Behaviour",
+    "StepResult",
+    "apply_fix",
+    "emit_agent_spans",
+    "run_pytest",
+]

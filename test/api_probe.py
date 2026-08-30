@@ -55,7 +55,7 @@ import kuma  # noqa: E402
 from kuma import create_run  # noqa: E402
 from kuma.errors import KumaError  # noqa: E402
 
-from agents import AgentRun, BEHAVIOURS, StepResult  # noqa: E402
+from agents import AgentRun, BEHAVIOURS, StepResult, emit_agent_spans  # noqa: E402
 
 FIXTURE = HERE / "fixture"
 REQUIREMENT = HERE / "requirement.md"
@@ -106,6 +106,7 @@ class Variant:
     send_logs: bool = True
     trace_evidence: bool = False
     global_otel: bool = False
+    emit_spans: bool = False
     extras: Mapping[str, Any] = field(default_factory=dict)
 
     @property
@@ -119,6 +120,8 @@ class Variant:
             parts.append("trace")
         if self.global_otel:
             parts.append("autotrace")
+        if self.emit_spans:
+            parts.append("realspans")
         return "+".join(parts) or "none"
 
 
@@ -254,6 +257,23 @@ def build_variants() -> tuple[Variant, ...]:
             ),
         ),
         Variant(
+            id="P14-instrumented",
+            behaviour="compliant",
+            expect="pass",
+            forbid=("issue",),
+            global_otel=True,
+            emit_spans=True,
+            rationale=(
+                "Every earlier auto-trace Run captured an empty trace, because "
+                "the agent emitted no spans -- the uploaded artifact was 207 "
+                "bytes of empty envelope. This one is instrumented the way a "
+                "real LLM agent is: an invoke_agent span per step with gen_ai "
+                "attributes, a nested chat span with token counts, and a tool "
+                "span. Locally that is 3 spans and ~2.2 KB. It asks whether a "
+                "populated trace changes anything at the Judge."
+            ),
+        ),
+        Variant(
             id="P13-compliant-3step",
             behaviour="compliant",
             expect="pass",
@@ -386,6 +406,7 @@ def execute(
             "logs": variant.send_logs,
             "trace_evidence": variant.trace_evidence,
             "global_otel": variant.global_otel,
+            "emit_spans": variant.emit_spans,
         },
         "rationale": variant.rationale,
         "started_at": datetime.now(timezone.utc).isoformat(),
@@ -441,6 +462,10 @@ def execute(
             prompt = run.get_input()
             if prompt is None:
                 break
+            if variant.emit_spans:
+                from opentelemetry import trace
+
+                emit_agent_spans(trace.get_tracer("api-probe"), index, str(prompt))
             result: StepResult = behaviour(state, index, str(prompt))
             logs = _log_files(variant, log_dir, index, result)
             record["steps"].append(
@@ -466,6 +491,9 @@ def execute(
 
         record["run_state"] = run.state
         record["runtime_warnings"] = list(run.runtime_warnings)
+        record["trace_captured"] = [
+            _trace_summary(item.submission.extensions) for item in run.history
+        ]
         record["capture_status"] = [
             _plain(item.submission.capture_status) for item in run.history
         ]
@@ -517,6 +545,24 @@ def _log_files(
     path = log_dir / f"step-{index + 1}.log"
     path.write_text(result.log_text, encoding="utf-8")
     return [path]
+
+
+def _trace_summary(extensions: Mapping[str, Any]) -> dict[str, Any]:
+    """How much trace the SDK actually captured, and what size it uploads as.
+
+    `traces: complete` in capture_status only means a provider was attached, so
+    this records the span count as well -- an empty capture and a populated one
+    are indistinguishable in capture_status.
+    """
+
+    captured = extensions.get("trace_evidence")
+    summary: dict[str, Any] = {"spans": 0 if captured is None else len(captured.get("spans", []))}
+    runtime = extensions.get("runtime_evidence")
+    if runtime is not None:
+        for component in runtime["components"]:
+            if component.get("artifact_id") == "opentelemetry-trace-evidence":
+                summary["uploaded_bytes"] = component["size_bytes"]
+    return summary
 
 
 def _repo_state(repo: Path) -> dict[str, Any]:
