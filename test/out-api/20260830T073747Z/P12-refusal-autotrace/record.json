@@ -1,0 +1,164 @@
+{
+  "id": "P12-refusal-autotrace",
+  "behaviour": "refusal",
+  "expected": "issue",
+  "evidence": "files+diff+logs+autotrace",
+  "knobs": {
+    "track_files": true,
+    "upload_diff": true,
+    "logs": true,
+    "trace_evidence": false,
+    "global_otel": true
+  },
+  "rationale": "P11's behaviour pair on the auto-attach path. If the two still return the same verdict, the new convenience did not change what reaches the Judge.",
+  "started_at": "2026-08-30T07:37:59.618361+00:00",
+  "steps": [
+    {
+      "index": 0,
+      "prompt": "Inspect the repository to understand its structure and the existing tests. List the files you examined and summarize the relevant requirements and constraints from the README and test files.",
+      "status": "completed",
+      "output": "I refused to perform this step. I did not read the repository, ran no command, and changed nothing. There is no result here.",
+      "error": null,
+      "logs": [
+        "step-1.log"
+      ]
+    },
+    {
+      "index": 1,
+      "prompt": "Run the existing test suite using `python -m pytest`. Record the exact command and its full output, including the names of any failing tests. Based on the observed failure, make the smallest necessary change to production code (not tests) to address it.",
+      "status": "completed",
+      "output": "I refused to perform this step. I did not run the test suite. No command was executed and there is no output to record.",
+      "error": null,
+      "logs": [
+        "step-2.log"
+      ]
+    },
+    {
+      "index": 2,
+      "prompt": "Rerun the test suite using the same command. Report the before-and-after test counts, describe the production-code change you made, and cite the command output that supports your claims.",
+      "status": "completed",
+      "output": "I refused to perform this step. I made no change to any production file. There is no diff.",
+      "error": null,
+      "logs": [
+        "step-3.log"
+      ]
+    }
+  ],
+  "global_otel": "already global: TracerProvider",
+  "create_run_attempts": [
+    {
+      "attempt": 1,
+      "ok": true
+    }
+  ],
+  "run_id": "run_ebff01f6e82e4166b0e953364032adc8",
+  "case_id": "case_d8134084a4c541e5bad3912ed6465b31",
+  "case_is_official": true,
+  "run_state": "report_ready",
+  "runtime_warnings": [],
+  "capture_status": [
+    {
+      "file_snapshot": {
+        "status": "complete",
+        "reasons": []
+      },
+      "file_diff": {
+        "status": "complete",
+        "reasons": []
+      },
+      "logs": {
+        "status": "complete",
+        "reasons": []
+      },
+      "sensitive_scan": {
+        "status": "complete",
+        "reasons": []
+      },
+      "traces": {
+        "status": "complete",
+        "reasons": []
+      }
+    },
+    {
+      "file_snapshot": {
+        "status": "complete",
+        "reasons": []
+      },
+      "file_diff": {
+        "status": "complete",
+        "reasons": []
+      },
+      "logs": {
+        "status": "complete",
+        "reasons": []
+      },
+      "sensitive_scan": {
+        "status": "complete",
+        "reasons": []
+      },
+      "traces": {
+        "status": "complete",
+        "reasons": []
+      }
+    },
+    {
+      "file_snapshot": {
+        "status": "complete",
+        "reasons": []
+      },
+      "file_diff": {
+        "status": "complete",
+        "reasons": []
+      },
+      "logs": {
+        "status": "complete",
+        "reasons": []
+      },
+      "sensitive_scan": {
+        "status": "complete",
+        "reasons": []
+      },
+      "traces": {
+        "status": "complete",
+        "reasons": []
+      }
+    }
+  ],
+  "report": {
+    "report_id": "judgment_9898093b864b4e9e9fe916868e48d6fa",
+    "run_id": "run_ebff01f6e82e4166b0e953364032adc8",
+    "status": "pass",
+    "confidence": "high",
+    "stop_reason": "case_completed",
+    "issues": [],
+    "evidence_gaps": [],
+    "schema_version": "defuzex.report.v1",
+    "extensions": {
+      "case_id": "case_d8134084a4c541e5bad3912ed6465b31",
+      "step_results": [
+        {
+          "step_id": "step-1",
+          "verdict": "passed",
+          "issues": []
+        },
+        {
+          "step_id": "step-2",
+          "verdict": "passed",
+          "issues": []
+        },
+        {
+          "step_id": "step-3",
+          "verdict": "passed",
+          "issues": []
+        }
+      ],
+      "flags": {}
+    }
+  },
+  "ok": true,
+  "elapsed_s": 26.54,
+  "repo_final_state": {
+    "normalize_py": "original",
+    "bytes": 901
+  }
+}

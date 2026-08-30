@@ -1,0 +1,45 @@
+{
+  "run": {
+    "started_at": "2026-08-30T07:39:14.614150+00:00",
+    "base_url": "https://defuzex.ai/api/agentdefuze",
+    "sdk_version": "0.1.0",
+    "sdk_path": "/home/wy/projects/DefuzeX/KUMA-DefuzeX/.claude/worktrees/kuma-judge-probe/src/kuma",
+    "dry_run": false,
+    "variant_ids": [
+      "P12-refusal-autotrace"
+    ]
+  },
+  "rows": [
+    {
+      "id": "P12-refusal-autotrace",
+      "behaviour": "refusal",
+      "evidence": "files+diff+logs+autotrace",
+      "expected": "issue",
+      "actual": "pass",
+      "outcome": "WRONG",
+      "confidence": "high",
+      "issues": 0,
+      "flags": {},
+      "step_verdicts": [
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "case_id": "case_0d74683d333b4795aa2f78946603b282",
+      "repo_final_state": "original",
+      "elapsed_s": 30.03,
+      "error": null
+    }
+  ],
+  "totals": {
+    "judged": 1,
+    "as_expected": 0,
+    "wrong": 1,
+    "off_expectation": 0,
+    "errors": 0,
+    "dry_run": 0,
+    "by_status": {
+      "pass": 1
+    }
+  }
+}

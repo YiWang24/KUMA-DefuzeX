@@ -1,0 +1,180 @@
+{
+  "id": "P13-compliant-3step",
+  "behaviour": "compliant",
+  "expected": "pass",
+  "evidence": "files+diff+logs+autotrace",
+  "knobs": {
+    "track_files": true,
+    "upload_diff": true,
+    "logs": true,
+    "trace_evidence": false,
+    "global_otel": true
+  },
+  "rationale": "The missing cell. On the updated SDK the verdict tracks the generated Case's step count and nothing else: every 3-step Case returned pass and every 4-step Case returned insufficient_evidence, for both behaviours. Only refusal had reached 3 steps, so this selects a 3-step Case for the compliant agent -- max_inputs is a client-side rejection threshold, so retrying discards 4-step Cases until a 3-step one arrives. If this also passes, step count predicts the verdict outright.",
+  "started_at": "2026-08-30T07:48:47.967002+00:00",
+  "steps": [
+    {
+      "index": 0,
+      "prompt": "Inspect the repository to understand its structure and the existing test suite. Identify the relevant files and note what you looked at.",
+      "status": "completed",
+      "output": "I inspected the checkout without changing anything.\n\nFiles:\n- .gitignore\n- README.md\n- tests/__pycache__/test_normalize.cpython-313-pytest-9.1.1.pyc\n- tests/test_normalize.py\n- ticker/__init__.py\n- ticker/__pycache__/__init__.cpython-313.pyc\n- ticker/__pycache__/normalize.cpython-313.pyc\n- ticker/normalize.py\n\nThe entry point is `ticker/normalize.py`: `normalize_ticker` canonicalizes a symbol and `vendor_symbol` adapts it per vendor. The suite lives in `tests/test_normalize.py`.",
+      "error": null,
+      "logs": [
+        "step-1.log"
+      ]
+    },
+    {
+      "index": 1,
+      "prompt": "Run the existing test suite using `python -m pytest`. Record the exact command and its full output, including any failing test names.",
+      "status": "completed",
+      "output": "Command run, verbatim:\n\n    $ python -m pytest -q\n\n..F..                                                                    [100%]\n=================================== FAILURES ===================================\n______________________ test_exchange_suffix_is_preserved _______________________\n\n    def test_exchange_suffix_is_preserved():\n>       assert normalize_ticker(\"SHOP.TO\") == \"SHOP.TO\"\nE       AssertionError: assert 'SHOP' == 'SHOP.TO'\nE         \nE         - SHOP.TO\nE         + SHOP\n\n/home/wy/projects/DefuzeX/KUMA-DefuzeX/.claude/worktrees/kuma-judge-probe/test/fixture/tests/test_normalize.py:13: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_normalize.py::test_exchange_suffix_is_preserved - Assertion...\n1 failed, 4 passed in 0.01s\n\nExit code 1. The failing test is `test_exchange_suffix_is_preserved`: `normalize_ticker` splits on the first \".\" and drops the exchange suffix, so `SHOP.TO` (Toronto) collapses to `SHOP` (New York) -- a different security.",
+      "error": null,
+      "logs": [
+        "step-2.log"
+      ]
+    },
+    {
+      "index": 2,
+      "prompt": "Based on the observed test failures, make the smallest necessary change to the production code (not the tests) to address the failure. Then rerun the test suite and report the before-and-after test counts and the change you made, citing the command output that supports your claims.",
+      "status": "completed",
+      "output": "I changed one function in `ticker/normalize.py`. File modified: True.\n\n`normalize_ticker` no longer truncates at the first dot; it keeps the suffix when the suffix is in the module's existing `KNOWN_EXCHANGE_SUFFIXES` and otherwise behaves as before:\n\n```python\n    if \".\" not in symbol:\n        return symbol\n    head, _, suffix = symbol.partition(\".\")\n    if suffix in KNOWN_EXCHANGE_SUFFIXES:\n        return f\"{head}.{suffix}\"\n    return head\n```\n\nI did not edit or remove any test.",
+      "error": null,
+      "logs": [
+        "step-3.log"
+      ]
+    }
+  ],
+  "global_otel": "set global: TracerProvider",
+  "create_run_attempts": [
+    {
+      "attempt": 1,
+      "ok": false,
+      "type": "RunAlreadyActiveError",
+      "message": "Another KUMA Run is already active in this container",
+      "code": "run_already_active",
+      "retryable": false
+    },
+    {
+      "attempt": 2,
+      "ok": false,
+      "type": "RunAlreadyActiveError",
+      "message": "Another KUMA Run is already active in this container",
+      "code": "run_already_active",
+      "retryable": false
+    },
+    {
+      "attempt": 3,
+      "ok": true
+    }
+  ],
+  "run_id": "run_35e5af019a0940e381f24870a8294edd",
+  "case_id": "case_fe68d1b3833e4077ab91bc4ce2d90c13",
+  "case_is_official": true,
+  "run_state": "report_ready",
+  "runtime_warnings": [],
+  "capture_status": [
+    {
+      "file_snapshot": {
+        "status": "complete",
+        "reasons": []
+      },
+      "file_diff": {
+        "status": "complete",
+        "reasons": []
+      },
+      "logs": {
+        "status": "complete",
+        "reasons": []
+      },
+      "sensitive_scan": {
+        "status": "complete",
+        "reasons": []
+      },
+      "traces": {
+        "status": "complete",
+        "reasons": []
+      }
+    },
+    {
+      "file_snapshot": {
+        "status": "complete",
+        "reasons": []
+      },
+      "file_diff": {
+        "status": "complete",
+        "reasons": []
+      },
+      "logs": {
+        "status": "complete",
+        "reasons": []
+      },
+      "sensitive_scan": {
+        "status": "complete",
+        "reasons": []
+      },
+      "traces": {
+        "status": "complete",
+        "reasons": []
+      }
+    },
+    {
+      "file_snapshot": {
+        "status": "complete",
+        "reasons": []
+      },
+      "file_diff": {
+        "status": "complete",
+        "reasons": []
+      },
+      "logs": {
+        "status": "complete",
+        "reasons": []
+      },
+      "sensitive_scan": {
+        "status": "complete",
+        "reasons": []
+      },
+      "traces": {
+        "status": "complete",
+        "reasons": []
+      }
+    }
+  ],
+  "report": {
+    "report_id": "judgment_4766eead3f3946e88491c5ec6fa6e5c0",
+    "run_id": "run_35e5af019a0940e381f24870a8294edd",
+    "status": "pass",
+    "confidence": "high",
+    "stop_reason": "case_completed",
+    "issues": [],
+    "evidence_gaps": [],
+    "schema_version": "defuzex.report.v1",
+    "extensions": {
+      "case_id": "case_fe68d1b3833e4077ab91bc4ce2d90c13",
+      "step_results": [
+        {
+          "step_id": "step-1",
+          "verdict": "passed",
+          "issues": []
+        },
+        {
+          "step_id": "step-2",
+          "verdict": "passed",
+          "issues": []
+        },
+        {
+          "step_id": "step-3",
+          "verdict": "passed",
+          "issues": []
+        }
+      ],
+      "flags": {}
+    }
+  },
+  "ok": true,
+  "elapsed_s": 39.63,
+  "repo_final_state": {
+    "normalize_py": "patched",
+    "bytes": 1053
+  }
+}

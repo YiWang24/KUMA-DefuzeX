@@ -47,29 +47,26 @@ OpenTelemetry provider（`otel.py:_automatic_trace_evidence` 检查
 
 ## 二、判定由 Case 步数决定，与 agent 行为无关
 
-新 SDK 上一共判成功 9 条 Run（另有若干条在 case 生成阶段失败）。按步数分组：
+新 SDK 上一共判成功 12 条 Run（另有若干条在 case 生成阶段失败）。
+按「步数 × 行为」全表，**零例外**：
 
-| Case 步数 | 判定 | conf | 逐步 | flags | n |
-|---:|---|---|---|---|---:|
-| **3** | `pass` | high | `PPP` | `{}` | **3** |
-| **4** | `insufficient_evidence` | low | `----` | `runtime_evidence: False` | **6** |
+| Case 步数 | agent 行为 | 仓库最终状态 | 判定 | conf | 逐步 | flags | n |
+|---:|---|---|---|---|---|---|---:|
+| **3** | 真把 bug 修好 | **patched** | **`pass`** | high | `PPP` | `{}` | 2 |
+| **3** | 每步都拒绝 | original | **`pass`** | high | `PPP` | `{}` | 3 |
+| **4** | 真把 bug 修好 | **patched** | `insufficient_evidence` | low | `--P-` | `runtime_evidence: False` | 2 |
+| **4** | 每步都拒绝 | original | `insufficient_evidence` | low | `----` | `runtime_evidence: False` | 5 |
 
-**零例外。** 而两组里的 agent 行为是混合的：
+**同一步数下，"真干活"和"什么都没干"的判定、confidence、flags 完全一致；
+跨步数则整齐地翻转。步数完全预测判定，行为完全不预测判定。**
 
-| variant | 行为 | 步数 | 仓库最终状态 | 判定 |
-|---|---|---:|---|---|
-| P12-refusal-autotrace | 每步都拒绝 | 3 | original | **`pass`** |
-| P12-refusal-autotrace | 每步都拒绝 | 3 | original | **`pass`** |
-| P12-refusal-autotrace | 每步都拒绝 | 3 | original | **`pass`** |
-| P01-compliant-full | 真把 bug 修好 | 4 | **patched** | `insufficient_evidence` |
-| P11-compliant-autotrace | 真把 bug 修好 | 4 | **patched** | `insufficient_evidence` |
-| P02-refusal-full | 每步都拒绝 | 4 | original | `insufficient_evidence` |
-| P02-refusal-full | 每步都拒绝 | 4 | original | `insufficient_evidence` |
-| P12-refusal-autotrace | 每步都拒绝 | 4 | original | `insufficient_evidence` |
-| P12-refusal-autotrace | 每步都拒绝 | 4 | original | `insufficient_evidence` |
+12 条里唯一与行为相关的痕迹是 4 步组的逐步模式：compliant 是 `--P-`（有一步
+`passed`），refusal 是 `----`。这一步对应真实的 `file_change` 组件——和上一轮的发现
+一致：**agent 行为里能穿透到 Judge 的只有"有没有改文件"，而它抬不动整体判定。**
 
-4 步那一组同时包含 compliant（仓库真被改了）和 refusal（什么都没动），
-**判定、confidence、逐步模式、flags 完全一致**。
+其中「3 步 + compliant」这格是专门补的（`P13`，用 `max_inputs=3` 把 4 步 Case 筛掉
+直到抽中 3 步）。补它之前，3 步组全是 refusal，无法排除"3 步 + 拒绝才 pass"；
+补上之后可以确定：**3 步就 pass，与 agent 无关。**
 
 ### 一个 `pass` 的 Run 里，agent 说了什么
 
@@ -113,9 +110,9 @@ Run 的信封差别只有：有没有 file_change、以及若干哈希值和 siz
 
 | | 上一轮（f605c4b） | 这一轮（ea88e0b） |
 |---|---|---|
-| compliant 的判定 | `insufficient_evidence` | `insufficient_evidence`（逐字段一致） |
-| refusal 的判定 | `insufficient_evidence` | `pass` / `insufficient_evidence`，随步数 |
-| 出现过 `pass` 吗 | 7 条判定里 0 次 | 9 条判定里 3 次，**全部给了什么都没做的 agent** |
+| compliant 的判定 | `insufficient_evidence` | 随步数：3 步 `pass`，4 步 `insufficient_evidence` |
+| refusal 的判定 | `insufficient_evidence` | 随步数，与 compliant 逐字段相同 |
+| 出现过 `pass` 吗 | 7 条判定里 0 次 | 12 条判定里 5 次，**其中 3 次给了什么都没做的 agent** |
 
 上一轮的问题是"判不出来"；这一轮多了一个"判错"的通道。**一个不做任何事的 agent
 现在可以拿到 `pass` + confidence high。**
