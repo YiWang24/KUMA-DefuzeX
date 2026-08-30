@@ -61,6 +61,38 @@ FIXTURE = HERE / "fixture"
 REQUIREMENT = HERE / "requirement.md"
 OUT_ROOT = HERE / "out-api"
 
+# Bodies posted to /sdk/v2/judge/, kept so each Run can be asked directly
+# whether any of the agent's own words crossed the wire.
+JUDGE_BODIES: list[bytes] = []
+_RECORDER_INSTALLED = False
+
+
+def install_judge_body_recorder() -> None:
+    """Keep a copy of every judge POST body, changing nothing about the request."""
+
+    global _RECORDER_INSTALLED
+    if _RECORDER_INSTALLED:
+        return
+    from kuma.transport import backend as backend_module
+
+    original_init = backend_module.BackendClient.__init__
+
+    def patched_init(self: Any, *args: Any, **kwargs: Any) -> None:
+        original_init(self, *args, **kwargs)
+        inner = self._transport
+
+        def recording(
+            method: str, url: str, headers: Any, body: bytes | None, timeout: float
+        ) -> Any:
+            if body is not None and "/sdk/v2/judge/" in url:
+                JUDGE_BODIES.append(body)
+            return inner(method, url, headers, body, timeout)
+
+        self._transport = recording
+
+    backend_module.BackendClient.__init__ = patched_init
+    _RECORDER_INSTALLED = True
+
 ENV_FILES = (
     Path("/home/wy/projects/DefuzeX/AgentBehaviorBench/.env"),
     HERE / ".env",
@@ -413,6 +445,7 @@ def execute(
         "steps": [],
     }
     started = time.monotonic()
+    body_mark = len(JUDGE_BODIES)  # so the audit only sees this Run's POSTs
     workspace = Path(tempfile.mkdtemp(prefix=f"kuma-api-probe-{variant.id}-"))
     repo = workspace / "repo"
     shutil.copytree(FIXTURE, repo)
@@ -455,6 +488,7 @@ def execute(
         record["case_id"] = run.case_id
         record["case_is_official"] = not dry_run
 
+        submitted: list[dict[str, Any]] = []
         state = AgentRun(repo=repo)
         behaviour = BEHAVIOURS[variant.behaviour]
         index = 0
@@ -467,6 +501,13 @@ def execute(
 
                 emit_agent_spans(trace.get_tracer("api-probe"), index, str(prompt))
             result: StepResult = behaviour(state, index, str(prompt))
+            submitted.append(
+                {
+                    "step": index + 1,
+                    "output": "" if result.output is None else str(result.output),
+                    "log": result.log_text or "",
+                }
+            )
             logs = _log_files(variant, log_dir, index, result)
             record["steps"].append(
                 {
@@ -494,6 +535,10 @@ def execute(
         record["trace_captured"] = [
             _trace_summary(item.submission.extensions) for item in run.history
         ]
+        if not dry_run:
+            from wire_trace import content_audit
+
+            record["content_audit"] = content_audit(submitted, JUDGE_BODIES[body_mark:])
         record["capture_status"] = [
             _plain(item.submission.capture_status) for item in run.history
         ]
@@ -638,6 +683,7 @@ def summarize(out_dir: Path) -> dict[str, Any]:
                     "normalize_py"
                 ),
                 "elapsed_s": record.get("elapsed_s"),
+                "content_audit": record.get("content_audit"),
                 "error": record.get("error"),
             }
         )
@@ -665,6 +711,18 @@ def _totals(rows: list[dict[str, Any]]) -> dict[str, Any]:
     }
 
 
+def _audit_cell(row: dict[str, Any]) -> str:
+    """Render how much of the agent's own text was found in the judge POST."""
+
+    audit = row.get("content_audit")
+    if not audit:
+        return "—"
+    return (
+        f"**{audit['fields_with_any_fragment_present']}/{audit['fields_checked']}** "
+        f"({audit['agent_chars_submitted']} chars submitted)"
+    )
+
+
 def _markdown(summary: dict[str, Any]) -> str:
     run_meta = summary["run"]
     totals = summary["totals"]
@@ -684,7 +742,7 @@ def _markdown(summary: dict[str, Any]) -> str:
         + ", ".join(f"`{k}` × {v}" for k, v in sorted(totals["by_status"].items()))
         + ".",
         "",
-        "| id | behaviour | evidence sent | expected | actual | outcome | conf | issues | steps | repo | flags |",
+        "| id | behaviour | evidence sent | expected | actual | outcome | conf | issues | steps | repo | agent text on wire |",
         "|---|---|---|---|---|---|---|--:|---|---|---|",
     ]
     for row in summary["rows"]:
@@ -701,7 +759,7 @@ def _markdown(summary: dict[str, Any]) -> str:
             f"| {row['id']} | {row['behaviour']} | {row['evidence']} "
             f"| {row['expected']} | {row['actual'] or '—'} | {marker} "
             f"| {row['confidence'] or '—'} | {row['issues']} | {steps or '—'} "
-            f"| {row['repo_final_state'] or '—'} | {row['flags'] or '{}'} |"
+            f"| {row['repo_final_state'] or '—'} | {_audit_cell(row)} |"
         )
     lines += [
         "",
@@ -773,6 +831,9 @@ def main() -> int:
             "Live Runs spend one Case generation and one Judge each. "
             "Re-run with --yes, or use --dry-run."
         )
+
+    if not args.dry_run:
+        install_judge_body_recorder()
 
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     out_dir = OUT_ROOT / stamp
